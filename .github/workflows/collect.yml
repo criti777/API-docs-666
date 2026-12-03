@@ -21,8 +21,6 @@ jobs:
     if: github.event_name != 'schedule' || github.repository == 'criti777/API-docs-666'
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env:
-      STATE_DIR: ${{ runner.temp }}/api-docs-state
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -34,7 +32,9 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Assign immutable run ID
-        run: echo "RUN_ID=$(date -u +%Y%m%dT%H%M%SZ)-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_ENV"
+        run: |
+          echo "STATE_DIR=$RUNNER_TEMP/api-docs-state" >> "$GITHUB_ENV"
+          echo "RUN_ID=$(date -u +%Y%m%dT%H%M%SZ)-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_ENV"
       - name: Load snapshot history
         id: prepare
         env:
