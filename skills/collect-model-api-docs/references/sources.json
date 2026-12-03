@@ -281,15 +281,6 @@
       "format": "markdown"
     },
     {
-      "source_id": "zhipu.anthropic.compatibility-guide",
-      "vendor": "zhipu",
-      "protocol": "anthropic",
-      "page_id": "compatibility-guide",
-      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
-      "format": "markdown",
-      "warning": "兼容指南，不是完整Messages字段规范。"
-    },
-    {
       "source_id": "zhipu.responses.compatibility-guide",
       "vendor": "zhipu",
       "protocol": "responses",
@@ -536,6 +527,11 @@
     }
   ],
   "gaps": [
+    {
+      "vendor": "zhipu",
+      "protocol": "anthropic",
+      "reason": "现有Anthropic兼容指南不是完整Messages字段规范，明确不采集；完整字段规范入口尚未确认，目录留空，不等于不支持。"
+    },
     {
       "vendor": "baidu",
       "protocol": "anthropic",

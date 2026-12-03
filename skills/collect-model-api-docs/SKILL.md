@@ -25,7 +25,8 @@ description: 按已确认的官方URL清单采集华为云、火山、DeepSeek�
 ## 固定范围
 
 - 华为：Chat V2/OpenAI两个版本、Anthropic、Responses共4个官方MD。排除V1。本机无法访问就记录失败，保留正确URL让用户在自己的网络运行；不要因此移除来源或改用缓存。
-- 火山12份官方MD；DeepSeek7份（两个公共指南只存common）；智谱8份MD，不额外下载OpenAPI JSON；百炼7份MD。
+- 火山12份官方MD；DeepSeek7份（两个公共指南只存common）；智谱7份MD，不额外下载OpenAPI JSON；百炼7份MD。
+- 智谱Anthropic：兼容指南不是完整Messages字段规范，明确不采集；目录留空并在gaps中说明，完整字段规范入口尚未确认，不等于不支持。
 - 百度：文本Chat1份，Responses7份，Anthropic空；维持已确认的HTML采集，不把含JSON/HTML的`.md`导出误当纯Markdown。排除视觉及重复候选。
 - 天翼云：三个协议各1份HTML参考，共用错误说明放common仅1份；不采用图片PDF。
 - 硅基：两个HTML参考，Responses空。使用专用提取器解析同一页面内嵌数据，仅还原当前接口的字段、折叠内容、模型/响应页签及示例；请求Schema展开内部引用后附在同一Markdown中，不额外保存JSON。不得执行网页JavaScript、抓取其他页面或保存导航与站点配置。页面结构或引用无法解析时记录失败，不静默退回缺字段的静态正文。官网未写的字段与流式事件规范不自行补齐，成功仍不等于官方规范完整。

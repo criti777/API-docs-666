@@ -5,7 +5,7 @@
 
 manifest含schema_version、collector_version、started_at、completed_at、counts、documents、gaps。
 每条documents对应sources.json同一source_id：vendor、protocol、url、path、status(success/failed)、checked_at、error、warning、applies_to。成功另有final_url、method、sha256。public_capture标记公开输出供仓库发布检查使用。
-path相对manifest目录；失败时是计划路径，文件不存在。common通过applies_to关联协议，不重复正文。gaps记录没有入口的协议。
+path相对manifest目录；失败时是计划路径，文件不存在。common通过applies_to关联协议，不重复正文。gaps记录没有合适采集入口的协议，包括因材料不符合范围而明确排除的情况；保留空目录并注明原因，不下载不符合范围的替代材料。
 
 sources.json唯一决定采集URL与输出位置。manifest不复制配置，只记录结果，不是采集配置。
 成功只表示本次下载和基础检查通过。warning是来源清单中注明的已知材料限制，不是每次自动逐字段审核的结果；不为空时仍需处理，不推断完整。硅基内嵌数据无法解析时记为failed及error，不退回不完整静态正文。未找到入口不等于不支持。

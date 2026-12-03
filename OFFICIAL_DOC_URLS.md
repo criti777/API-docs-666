@@ -6,14 +6,14 @@
 
 ## 当前范围
 
-共 **52 条采集来源**：38 条官方 Markdown、14 条 HTML。公共文档只保存一份，通过 `applies_to` 关联协议。
+共 **51 条采集来源**：37 条官方 Markdown、14 条 HTML。公共文档只保存一份，通过 `applies_to` 关联协议。
 
 | 厂商 | Chat | Anthropic | Responses | 公共文档 | 合计 |
 |---|---:|---:|---:|---:|---:|
 | 华为云 MaaS | 2 | 1 | 1 | 0 | 4 |
 | 火山方舟 | 1 | 2 | 9 | 0 | 12 |
 | DeepSeek | 1 | 2 | 2 | 2 | 7 |
-| 智谱开放平台 | 2 | 1 | 5 | 0 | 8 |
+| 智谱开放平台 | 2 | 0 | 5 | 0 | 7 |
 | 阿里云百炼 | 1 | 1 | 5 | 0 | 7 |
 | 百度千帆 | 1 | 0 | 7 | 0 | 8 |
 | 天翼云星辰TokenHub | 1 | 1 | 1 | 1 | 4 |
@@ -68,7 +68,6 @@
 | 来源 ID | 协议 / 适用范围 | 实际下载 URL | 来源格式 | 保存路径 |
 |---|---|---|---|---|
 | `zhipu.chat.compatibility-guide` | chat | [官方来源](https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md) | 官方 Markdown | `zhipu/chat/compatibility-guide.md` |
-| `zhipu.anthropic.compatibility-guide` | anthropic | [官方来源](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md) | 官方 Markdown | `zhipu/anthropic/compatibility-guide.md` |
 | `zhipu.responses.compatibility-guide` | responses | [官方来源](https://docs.bigmodel.cn/cn/guide/develop/responses/introduction.md) | 官方 Markdown | `zhipu/responses/compatibility-guide.md` |
 | `zhipu.chat.reference` | chat | [官方来源](https://docs.bigmodel.cn/api-reference/模型-api/对话补全.md) | 官方 Markdown | `zhipu/chat/reference.md` |
 | `zhipu.responses.create` | responses | [官方来源](https://docs.bigmodel.cn/api-reference/response/创建-response.md) | 官方 Markdown | `zhipu/responses/create.md` |
@@ -76,7 +75,6 @@
 | `zhipu.responses.input-items` | responses | [官方来源](https://docs.bigmodel.cn/api-reference/response/查询输入项列表.md) | 官方 Markdown | `zhipu/responses/input-items.md` |
 | `zhipu.responses.delete` | responses | [官方来源](https://docs.bigmodel.cn/api-reference/response/删除-response.md) | 官方 Markdown | `zhipu/responses/delete.md` |
 
-- `zhipu.anthropic.compatibility-guide`：兼容指南，不是完整Messages字段规范。
 
 ### 阿里云百炼
 
@@ -122,7 +120,9 @@
 - 两份参考均从同一官方页面内嵌数据还原当前接口的嵌套字段、折叠响应、模型/媒体页签及代码示例，并在原Markdown内保留请求Schema。仅解析数据，不执行网页脚本，不抓取其他页面。
 
 
-## 未登记文档入口的协议
+## 无合适采集入口的协议
+
+- **智谱开放平台 / anthropic**：现有Anthropic兼容指南不是完整Messages字段规范，明确不采集；完整字段规范入口尚未确认，目录留空，不等于不支持。 [已排除的兼容指南](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md)仅供追溯，不在下载清单中。
 
 - **百度千帆 / anthropic**：未找到完整API字段规范；配置教程不采集。
 - **硅基流动 / responses**：尚未找到明确官方文档，不等于不支持。
@@ -131,7 +131,7 @@
 
 - 华为保留 Chat V2、OpenAI 兼容版本、Anthropic、Responses 四份官方 MD，排除 V1；访问失败时记录失败，不移除正确来源或改用缓存。
 - DeepSeek 两份公共指南和天翼云共用错误说明各保存一次。
-- 智谱采集八份 MD，不额外下载 OpenAPI JSON。
+- 智谱采集七份 MD，不额外下载 OpenAPI JSON。
 - 百度保留文本 Chat 和七份 Responses 文档，维持 HTML 采集；不把含 JSON/HTML 的 `.md` 导出误当纯 Markdown，不采视觉及重复候选。
 - 硅基页面结构或内部引用无法解析时明确记为失败，不回退到缺少嵌套字段的静态正文；官网未写的字段或流式事件不补造，下载成功不等于官方规范完整。
 - 每批仅输出 `manifest.json`、`report.md` 和厂商正文目录；不生成单篇 meta、协议 index 或原始网页。
