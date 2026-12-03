@@ -1,0 +1,307 @@
+{
+  "source_id": "deepseek.chat.reference",
+  "vendor": "deepseek",
+  "protocol": "chat",
+  "page_id": "api",
+  "variant": "default",
+  "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+  "review_status": "content_review_required",
+  "required_markers": [
+    "# Chat Completions API",
+    "POST /chat/completions",
+    "messages"
+  ],
+  "min_chars": 300,
+  "fetch_urls": [
+    "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
+  ],
+  "expected_content_type": "text/markdown",
+  "public_capture": true,
+  "checked_at": "2026-12-03T11:52:28.852871+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+      "started_at": "2026-12-03T11:52:28.852881+00:00",
+      "http_status": 200,
+      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+      "raw_path": null,
+      "raw_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+      "content_type": "text/markdown; charset=utf-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "deepseek/chat/api.md",
+  "body_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+  "body_chars": 40256,
+  "raw_path": null,
+  "raw_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+  "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "official_markdown",
+  "body_links": [
+    {
+      "label": "CreateChatCompletionRequest",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-request"
+    },
+    {
+      "label": "CreateChatCompletionResponse",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-response"
+    },
+    {
+      "label": "CreateChatCompletionStreamResponse",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-stream-response"
+    },
+    {
+      "label": "ChatCompletionRequestMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-message"
+    },
+    {
+      "label": "模型 & 价格",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
+    },
+    {
+      "label": "ChatCompletionStreamOptions",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-stream-options"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "ChatCompletionTool",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool"
+    },
+    {
+      "label": "ChatCompletionDeepSeekWebSearchTool",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-deep-seek-web-search-tool"
+    },
+    {
+      "label": "ChatCompletionDeepSeekReadUrlTool",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-deep-seek-read-url-tool"
+    },
+    {
+      "label": "ChatCompletionToolChoiceOption",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool-choice-option"
+    },
+    {
+      "label": "模型内容安全指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+    },
+    {
+      "label": "会话标题指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+    },
+    {
+      "label": "限速与隔离",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+    },
+    {
+      "label": "ChatCompletionResponseMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-response-message"
+    },
+    {
+      "label": "ChatCompletionTokenLogprob",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+    },
+    {
+      "label": "ChatCompletionTokenLogprob",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+    },
+    {
+      "label": "CompletionUsage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-completion-usage"
+    },
+    {
+      "label": "ChatCompletionStreamResponseDelta",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-stream-response-delta"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "ChatCompletionTokenLogprob",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+    },
+    {
+      "label": "ChatCompletionTokenLogprob",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+    },
+    {
+      "label": "ChatCompletionRequestSystemMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-system-message"
+    },
+    {
+      "label": "ChatCompletionRequestUserMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-user-message"
+    },
+    {
+      "label": "ChatCompletionRequestAssistantMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-assistant-message"
+    },
+    {
+      "label": "ChatCompletionRequestToolMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-tool-message"
+    },
+    {
+      "label": "ChatCompletionRequestLatestReminderMessage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-latest-reminder-message"
+    },
+    {
+      "label": "FunctionObject",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-function-object"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#read-links"
+    },
+    {
+      "label": "ChatCompletionToolChoice",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool-choice"
+    },
+    {
+      "label": "ChatCompletionNamedToolChoice",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-named-tool-choice"
+    },
+    {
+      "label": "ChatCompletionMessageToolCalls",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-calls"
+    },
+    {
+      "label": "联网工具 - 引用",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#citations"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "会话标题指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+    },
+    {
+      "label": "模型内容安全指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "ChatCompletionMessageToolCallChunk",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-call-chunk"
+    },
+    {
+      "label": "联网工具 - 引用",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#citations"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "会话标题指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+    },
+    {
+      "label": "模型内容安全指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+    },
+    {
+      "label": "图像理解指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md"
+    },
+    {
+      "label": "ChatCompletionRequestContentPart",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part"
+    },
+    {
+      "label": "对话前缀续写",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/chat_prefix_completion.md"
+    },
+    {
+      "label": "联网工具指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+    },
+    {
+      "label": "Vision 指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md"
+    },
+    {
+      "label": "ChatCompletionRequestContentPart",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part"
+    },
+    {
+      "label": "用户元信息标记指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/latest_reminder.md"
+    },
+    {
+      "label": "FunctionParameters",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-function-parameters"
+    },
+    {
+      "label": "Tool Calls 指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+    },
+    {
+      "label": "ChatCompletionMessageToolCall",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-call"
+    },
+    {
+      "label": "ChatCompletionRequestContentPartText",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-text"
+    },
+    {
+      "label": "ChatCompletionRequestContentPartImage",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-image"
+    },
+    {
+      "label": "ChatCompletionRequestContentPartFile",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-file"
+    },
+    {
+      "label": "Tool Calls 指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+    },
+    {
+      "label": "JSON Schema 参考",
+      "url": "https://json-schema.org/understanding-json-schema/"
+    },
+    {
+      "label": "Files API",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "deepseek.chat.reference",
+    "body_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+    "body_path": "deepseek/chat/api.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+    "checked_at": "2026-12-03T11:52:28.852871+00:00",
+    "extraction_method": "official_markdown",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": null,
+  "previous_final_url": null,
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

@@ -11,6 +11,82 @@ from validate_baseline import validate
 
 
 class PipelineTests(unittest.TestCase):
+    def test_shared_source_migration_changes_and_failure_fan_out(self):
+        template = self.reg['sources'][0]
+        self.reg['sources'] = [dict(template, source_id='example-' + p, protocol=p,
+            url='https://example.org/' + p + '.md') for p in ('chat', 'anthropic', 'responses')]
+        shared = dict(template, source_id='example-thinking', page_id='thinking',
+            url='https://example.org/thinking.md')
+        self.reg['sources'].append(shared)
+        self.reg['excluded_sources'] = [dict(template, source_id='excluded',
+            url='https://example.org/excluded.md', exclusion_reason='outside scope')]
+        self.save_registry()
+        body = '# API\n\nmessages: array\nmax_tokens: 100\n'
+        common_body = [body]
+        def fetch(url, timeout):
+            text = common_body[0] if url.endswith('thinking.md') else body
+            if isinstance(text, Exception):
+                raise text
+            return text.encode(), url, 200, {'Content-Type':'text/markdown'}
+        def batch(name):
+            with patch.object(run_daily.collect, 'read_url', side_effect=fetch) as reader:
+                result = run_daily.run(self.registry, self.state, None, name)
+            self.assertEqual(reader.call_count, 4)  # one fetch for the shared source, no excluded fetch
+            return self.state / 'runs' / name, result
+        batch('old-layout')
+        shared.update(protocol='common', applies_to=['chat', 'anthropic', 'responses'])
+        self.save_registry()
+        root, _ = batch('new-layout')
+        manifest = json.loads((root / 'manifest.json').read_text())
+        doc = next(d for d in manifest['documents'] if d['source_id']=='example-thinking')
+        self.assertEqual(doc['change_status'], 'unchanged')
+        self.assertEqual(doc['body_path'], 'example/common/thinking.md')
+        self.assertEqual(manifest['removed_source_ids'], [])
+        self.assertFalse((root / 'example/chat/thinking.md').exists())
+        for protocol in ('chat', 'anthropic', 'responses'):
+            index = json.loads((root / 'example' / protocol / 'index.json').read_text())
+            self.assertEqual(index['shared_sources'], ['example-thinking'])
+            self.assertIn('example-thinking', index['sources'])
+        common_body[0] = body.replace('100', '200')
+        root, _ = batch('changed')
+        changes = json.loads((root / 'changes.json').read_text())
+        changed = next(d for d in changes['documents'] if d['source_id']=='example-thinking')
+        self.assertEqual(changed['change_status'], 'content_changed')
+        self.assertEqual(changed['affected_protocols'], ['chat', 'anthropic', 'responses'])
+        self.assertTrue((root / changed['diff_path']).is_file())
+        common_body[0] = TimeoutError('shared doc unavailable')
+        root, summary = batch('failed')
+        self.assertEqual(summary['failed'], 1)
+        for protocol in ('chat', 'anthropic', 'responses'):
+            index = json.loads((root / 'example' / protocol / 'index.json').read_text())
+            self.assertEqual(index['coverage_status'], 'incomplete')
+        path = root / 'example/chat/index.json'
+        index = json.loads(path.read_text()); index['sources'].remove('example-thinking')
+        path.write_text(json.dumps(index))
+        with self.assertRaisesRegex(ValueError, 'Slot source mismatch'):
+            validate(root / 'manifest.json')
+
+    def test_common_source_requires_valid_protocol_scope(self):
+        self.reg['sources'][0]['protocol'] = 'common'
+        for applies in (None, [], ['common'], ['chat', 'chat']):
+            self.reg['sources'][0]['applies_to'] = applies
+            self.save_registry()
+            with self.assertRaisesRegex(ValueError, 'applies_to'):
+                self.run_batch('invalid-common')
+        self.assertFalse((self.state / 'runs/invalid-common').exists())
+
+    def test_native_markdown_uses_case_insensitive_content_type(self):
+        self.reg['sources'][0]['expected_content_type'] = 'text/markdown'
+        self.save_registry()
+        with patch.object(run_daily.collect, 'read_url', return_value=(b'# API\nmessages: array, model: string\n', 'https://example.org/chat.md', 200, {'content-type':'text/markdown; charset=utf-8'})):
+            summary = run_daily.run(self.registry, self.state, None, 'native')
+        self.assertEqual(summary['fetched'], 1)
+        manifest = json.loads((self.state / summary['manifest_path']).read_text())
+        self.assertIn('text/markdown', manifest['documents'][0]['attempts'][0]['content_type'])
+        with patch.object(run_daily.collect, 'read_url', return_value=(b'<html>messages are not an API doc</html>', 'https://example.org/chat.md', 200, {'content-type':'text/html'})):
+            summary = run_daily.run(self.registry, self.state, None, 'fake-md')
+        self.assertEqual(summary['failed'], 1)
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)

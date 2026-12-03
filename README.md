@@ -8,7 +8,7 @@
 
 ## 先看什么
 
-最新来源复核：华为已定位官方 Markdown 索引及 Responses API 参考；详情与下载状态见下方 Markdown 清单。历史基线保留当时的结果，不代表本次复核结论。
+最新来源复核：八家来源均已核查下载方式，详情见下方Markdown清单；DeepSeek已按确认方案切换为7份官方MD和公共目录。历史基线保留当时的结果，不代表本次复核结论。
 
 - [全部厂商的协议文档与官方 Markdown 入口](OFFICIAL_DOC_URLS.md)
 - [百度 Responses 目录阅读导航](baselines/2026-12-03-initial/baidu/responses/README.md)
@@ -23,6 +23,21 @@
 - [给第二个 skill 的交接契约](skills/collect-model-api-docs/references/contract.md)
 - [GitHub 自动采集](https://github.com/criti777/API-docs-666/actions/workflows/collect.yml)
 - [自动采集历史 snapshots 分支](https://github.com/criti777/API-docs-666/tree/snapshots)（首次云端运行保存成功后出现）
+
+## DeepSeek：三个协议目录＋公共目录
+
+[查看实际下载的新结构样本](baselines/2026-12-03-deepseek-md/deepseek/README.md)。此批次只更新DeepSeek，七份MD全部成功下载；其他厂商和历史批次保留原记录。
+
+| 目录 | 正文文件 |
+|---|---|
+| `deepseek/chat/` | `api.md` |
+| `deepseek/anthropic/` | `api.md`、`compatibility.md` |
+| `deepseek/responses/` | `api.md`、`compatibility.md` |
+| `deepseek/common/` | `thinking-mode.md`、`tool-calls.md` |
+
+公共指南只保存一份，三个协议的index.json引用其source_id。JSON输出和上下文缓存指南保留在sources.json的excluded_sources中，不参加常规采集。当前配置共60条活动来源，其中DeepSeek7条；原62条首批材料不重写。其他厂商的新MD入口仍待逐家确认接入。
+
+新批次采用交接格式v2，支持common/applies_to；历史v1仍可校验和用作差异基线。公共文档变化时，changes.json列出affected_protocols，供第二个skill判断重查范围。
 
 ## 两种运行方式
 

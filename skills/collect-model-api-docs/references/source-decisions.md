@@ -16,3 +16,7 @@
 - 华为中国站本轮HTTP及浏览器403；网页阅读服务可分段读取。若走此备用路径，依行号连续采集到Total lines，记录所有分段，去掉正文外导航；标freshness=cached_unknown，不能称为实时基线。
 - 硅基当前静态HTML中部分嵌套Array Item容器为空。保存原始HTML仍不等于已拿到这些字段，须官方schema或浏览器展开补采。将抓取状态与字段完整性分开；暂不把静态正文标comparison_ready。当前取得的API正文为英文，不冒充中文。
 - 火山文档有`div[aria-hidden="true"][hidden="until-found"]`重复搜索副本。仅在检查每行文字都存在于保留DOM后移除这种副本；保留其他隐藏参数分支。不要全删button，button可能含模型页签或HTTP状态码。
+
+## DeepSeek目录复核更新（2026-12-03）
+
+用户确认保留7份活动MD，全部通过官方Markdown直接采集。Chat主参考、Anthropic主参考与兼容指南、Responses主参考与兼容指南分别放三个协议目录；thinking_mode、tool_calls跨协议，放common。JSON输出指南主要规则已被API参考覆盖，缓存机制暂不纳入字段对比，二者保留在excluded_sources。官方原文整份保存，不摘录、不合并；README说明额外信息所在，适用关系通过applies_to表达。

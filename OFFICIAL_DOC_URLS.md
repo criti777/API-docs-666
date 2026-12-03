@@ -4,7 +4,7 @@
 
 本清单替代旧版 `OFFICIAL_DOC_URLS.txt`。每家按协议列出官网页面、官方MD或其他原生来源、下载实测结果，方便人工复核。
 
-**本轮更新的是来源复核清单。采集配置、采集器及历史快照尚未切换到这些新入口。下载成功也不等于嵌套字段、响应和流式事件已逐项审完。**
+**DeepSeek已按用户确认切换到7份官方MD及common目录；其余厂商本轮仍是来源复核清单，尚未切换采集入口。历史快照保留原记录。下载成功不等于字段完整性审核通过。**
 
 ## 结果总览
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | 华为云 | V2、OpenAI兼容，各1页 | 1页 | 1页，新补入 | 4个官方MD入口；本环境直连403 |
 | 火山方舟 | 1页 | Messages、Token计数，2页 | 4份操作参考＋4份流式说明＋迁移指南，9页 | 12/12官方MD下载成功 |
-| DeepSeek | 参考＋4份能力指南，5页 | 参考＋兼容指南，2页 | 参考＋兼容指南，2页 | 9/9官方MD下载成功 |
+| DeepSeek | 主参考1页 | 参考＋兼容指南，2页 | 参考＋兼容指南，2页 | 加common两页：7份纳入采集；另2份已下载但排除 |
 | 智谱 | 参考＋兼容指南，2页 | 兼容指南，1页 | 4份操作参考＋兼容指南，5页 | 8/8官方MD成功；另有2份OpenAPI JSON |
 | 百炼 | 1页 | 1页 | 4份操作参考＋兼容指南，5页 | 7/7官方MD下载成功 |
 | 百度 | 文本、视觉，2页 | 中国站、国际站指南，2页 | 7份正文入口＋4个重复别名 | 未确认独立MD；参数JSON及指南正文JSON均可获取 |
@@ -84,33 +84,43 @@ Responses按用途分为：创建/查询详情/查询输入项/删除四份接�
 
 ## DeepSeek
 
-9/9官方MD均已直接下载成功。链接来自各官网页面的“打开 Markdown”控件。根目录及中文目录的llms.txt本次404，不影响这些MD链接成立。
+找到9份官方MD，均已下载验证。用户确认纳入7份，另2份保留来源但退出常规采集。公共指南完整保存一份，不摘录、不拼接。
 
-接口参考与兼容指南互补，都保留。工具调用指南虽然原清单归在Chat下，但正文也涉及Anthropic与Responses，后续应跨协议引用同一份来源。
+[查看实际新结构样本](baselines/2026-12-03-deepseek-md/deepseek/README.md)。
 
 ### Chat Completions
 
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
+| 保存路径 | 官网网页 | 官方MD | 用途 |
 |---|---|---|---|
-| Chat Completions API | [网页](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md) | 200；text/markdown；49,886字节 |
-| 思考模式 | [网页](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md) | 200；text/markdown；12,195字节 |
-| Tool Calls | [网页](https://api-docs.deepseek.com/zh-cn/guides/tool_calls/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md) | 200；text/markdown；19,284字节 |
-| JSON Output | [网页](https://api-docs.deepseek.com/zh-cn/guides/json_mode/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/json_mode.md) | 200；text/markdown；2,072字节 |
-| 上下文硬盘缓存 | [网页](https://api-docs.deepseek.com/zh-cn/guides/kv_cache/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md) | 200；text/markdown；4,538字节 |
+| `chat/api.md` | [网页](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md) | 主接口参考 |
 
 ### Anthropic Messages
 
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
+| 保存路径 | 官网网页 | 官方MD | 用途 |
 |---|---|---|---|
-| Messages API | [网页](https://api-docs.deepseek.com/zh-cn/api/create-message/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-message.md) | 200；text/markdown；70,432字节 |
-| 使用 Anthropic API | [网页](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md) | 200；text/markdown；28,246字节 |
+| `anthropic/api.md` | [网页](https://api-docs.deepseek.com/zh-cn/api/create-message/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-message.md) | 主接口参考 |
+| `anthropic/compatibility.md` | [网页](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md) | 协议兼容说明 |
 
 ### Responses API
 
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
+| 保存路径 | 官网网页 | 官方MD | 用途 |
 |---|---|---|---|
-| Responses API | [网页](https://api-docs.deepseek.com/zh-cn/api/create-response/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-response.md) | 200；text/markdown；40,444字节 |
-| 使用 Responses API | [网页](https://api-docs.deepseek.com/zh-cn/guides/responses_api/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/responses_api.md) | 200；text/markdown；27,195字节 |
+| `responses/api.md` | [网页](https://api-docs.deepseek.com/zh-cn/api/create-response/) | [官方MD](https://api-docs.deepseek.com/zh-cn/api/create-response.md) | 主接口参考 |
+| `responses/compatibility.md` | [网页](https://api-docs.deepseek.com/zh-cn/guides/responses_api/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/responses_api.md) | 协议兼容说明 |
+
+### 公共指南（供三个协议引用）
+
+| 保存路径 | 官网网页 | 官方MD | 用途 |
+|---|---|---|---|
+| `common/thinking-mode.md` | [网页](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md) | 跨协议思考模式/强度 |
+| `common/tool-calls.md` | [网页](https://api-docs.deepseek.com/zh-cn/guides/tool_calls/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md) | 跨协议工具调用；含strict约束 |
+
+### 保留来源、暂不采集
+
+| 文档 | 官网网页 | 官方MD | 排除原因 |
+|---|---|---|---|
+| json_mode | [网页](https://api-docs.deepseek.com/zh-cn/guides/json_mode/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/json_mode.md) | 主要协议说明已被Chat API参考覆盖；暂不纳入常规采集。 |
+| kv_cache | [网页](https://api-docs.deepseek.com/zh-cn/guides/kv_cache/) | [官方MD](https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md) | 缓存统计字段已在API参考中；缓存运行机制暂不在协议字段比较范围。 |
 
 ## 智谱开放平台
 
@@ -276,4 +286,4 @@ Responses按用途分为：创建/查询详情/查询输入项/删除四份接�
 4. 同一份共用文档或别名只保存一份正文，在协议目录索引中引用。
 5. 每次校验状态码、内容类型和关键结构；下载失败保留上次成功版本并明确标为旧数据，不能误报文档删除或未变化。
 
-以上是后续接入方案。本次提交仅更新本清单；没有声称采集器已经完成这些适配，也没有将未完成逐字段审核的页面标为comparison_ready。
+DeepSeek已完成官方MD、公共目录及排除项适配；其他厂商的上述接入方式仍是后续方案。未将未经逐字段审核的页面标为comparison_ready。

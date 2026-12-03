@@ -19,7 +19,7 @@ description: 发现、核实并抓取华为云、火山、DeepSeek、智谱、�
 
 1. **核实厂商身份和产品。** 从官方首页/文档目录进入；搜索仅用于发现。不要使用名称相似的第三方代理作为官方资料。例如 BigModel.io 不等同于智谱 bigmodel.cn。天翼云当前种子为星辰 TokenHub；不混入已停止维护的一站式智算平台旧文档。
 2. **枚举页面集合。** 打开官方文档目录、llms.txt 或站点地图。找到创建接口参考，再沿正文及相邻协议目录收集请求字段、响应对象、流式事件、兼容性说明、鉴权、错误码和必要的模型限制。Responses 还要检查查询/删除/输入项等相关操作。记录检查过的目录、查询词、候选URL及处理理由。不要无限爬全站。
-3. **区分页面关系。** 标为 primary、complements、alias、variant 或 unresolved。API参考和指南通常互补；明确参考页不是仅凭标题最长或字段最多来选。只有经过比对才能标 alias；保留URL关联。遇到冲突保留两份正文，说明冲突位置及版本/地域差异，不能自行挑一个覆盖另一个。
+3. **区分页面关系。** 将跨协议指南放到common并记录applies_to，协议专属说明留在对应目录；排除重复或当前范围外的指南时放入excluded_sources并解释原因。保留原source_id以延续历史。 标为 primary、complements、alias、variant 或 unresolved。API参考和指南通常互补；明确参考页不是仅凭标题最长或字段最多来选。只有经过比对才能标 alias；保留URL关联。遇到冲突保留两份正文，说明冲突位置及版本/地域差异，不能自行挑一个覆盖另一个。
 4. **检查来源可读性并采集。** 优先官方 Markdown/OpenAPI 导出，其次静态正文，最后浏览器可见正文/官方PDF或分页读取。不要将搜索摘要当快照。网页有折叠对象、模型页签、union 分支或懒加载时，验证嵌套参数、响应及流式事件实际被收全；必要时获取官方schema/展开页签。不要通过未经验证的第三方代理绕过访问限制。
 5. **运行确定性采集器。** 检查 Python 环境是否有 `beautifulsoup4` 和 `markdownify`，必要时按 `scripts/requirements.txt` 安装到任务环境，避免渲染库版本变化制造假diff。复制种子清单到本轮工作区再按发现修改，不让旧运行反向污染种子。运行：
 
@@ -44,7 +44,7 @@ description: 发现、核实并抓取华为云、火山、DeepSeek、智谱、�
 
 ## 输出说明
 
-读取 `references/contract.md`。目录为 `<批次>/<厂商>/{chat,anthropic,responses}/`，每个协议下面可有多份正文。输出包括 `manifest.json`、`source-review.md`、每槽 `index.json`、每页正文/原始响应/元数据。对比skill以manifest为入口，不能依赖对话记忆或文件名猜测。
+读取 `references/contract.md`。目录为 `<批次>/<厂商>/{chat,anthropic,responses,common}/`，每个协议下面可有多份正文；跨协议来源放同级common目录，仅保存一份，通过applies_to及协议index引用。输出包括 `manifest.json`、`source-review.md`、每槽 `index.json`、每页正文/原始响应/元数据。对比skill以manifest为入口，不能依赖对话记忆或文件名猜测。
 
 最终报告已核实入口、正文成功/失败数量、完整性待审项、来源歧义与证据。不要将“已保存核心页”声称为“全平台全部参数文档已覆盖”。
 

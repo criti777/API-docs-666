@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "checked_on": "2026-12-03",
   "scope": "公开模型推理接口文档；非SDK实测；中国站优先，国际站单独标记。",
   "vendors": {
@@ -320,7 +320,7 @@
       "source_id": "deepseek.chat.reference",
       "vendor": "deepseek",
       "protocol": "chat",
-      "page_id": "reference",
+      "page_id": "api",
       "variant": "default",
       "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
       "role": "api_reference",
@@ -328,20 +328,24 @@
       "note": "",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [
-        "model",
-        "Request",
-        "Responses"
+        "# Chat Completions API",
+        "POST /chat/completions",
+        "messages"
       ],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.responses.reference",
       "vendor": "deepseek",
       "protocol": "responses",
-      "page_id": "reference",
+      "page_id": "api",
       "variant": "default",
       "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
       "role": "api_reference",
@@ -349,20 +353,24 @@
       "note": "",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [
-        "model",
-        "Request",
-        "Responses"
+        "# Responses API",
+        "POST /responses",
+        "input"
       ],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-response.md"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.anthropic.reference",
       "vendor": "deepseek",
       "protocol": "anthropic",
-      "page_id": "reference",
+      "page_id": "api",
       "variant": "default",
       "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
       "role": "api_reference",
@@ -370,20 +378,24 @@
       "note": "",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [
-        "model",
-        "Request",
-        "Responses"
+        "# Messages API",
+        "POST /anthropic/v1/messages",
+        "messages"
       ],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.responses.compatibility-guide",
       "vendor": "deepseek",
       "protocol": "responses",
-      "page_id": "compatibility-guide",
+      "page_id": "compatibility",
       "variant": "default",
       "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
       "role": "compatibility_guide",
@@ -391,16 +403,20 @@
       "note": "与API参考互补，不能二选一。",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.anthropic.compatibility-guide",
       "vendor": "deepseek",
       "protocol": "anthropic",
-      "page_id": "compatibility-guide",
+      "page_id": "compatibility",
       "variant": "default",
       "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
       "role": "compatibility_guide",
@@ -408,78 +424,66 @@
       "note": "与API参考互补，不能二选一。",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.chat.thinking_mode",
       "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "thinking_mode",
-      "variant": "default",
+      "protocol": "common",
+      "page_id": "thinking-mode",
+      "variant": "cross-protocol",
       "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
       "role": "capability_guide",
       "relationship": "complements",
-      "note": "",
+      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md"
+      ],
+      "applies_to": [
+        "chat",
+        "anthropic",
+        "responses"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "deepseek.chat.tool_calls",
       "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "tool_calls",
-      "variant": "default",
+      "protocol": "common",
+      "page_id": "tool-calls",
+      "variant": "cross-protocol",
       "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
       "role": "capability_guide",
       "relationship": "complements",
-      "note": "",
+      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
       "locale": "zh-CN",
       "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
       "review_status": "content_review_required",
       "required_markers": [],
-      "min_chars": 300
-    },
-    {
-      "source_id": "deepseek.chat.json_mode",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "json_mode",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300
-    },
-    {
-      "source_id": "deepseek.chat.kv_cache",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "kv_cache",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+      ],
+      "applies_to": [
+        "chat",
+        "anthropic",
+        "responses"
+      ],
+      "expected_content_type": "text/markdown"
     },
     {
       "source_id": "zhipu.chat.compatibility-guide",
@@ -1294,6 +1298,50 @@
       "protocol": "chat",
       "variant": "maas-v1",
       "reason": "用户明确排除拟废弃V1，保留V2/OpenAI。"
+    }
+  ],
+  "excluded_sources": [
+    {
+      "source_id": "deepseek.chat.json_mode",
+      "vendor": "deepseek",
+      "protocol": "chat",
+      "page_id": "json_mode",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
+      "role": "capability_guide",
+      "relationship": "complements",
+      "note": "",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/json_mode.md"
+      ],
+      "exclusion_reason": "主要协议说明已被Chat API参考覆盖；暂不纳入常规采集。"
+    },
+    {
+      "source_id": "deepseek.chat.kv_cache",
+      "vendor": "deepseek",
+      "protocol": "chat",
+      "page_id": "kv_cache",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
+      "role": "capability_guide",
+      "relationship": "complements",
+      "note": "",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+      ],
+      "exclusion_reason": "缓存统计字段已在API参考中；缓存运行机制暂不在协议字段比较范围。"
     }
   ]
 }

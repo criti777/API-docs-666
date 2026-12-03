@@ -13,6 +13,20 @@ except ImportError:
 from public_content import redact, redact_values, PUBLIC_VERSION
 VERSION = '1.3.0'
 PROTOCOLS = ('chat', 'anthropic', 'responses')
+SCHEMA_VERSION = '2.0'
+
+def affected_protocols(source):
+    return source['applies_to'] if source['protocol'] == 'common' else [source['protocol']]
+
+def validate_source(source):
+    for key in ('vendor', 'page_id', 'source_id'):
+        safe_id(source[key])
+    if source['protocol'] not in (*PROTOCOLS, 'common'):
+        raise ValueError('Invalid protocol')
+    if source['protocol'] == 'common':
+        applies = source.get('applies_to')
+        if not isinstance(applies, list) or not applies or any(p not in PROTOCOLS for p in applies) or len(applies) != len(set(applies)):
+            raise ValueError('common source requires unique valid applies_to protocols')
 def now(): return dt.datetime.now(dt.timezone.utc).isoformat()
 def digest(b): return hashlib.sha256(b).hexdigest()
 def dump(p, data): p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -86,7 +100,10 @@ def capture(source, root, previous, timeout):
             (root/base).mkdir(parents=True,exist_ok=True)
             if not public:
                 (root/rel).parent.mkdir(parents=True,exist_ok=True); (root/rel).write_bytes(raw)
-            attempt.update(http_status=code,final_url=final,raw_path=None if public else str(rel),raw_sha256=digest(raw),content_type=headers.get('Content-Type',''))
+            attempt.update(http_status=code,final_url=final,raw_path=None if public else str(rel),raw_sha256=digest(raw),content_type=next((v for k,v in headers.items() if k.lower()=='content-type'),''))
+            expected_type=source.get('expected_content_type')
+            if expected_type and attempt['content_type'].split(';')[0].strip().lower()!=expected_type:
+                raise ValueError('UNEXPECTED_CONTENT_TYPE: '+attempt['content_type'])
             body, method, links,canonical=extract(raw,final,source,attempt['content_type'])
             if public:
                 body=redact(body); links=redact_values(links)
@@ -135,16 +152,30 @@ def render(root, manifest):
     for vendor,label in reg['vendors'].items():
         cells=[]
         for p in PROTOCOLS:
-            subset=[d for d in docs if d['vendor']==vendor and d['protocol']==p]
+            subset=[d for d in docs if d['vendor']==vendor and p in affected_protocols(d)]
             gaps=[g['reason'] for g in reg['gaps'] if g['vendor']==vendor and g['protocol']==p]
             cell=f"{sum(d['fetch_status']=='fetched' for d in subset)}/{len(subset)} 页已抓取" if subset else '未定位明确文档'
             if gaps:cell+='；存在待核验项'
             cells.append(cell)
             directory=root/vendor/p; directory.mkdir(parents=True,exist_ok=True)
-            slot={'vendor':vendor,'protocol':p,'sources':[d['source_id'] for d in subset], 'gaps':gaps,'coverage_status':'incomplete' if gaps or any(d['fetch_status']!='fetched' for d in subset) or not subset else 'core_pages_captured_review_pending'}
-            if subset and not gaps and all(d.get('comparison_ready') for d in subset):slot['coverage_status']='reviewed_core_scope'
+            slot={'vendor':vendor,'protocol':p,'sources':[d['source_id'] for d in subset], 'direct_sources':[d['source_id'] for d in subset if d['protocol']==p], 'shared_sources':[d['source_id'] for d in subset if d['protocol']=='common'], 'gaps':gaps,'coverage_status':'incomplete' if gaps or any(d['fetch_status']!='fetched' for d in subset) or not any(d['protocol']==p for d in subset) else 'core_pages_captured_review_pending'}
+            if any(d['protocol']==p for d in subset) and not gaps and all(d.get('comparison_ready') for d in subset):slot['coverage_status']='reviewed_core_scope'
             dump(directory/'index.json',slot)
         lines.append('| '+label+' | '+' | '.join(cells)+' |')
+        common=[d for d in docs if d['vendor']==vendor and d['protocol']=='common']
+        if common:
+            dump(root/vendor/'common'/'index.json',{'vendor':vendor,'protocol':'common','sources':[d['source_id'] for d in common],'applies_to':{d['source_id']:affected_protocols(d) for d in common}})
+        readme=['# '+label+' 文档基线','','三个协议目录分别保存接口参考及协议专属说明。common为跨协议公共来源，只保存一份；各协议index.json的sources包含应读取的公共来源ID。通过manifest.json解析ID及正文路径，不要只扫描协议目录。','','| 目录 | 文件 | 用途 | 适用协议 | 官方来源 |','|---|---|---|---|---|']
+        for d in docs:
+            if d['vendor']!=vendor: continue
+            body=f"[{d['page_id']}.md]({d['protocol']}/{d['page_id']}.md)" if d.get('body_path') else d['page_id']+'（抓取失败）'
+            readme.append(f"| {d['protocol']} | {body} | {d['role']} | {', '.join(affected_protocols(d))} | [网页]({d['url']}) |")
+        excluded=[s for s in reg.get('excluded_sources',[]) if s['vendor']==vendor]
+        if excluded:
+            readme+=['','## 暂不采集的来源','','| 来源 | 原因 |','|---|---|']
+            for s in excluded:readme.append(f"| [{s['page_id']}]({s['url']}) | {s['exclusion_reason']} |")
+        readme+=['','正文通过下载检查不等于字段完整性已经核验。公共文档中各章节适用范围以原文为准，不能把某协议的行为推广到全部协议。']
+        (root/vendor/'README.md').write_text('\n'.join(readme)+'\n',encoding='utf-8')
     for vendor,label in reg['vendors'].items():
         lines+=['',f'## {label}','', '| 协议 | 页面 | 角色 / 变体 | 状态 | 官方 URL |','|---|---|---|---|---|']
         for d in docs:
@@ -165,8 +196,7 @@ def main():
     paths=[(s['vendor'],s['protocol'],s['page_id']) for s in reg['sources']]
     if len(paths)!=len(set(paths)):raise SystemExit('Duplicate output path')
     for s in reg['sources']:
-        safe_id(s['vendor']);safe_id(s['page_id']);safe_id(s['source_id'])
-        if s['protocol'] not in PROTOCOLS:raise ValueError('Invalid protocol')
+        validate_source(s)
     previous={}
     if args.previous:
         old=json.loads(Path(args.previous).read_text());previous={d['source_id']:d for d in old['documents']}
@@ -177,7 +207,7 @@ def main():
     root.mkdir(parents=True);start=now()
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(args.workers,8))) as pool:
         docs=list(pool.map(lambda s:capture(s,root,previous,args.timeout),reg['sources']))
-    manifest={'schema_version':'1.0','run_id':root.name,'started_at':start,'completed_at':now(),'normalizer_version':VERSION,'previous_manifest':os.path.relpath(Path(args.previous).resolve(),root) if args.previous else None,'registry':reg,'documents':docs,'removed_source_ids':sorted(set(previous)-set(ids))}
+    manifest={'schema_version':SCHEMA_VERSION,'run_id':root.name,'started_at':start,'completed_at':now(),'normalizer_version':VERSION,'previous_manifest':os.path.relpath(Path(args.previous).resolve(),root) if args.previous else None,'registry':reg,'documents':docs,'removed_source_ids':sorted(set(previous)-set(ids))}
     dump(root/'manifest.json',manifest);render(root,manifest)
     print(json.dumps({'output':str(root),'fetched':sum(d['fetch_status']=='fetched' for d in docs),'total':len(docs),'failures':[{'source_id':d['source_id'],'attempts':d['attempts']} for d in docs if d['fetch_status']!='fetched']},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

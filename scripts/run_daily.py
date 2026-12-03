@@ -51,6 +51,7 @@ def emit_changes(root: Path, manifest: dict, previous_manifest: Path | None) -> 
     for doc in manifest['documents']:
         entry = {k: doc.get(k) for k in ('source_id', 'vendor', 'protocol', 'variant', 'url', 'fetch_status', 'freshness', 'review_status', 'change_status', 'previous_check_failed')}
         entry['checked_at'] = doc['checked_at']
+        entry['affected_protocols'] = collect.affected_protocols(doc)
         old = old_docs.get(doc['source_id'])
         if doc['change_status'] == 'content_changed' and old:
             old_path = resolve_previous_body(old, previous_manifest)
@@ -66,7 +67,7 @@ def emit_changes(root: Path, manifest: dict, previous_manifest: Path | None) -> 
                 entry['diff_unavailable'] = 'Previous successful body is unavailable; hash change alone is not a semantic finding.'
         records.append(entry)
     counts = Counter(d['change_status'] for d in manifest['documents'])
-    result = {'schema_version': '1.0', 'run_id': manifest['run_id'], 'kind': 'document_text_changes_only', 'counts': dict(counts), 'documents': records, 'registry_removed_sources': manifest['removed_source_ids']}
+    result = {'schema_version': collect.SCHEMA_VERSION, 'run_id': manifest['run_id'], 'kind': 'document_text_changes_only', 'counts': dict(counts), 'documents': records, 'registry_removed_sources': manifest['removed_source_ids']}
     collect.dump(root / 'changes.json', result)
     lines = ['# 本轮文档采集结果', '', f"批次：{manifest['run_id']}", '', '这里只检测网页正文变化，不输出协议支持或跨厂商字段结论。', '', f"成功取得正文：{sum(d['fetch_status'] == 'fetched' for d in manifest['documents'])}/{len(manifest['documents'])}；字段完整性仍按每页审核状态处理。", '', '| 页面 | 状态 | 说明 |', '|---|---|---|']
     for d in records:
@@ -96,9 +97,8 @@ def run(registry_path: Path, state: Path, seed: Path | None, run_id: str, worker
         if not ids:
             raise ValueError('Registry has no sources')
         for d in reg['sources']:
-            for key in ('source_id', 'vendor', 'page_id'):
-                collect.safe_id(d[key])
-            if d['protocol'] not in collect.PROTOCOLS or d['vendor'] not in reg['vendors']:
+            collect.validate_source(d)
+            if d['vendor'] not in reg['vendors']:
                 raise ValueError('Invalid vendor/protocol')
         root = state / 'runs' / run_id
         if root.exists():
@@ -134,7 +134,7 @@ def run(registry_path: Path, state: Path, seed: Path | None, run_id: str, worker
             if d.get('known_extraction_gaps') and d['fetch_status'] == 'fetched':
                 d.update(review_status='partial', comparison_ready=False, review_note=d['known_extraction_gaps'])
             collect.dump(root / d['vendor'] / d['protocol'] / (d['page_id'] + '.meta.json'), d)
-        manifest = {'schema_version': '1.0', 'run_id': run_id, 'started_at': started, 'completed_at': collect.now(), 'normalizer_version': collect.VERSION + ('-public' if not include_raw else ''), 'previous_manifest': relative(previous_manifest, root) if previous_manifest else None, 'registry': reg, 'documents': docs, 'removed_source_ids': sorted(set(previous) - set(ids))}
+        manifest = {'schema_version': collect.SCHEMA_VERSION, 'run_id': run_id, 'started_at': started, 'completed_at': collect.now(), 'normalizer_version': collect.VERSION + ('-public' if not include_raw else ''), 'previous_manifest': relative(previous_manifest, root) if previous_manifest else None, 'registry': reg, 'documents': docs, 'removed_source_ids': sorted(set(previous) - set(ids))}
         collect.dump(root / 'manifest.json', manifest)
         collect.render(root, manifest)
         validate(root / 'manifest.json')

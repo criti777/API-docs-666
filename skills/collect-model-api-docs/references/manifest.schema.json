@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "API documentation baseline manifest v1.0",
+  "title": "API documentation baseline manifest v1/v2",
   "type": "object",
   "required": [
     "schema_version",
@@ -11,7 +11,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "1.0"
+      "enum": [
+        "1.0",
+        "2.0"
+      ]
     },
     "run_id": {
       "type": "string"
@@ -52,7 +55,8 @@
             "enum": [
               "chat",
               "anthropic",
-              "responses"
+              "responses",
+              "common"
             ]
           },
           "fetch_status": {
@@ -78,9 +82,65 @@
           },
           "attempts": {
             "type": "array"
+          },
+          "applies_to": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "chat",
+                "anthropic",
+                "responses"
+              ]
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "protocol": {
+                  "const": "common"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "applies_to"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "documents": {
+            "items": {
+              "properties": {
+                "protocol": {
+                  "enum": [
+                    "chat",
+                    "anthropic",
+                    "responses"
+                  ]
+                }
+              }
+            }
           }
         }
       }
     }
-  }
+  ]
 }

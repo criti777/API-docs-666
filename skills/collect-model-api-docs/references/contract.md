@@ -1,16 +1,16 @@
-# Skill 1 → Skill 2 交接契约 v1.0
+# Skill 1 → Skill 2 交接契约 v2.0
 
 ## 输入与目录
 
-输入registry包含 schema_version、vendors、protocols、sources、gaps、exclusions。每个source至少有 source_id（永久稳定）、vendor、protocol、page_id、variant、url、role、relationship、locale、scope、official_evidence、review_status。可配置 fetch_urls（同一页面的官方表示）、selector、required_markers、min_chars。
+输入registry包含 schema_version、vendors、protocols、sources、gaps、exclusions。每个source至少有 source_id（永久稳定）、vendor、protocol、page_id、variant、url、role、relationship、locale、scope、official_evidence、review_status。可配置 fetch_urls（同一页面的官方表示）、selector、required_markers、min_chars、expected_content_type（配置时须匹配实际响应媒体类型）。
 
-输出位置：`<批次>/<vendor>/<chat|anthropic|responses>/<page_id>.md`，旁边是 `<page_id>.meta.json`。`raw/`保存原始响应，`index.json`列出本槽来源与缺口。最外层 `manifest.json` 是唯一交接入口，`source-review.md` 是可读来源报告。
+输出位置：`<批次>/<vendor>/<chat|anthropic|responses|common>/<page_id>.md`，旁边是 `<page_id>.meta.json`。`raw/`保存原始响应，`index.json`列出本槽来源与缺口。最外层 `manifest.json` 是唯一交接入口，`source-review.md` 是可读来源报告。
 
-例如华为chat下面有 v2-reference.md 与 openai-reference.md；DeepSeek responses下面有 reference.md 与 compatibility-guide.md。二者的区别分别用 variant 和 role/relationship 表示，不能通过文件数推断为多种协议。
+例如华为chat下面有 v2-reference.md 与 openai-reference.md；DeepSeek responses下面有 api.md 与 compatibility.md。二者的区别分别用 variant 和 role/relationship 表示，不能通过文件数推断为多种协议。
 
 ## Manifest
 
-- schema_version: `1.0`，不兼容升级应改变主版本。
+- schema_version: 新批次为 `2.0`；校验器继续读取历史 `1.0`。新增common文档类型，第二个skill必须识别后再消费。
 - run_id / started_at / completed_at：真实批次和UTC时间；展示日期按用户时区。
 - normalizer_version：提取器及归一化逻辑版本。
 - registry：本轮使用的全部输入清单、范围及待核验项。
@@ -54,3 +54,13 @@ gaps至少包含 vendor、protocol、status、reason、checked_urls、as_of；st
 ## 公开版规则
 
 仓库入口默认 public_capture=true，normalizer_version带-public后缀。正文中的邮箱、签名/认证URL查询值与私有资源URL会脱敏。公开批次的raw_path为null，raw_sha256保留原始响应的哈希；raw_retention=omitted_from_public_snapshot。公开版不保存原始HTML、网页脚本或阅读服务转储，因此无法仅靠公开文件重跑原始提取。私有本地可用--include-raw保存原始响应，发布脚本拒绝这种批次。不要将公开正文哈希和未脱敏正文直接比较。
+
+## 公共来源与排除项（v2）
+
+- `protocol=common` 表示存储在与三个协议同级的common目录，不是第四种API协议。必须配置非空、无重复的 `applies_to`，值仅限chat/anthropic/responses。
+- 原有source_id永久保留。例如 `deepseek.chat.thinking_mode` 迁至common后仍使用原ID；按protocol和applies_to判定归属，不解析ID字符串。只移动目录不应报告官网内容变化。
+- 每个协议index.json的 `sources` 是该协议全部输入，包括直接来源和适用的公共来源；`direct_sources`、`shared_sources` 分别列出两类ID。common/index.json列出唯一保存的公共来源及适用协议。通过manifest.documents解析ID到body_path。
+- 公共文档每轮只抓一次，不复制进各协议目录。其失败使依赖它的协议覆盖状态为incomplete；其变化在changes.json中携带 `affected_protocols`，第二个skill重新检查这些协议的相关部分。不能把公共文档里某个协议的限制套用到全部协议。
+- `registry.excluded_sources` 保留不参与常规采集的完整来源及 `exclusion_reason`。它们不生成正文、meta或每日变化记录。DeepSeek json_mode和kv_cache本轮按用户确认退出常规采集；历史快照保留。
+- 每个厂商README.md列出正文位置、用途、适用协议和官方URL；无需靠文件数量猜测协议范围。
+- DeepSeek现为7份活动MD：chat/api；anthropic/api、compatibility；responses/api、compatibility；common/thinking-mode、tool-calls。
