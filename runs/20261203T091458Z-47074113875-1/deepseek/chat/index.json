@@ -1,0 +1,13 @@
+{
+  "vendor": "deepseek",
+  "protocol": "chat",
+  "sources": [
+    "deepseek.chat.reference",
+    "deepseek.chat.thinking_mode",
+    "deepseek.chat.tool_calls",
+    "deepseek.chat.json_mode",
+    "deepseek.chat.kv_cache"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}

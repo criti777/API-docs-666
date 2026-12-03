@@ -1,0 +1,87 @@
+{
+  "source_id": "zhipu.chat.compatibility-guide",
+  "vendor": "zhipu",
+  "protocol": "chat",
+  "page_id": "compatibility-guide",
+  "variant": "default",
+  "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+  "role": "compatibility_guide",
+  "relationship": "complements",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "fetch_urls": [
+    "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+    "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction"
+  ],
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:25.387205+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+      "started_at": "2026-12-03T09:15:25.387214+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+      "raw_path": null,
+      "raw_sha256": "e34f5e5e944249197aece6b05fd65b1bf0b1668a9823a907929c98b033c60e43",
+      "content_type": "text/markdown; charset=utf-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "zhipu/chat/compatibility-guide.md",
+  "body_sha256": "f7f0aed9f630d70c36dfb1d5cc0394dc958b74d1b0aecff3a3b7257099ed3ff6",
+  "body_chars": 8707,
+  "raw_path": null,
+  "raw_sha256": "e34f5e5e944249197aece6b05fd65b1bf0b1668a9823a907929c98b033c60e43",
+  "final_url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "official_markdown",
+  "body_links": [
+    {
+      "label": "智谱开放平台",
+      "url": "https://bigmodel.cn"
+    },
+    {
+      "label": "API Keys",
+      "url": "https://bigmodel.cn/usercenter/proj-mgmt/apikeys"
+    },
+    {
+      "label": "智谱 API 文档",
+      "url": "https://docs.bigmodel.cn/cn/api/introduction.md"
+    },
+    {
+      "label": "OpenAI 官方文档",
+      "url": "https://platform.openai.com/docs"
+    },
+    {
+      "label": "Mintlify",
+      "url": "https://mintlify.com"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "zhipu.chat.compatibility-guide",
+    "body_sha256": "f7f0aed9f630d70c36dfb1d5cc0394dc958b74d1b0aecff3a3b7257099ed3ff6",
+    "body_path": "zhipu/chat/compatibility-guide.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+    "checked_at": "2026-12-03T09:15:25.387205+00:00",
+    "extraction_method": "official_markdown",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+  "previous_body_sha256": "f7f0aed9f630d70c36dfb1d5cc0394dc958b74d1b0aecff3a3b7257099ed3ff6",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

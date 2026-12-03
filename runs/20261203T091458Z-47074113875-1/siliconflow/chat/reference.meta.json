@@ -1,0 +1,121 @@
+{
+  "source_id": "siliconflow.chat.reference",
+  "vendor": "siliconflow",
+  "protocol": "chat",
+  "page_id": "reference",
+  "variant": "default",
+  "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "en",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "partial",
+  "required_markers": [
+    "model",
+    "messages"
+  ],
+  "min_chars": 300,
+  "selector": "article",
+  "known_extraction_gaps": "静态HTML部分嵌套Array Item对象未加载，需官方schema或浏览器展开补采。",
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:47.063917+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+      "started_at": "2026-12-03T09:15:47.063930+00:00",
+      "http_status": 200,
+      "final_url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+      "raw_path": null,
+      "raw_sha256": "ffb6c56c777415f250827f29676cba792a76ff6b67c63a3e31bc113d4f9c6451",
+      "content_type": "text/html; charset=utf-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "siliconflow/chat/reference.md",
+  "body_sha256": "56e82aeef5730471538ef9ab2eebaff23241d649e92dab250da43f935db905c9",
+  "body_chars": 14763,
+  "raw_path": null,
+  "raw_sha256": "ffb6c56c777415f250827f29676cba792a76ff6b67c63a3e31bc113d4f9c6451",
+  "final_url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "html:article",
+  "body_links": [
+    {
+      "label": "Authorization",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post#authorization"
+    },
+    {
+      "label": "Header Parameters",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post#header-parameters"
+    },
+    {
+      "label": "Request Body",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post#request-body"
+    },
+    {
+      "label": "Models",
+      "url": "https://cloud.siliconflow.cn/models?types=chat"
+    },
+    {
+      "label": "reasoning models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=Reasoning"
+    },
+    {
+      "label": "reasoning models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=Reasoning"
+    },
+    {
+      "label": "vision input models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=VLM"
+    },
+    {
+      "label": "reasoning models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=Reasoning"
+    },
+    {
+      "label": "reasoning models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=Reasoning"
+    },
+    {
+      "label": "Response Headers",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post#response-headers"
+    },
+    {
+      "label": "Response Body",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post#response-body"
+    },
+    {
+      "label": "Community Scenarios and Applications",
+      "url": "https://api-docs.siliconflow.cn/docs/usercases/awesome-user-cases"
+    },
+    {
+      "label": "Create a Message POST Creates a model response for the given chat conversation.",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "siliconflow.chat.reference",
+    "body_sha256": "56e82aeef5730471538ef9ab2eebaff23241d649e92dab250da43f935db905c9",
+    "body_path": "siliconflow/chat/reference.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+    "checked_at": "2026-12-03T09:15:47.063917+00:00",
+    "extraction_method": "html:article",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
+  "previous_body_sha256": "56e82aeef5730471538ef9ab2eebaff23241d649e92dab250da43f935db905c9",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1",
+  "review_note": "静态HTML部分嵌套Array Item对象未加载，需官方schema或浏览器展开补采。"
+}

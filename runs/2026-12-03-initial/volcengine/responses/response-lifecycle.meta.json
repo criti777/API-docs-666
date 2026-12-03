@@ -1,0 +1,248 @@
+{
+  "source_id": "volcengine.responses.response-lifecycle",
+  "vendor": "volcengine",
+  "protocol": "responses",
+  "page_id": "response-lifecycle",
+  "variant": "default",
+  "url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
+  "role": "streaming_reference",
+  "relationship": "complements",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [
+    "response"
+  ],
+  "min_chars": 300,
+  "selector": "#doc-viewer-container",
+  "checked_at": "2026-12-03T08:21:30.859649+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "attempts": [
+    {
+      "url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
+      "started_at": "2026-12-03T08:21:30.859667+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
+      "raw_path": null,
+      "raw_sha256": "1e5d2239a8ae23773bfa8ea139a35c87063253d832276ecb4312a2db7a897b26",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "volcengine/responses/response-lifecycle.md",
+  "body_sha256": "95889b7b73d5fc9498bf90740a7d8215d28b1d36d992609be3725ff9bf14ef2d",
+  "body_chars": 235040,
+  "raw_path": null,
+  "raw_sha256": "1e5d2239a8ae23773bfa8ea139a35c87063253d832276ecb4312a2db7a897b26",
+  "final_url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
+  "canonical_url": "https://docs.volcengine.com/docs/ark/response-lifecycle",
+  "http_status": 200,
+  "extraction_method": "html:#doc-viewer-container",
+  "body_links": [
+    {
+      "label": "流式输出",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/streaming-output"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    }
+  ],
+  "response_headers": {},
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "freshness": "live_http",
+  "last_success": {
+    "source_id": "volcengine.responses.response-lifecycle",
+    "body_sha256": "95889b7b73d5fc9498bf90740a7d8215d28b1d36d992609be3725ff9bf14ef2d",
+    "body_path": "volcengine/responses/response-lifecycle.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
+    "checked_at": "2026-12-03T08:21:30.859649+00:00",
+    "extraction_method": "html:#doc-viewer-container",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

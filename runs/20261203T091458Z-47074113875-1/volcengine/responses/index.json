@@ -1,0 +1,17 @@
+{
+  "vendor": "volcengine",
+  "protocol": "responses",
+  "sources": [
+    "volcengine.responses.create-model-responses-api",
+    "volcengine.responses.list-model-responses-api",
+    "volcengine.responses.get-response-context-api",
+    "volcengine.responses.delete-model-responses-api",
+    "volcengine.responses.response-lifecycle",
+    "volcengine.responses.output-and-text",
+    "volcengine.responses.streaming-responses-tools",
+    "volcengine.responses.audio-and-errors",
+    "volcengine.responses.migration-guide"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}

@@ -1,0 +1,76 @@
+{
+  "source_id": "bailian.responses.retrieve-a-response",
+  "vendor": "bailian",
+  "protocol": "responses",
+  "page_id": "retrieve-a-response",
+  "variant": "default",
+  "url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "selector": ".icms-help-docs-content",
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:29.398617+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+      "started_at": "2026-12-03T09:15:29.398632+00:00",
+      "http_status": 200,
+      "final_url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+      "raw_path": null,
+      "raw_sha256": "f1ff840df22576215a73779341915fe5b102d785cc9f5cb4db709b1cadd77739",
+      "content_type": "text/html;charset=UTF-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "bailian/responses/retrieve-a-response.md",
+  "body_sha256": "11bde331df3c5c7c92fba36d91031a4f84c6fa5f428774aef9fdfc859ce50ebc",
+  "body_chars": 8985,
+  "raw_path": null,
+  "raw_sha256": "f1ff840df22576215a73779341915fe5b102d785cc9f5cb4db709b1cadd77739",
+  "final_url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+  "canonical_url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+  "http_status": 200,
+  "extraction_method": "html:.icms-help-docs-content",
+  "body_links": [
+    {
+      "label": "业务空间 ID",
+      "url": "https://help.aliyun.com/zh/model-studio/regions#h2_migrate_domain"
+    },
+    {
+      "label": "创建响应",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-responses"
+    },
+    {
+      "label": "创建响应",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-responses#8b91df45f4k58"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "bailian.responses.retrieve-a-response",
+    "body_sha256": "11bde331df3c5c7c92fba36d91031a4f84c6fa5f428774aef9fdfc859ce50ebc",
+    "body_path": "bailian/responses/retrieve-a-response.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+    "checked_at": "2026-12-03T09:15:29.398617+00:00",
+    "extraction_method": "html:.icms-help-docs-content",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
+  "previous_body_sha256": "11bde331df3c5c7c92fba36d91031a4f84c6fa5f428774aef9fdfc859ce50ebc",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

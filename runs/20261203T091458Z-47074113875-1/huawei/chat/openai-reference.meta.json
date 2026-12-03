@@ -1,0 +1,57 @@
+{
+  "source_id": "huawei.chat.openai-reference",
+  "vendor": "huawei",
+  "protocol": "chat",
+  "page_id": "openai-reference",
+  "variant": "openai-compatible",
+  "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [
+    "messages",
+    "model"
+  ],
+  "min_chars": 300,
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:14:58.904404+00:00",
+  "fetch_status": "failed",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+      "started_at": "2026-12-03T09:14:58.904414+00:00",
+      "http_status": 200,
+      "final_url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+      "raw_path": null,
+      "raw_sha256": "b56be6e9e5354890308b65036afab97f64b6c7c9896410a059e4e3fe0f7d8437",
+      "content_type": "text/html; charset=utf-8",
+      "error": "BODY_SELECTOR_MISSING: .topic"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "huawei.chat.openai-reference",
+    "body_sha256": "2ca2ba3292cdb0a07f4573b8fe77b5a31848357d9c7bd760e77514c1c8e7d863",
+    "body_path": "huawei/chat/openai-reference.md",
+    "normalizer_version": "web-reader-1.0.0-public",
+    "final_url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+    "checked_at": "2026-12-03T08:21:18.590847+00:00",
+    "extraction_method": "web_reader_paginated_cached",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "../2026-12-03-initial/manifest.json"
+  },
+  "previous_normalizer_version": "web-reader-1.0.0-public",
+  "previous_final_url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+  "previous_body_sha256": "2ca2ba3292cdb0a07f4573b8fe77b5a31848357d9c7bd760e77514c1c8e7d863",
+  "change_status": "unknown_fetch_failed",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1",
+  "response_headers": {}
+}

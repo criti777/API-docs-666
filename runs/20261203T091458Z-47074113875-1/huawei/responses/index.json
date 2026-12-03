@@ -1,0 +1,9 @@
+{
+  "vendor": "huawei",
+  "protocol": "responses",
+  "sources": [],
+  "gaps": [
+    "已查中国站MaaS API概览及官方站点搜索，未找到明确Responses API入口；普通HTTP Responses说明不算此协议。"
+  ],
+  "coverage_status": "incomplete"
+}

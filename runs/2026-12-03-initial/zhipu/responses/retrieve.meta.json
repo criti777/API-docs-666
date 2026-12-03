@@ -1,0 +1,77 @@
+{
+  "source_id": "zhipu.responses.retrieve",
+  "vendor": "zhipu",
+  "protocol": "responses",
+  "page_id": "retrieve",
+  "variant": "default",
+  "url": "https://docs.bigmodel.cn/api-reference/response/查询-response",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "fetch_urls": [
+    "https://docs.bigmodel.cn/api-reference/response/查询-response.md",
+    "https://docs.bigmodel.cn/api-reference/response/查询-response"
+  ],
+  "checked_at": "2026-12-03T08:21:48.063708+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "attempts": [
+    {
+      "url": "https://docs.bigmodel.cn/api-reference/response/查询-response.md",
+      "started_at": "2026-12-03T08:21:48.063731+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.bigmodel.cn/api-reference/response/%E6%9F%A5%E8%AF%A2-response.md",
+      "raw_path": null,
+      "raw_sha256": "c58b223626e1555f4f21ed548c5a646c29da796800be1500f5b1ca52ff0bca47",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "zhipu/responses/retrieve.md",
+  "body_sha256": "4a0c391b289bbf15b2e6effee72d5fc43ffb60426da52b1f8edc246b4efbb6ed",
+  "body_chars": 12104,
+  "raw_path": null,
+  "raw_sha256": "c58b223626e1555f4f21ed548c5a646c29da796800be1500f5b1ca52ff0bca47",
+  "final_url": "https://docs.bigmodel.cn/api-reference/response/%E6%9F%A5%E8%AF%A2-response.md",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "official_markdown",
+  "body_links": [
+    {
+      "label": "Response\n    API",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/responses/introduction"
+    },
+    {
+      "label": "API\n        Keys",
+      "url": "https://bigmodel.cn/usercenter/proj-mgmt/apikeys"
+    },
+    {
+      "label": "Mintlify",
+      "url": "https://mintlify.com"
+    }
+  ],
+  "response_headers": {},
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "freshness": "live_http",
+  "last_success": {
+    "source_id": "zhipu.responses.retrieve",
+    "body_sha256": "4a0c391b289bbf15b2e6effee72d5fc43ffb60426da52b1f8edc246b4efbb6ed",
+    "body_path": "zhipu/responses/retrieve.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.bigmodel.cn/api-reference/response/%E6%9F%A5%E8%AF%A2-response.md",
+    "checked_at": "2026-12-03T08:21:48.063708+00:00",
+    "extraction_method": "official_markdown",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

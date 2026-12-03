@@ -1,0 +1,10 @@
+{
+  "vendor": "ctyun",
+  "protocol": "responses",
+  "sources": [
+    "ctyun.responses.reference",
+    "ctyun.responses.errors"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}

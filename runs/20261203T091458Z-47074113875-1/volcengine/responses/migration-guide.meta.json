@@ -1,0 +1,124 @@
+{
+  "source_id": "volcengine.responses.migration-guide",
+  "vendor": "volcengine",
+  "protocol": "responses",
+  "page_id": "migration-guide",
+  "variant": "default",
+  "url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+  "role": "compatibility_guide",
+  "relationship": "complements",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "selector": "#doc-viewer-container",
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:13.172166+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+      "started_at": "2026-12-03T09:15:13.172181+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+      "raw_path": null,
+      "raw_sha256": "4c031f9a1cb5303b39535b0759b16ebbf26ed456c912ef22e8d62b4e8179fb4c",
+      "content_type": "text/html; charset=UTF-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "volcengine/responses/migration-guide.md",
+  "body_sha256": "ca2aa45acfb78fb765d424ecd6380939201fc7eb2049ea84a820e062cc0b680b",
+  "body_chars": 17181,
+  "raw_path": null,
+  "raw_sha256": "4c031f9a1cb5303b39535b0759b16ebbf26ed456c912ef22e8d62b4e8179fb4c",
+  "final_url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+  "canonical_url": "https://docs.volcengine.com/docs/ark/responses-api-migration",
+  "http_status": 200,
+  "extraction_method": "html:#doc-viewer-container",
+  "body_links": [
+    {
+      "label": "文本生成能力",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list#text-and-code"
+    },
+    {
+      "label": "补充系统提示词",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-text-generation#6855e23d"
+    },
+    {
+      "label": "多轮对话",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/text-generation#f6222fec"
+    },
+    {
+      "label": "上下文管理",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-text-generation#6d3df616"
+    },
+    {
+      "label": "结构化输出(beta)",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/structured-output-beta"
+    },
+    {
+      "label": "结构化输出(beta)",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-structured-output"
+    },
+    {
+      "label": "设置最大输出长度",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/deep-thinking#cfc7c5a8"
+    },
+    {
+      "label": "设置最大输出长度",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#1460ba95"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/context-cache"
+    },
+    {
+      "label": "Function Calling（函数调用）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/function-calling"
+    },
+    {
+      "label": "联网搜索工具",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/web-search"
+    },
+    {
+      "label": "图像处理 Image Process",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/image-process"
+    },
+    {
+      "label": "Knowledge Search（私域知识库搜索工具）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/knowledge-search"
+    },
+    {
+      "label": "云部署 MCP / Remote MCP",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/mcp-remote-mcp"
+    },
+    {
+      "label": "MCP MarketPlace",
+      "url": "https://www.volcengine.com/mcp-marketplace"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "volcengine.responses.migration-guide",
+    "body_sha256": "ca2aa45acfb78fb765d424ecd6380939201fc7eb2049ea84a820e062cc0b680b",
+    "body_path": "volcengine/responses/migration-guide.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+    "checked_at": "2026-12-03T09:15:13.172166+00:00",
+    "extraction_method": "html:#doc-viewer-container",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
+  "previous_body_sha256": "ca2aa45acfb78fb765d424ecd6380939201fc7eb2049ea84a820e062cc0b680b",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

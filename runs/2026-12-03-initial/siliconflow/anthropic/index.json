@@ -1,0 +1,11 @@
+{
+  "vendor": "siliconflow",
+  "protocol": "anthropic",
+  "sources": [
+    "siliconflow.anthropic.reference"
+  ],
+  "gaps": [
+    "静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。"
+  ],
+  "coverage_status": "incomplete"
+}

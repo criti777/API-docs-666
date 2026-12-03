@@ -1,0 +1,102 @@
+{
+  "source_id": "baidu.anthropic.cn-compatibility-guide",
+  "vendor": "baidu",
+  "protocol": "anthropic",
+  "page_id": "cn-compatibility-guide",
+  "variant": "default",
+  "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+  "role": "compatibility_guide",
+  "relationship": "complements",
+  "locale": "zh-CN",
+  "scope": "china-site",
+  "official_evidence": "中国站千帆开发指南官方目录",
+  "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "selector": ".post",
+  "note": "当前中国站官方目录入口。",
+  "checked_at": "2026-12-03T08:28:36.861821+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+      "started_at": "2026-12-03T08:28:36.861837+00:00",
+      "http_status": 200,
+      "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+      "raw_path": null,
+      "raw_sha256": "bce32e777973d368e1889cdb8e5061f0f9d5503003a80986afd809334397baf6",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "baidu/anthropic/cn-compatibility-guide.md",
+  "body_sha256": "f231bb1c3ffb37f4707ac407b0fe3872ca593b6f2a2bf68ae51affdbbc8109fb",
+  "body_chars": 3575,
+  "raw_path": null,
+  "raw_sha256": "bce32e777973d368e1889cdb8e5061f0f9d5503003a80986afd809334397baf6",
+  "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "html:.post",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#%E6%94%AF%E6%8C%81%E8%8C%83%E5%9B%B4"
+    },
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#anthropic-api-%E8%B0%83%E7%94%A8"
+    },
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#http%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B"
+    },
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#anthropic-sdk-%E5%85%BC%E5%AE%B9"
+    },
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#claude-code%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B"
+    },
+    {
+      "label": "https://code.claude.com/docs/en/settings#environment-variables",
+      "url": "https://code.claude.com/docs/en/settings#environment-variables"
+    },
+    {
+      "label": "文档",
+      "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm9cvy6rl"
+    },
+    {
+      "label": "文档",
+      "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm9cvy6rl"
+    },
+    {
+      "label": "",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#claude-agent-sdk%E5%85%BC%E5%AE%B9"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "baidu.anthropic.cn-compatibility-guide",
+    "body_sha256": "f231bb1c3ffb37f4707ac407b0fe3872ca593b6f2a2bf68ae51affdbbc8109fb",
+    "body_path": "baidu/anthropic/cn-compatibility-guide.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+    "checked_at": "2026-12-03T08:28:36.861821+00:00",
+    "extraction_method": "html:.post",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": null,
+  "previous_final_url": null,
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

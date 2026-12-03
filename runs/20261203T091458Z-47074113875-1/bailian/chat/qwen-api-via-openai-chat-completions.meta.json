@@ -1,0 +1,344 @@
+{
+  "source_id": "bailian.chat.qwen-api-via-openai-chat-completions",
+  "vendor": "bailian",
+  "protocol": "chat",
+  "page_id": "qwen-api-via-openai-chat-completions",
+  "variant": "default",
+  "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "selector": ".icms-help-docs-content",
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:28.310575+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "started_at": "2026-12-03T09:15:28.310592+00:00",
+      "http_status": 200,
+      "final_url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "raw_path": null,
+      "raw_sha256": "957122c5733dfcf2433c8e23edaa6dacf9df908cb879cd57340da7ece9de91f0",
+      "content_type": "text/html;charset=UTF-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "bailian/chat/qwen-api-via-openai-chat-completions.md",
+  "body_sha256": "2dba2d9b975cdd5c641282e03955cd48b9291fd72c2e78dffa93f64f8ce6462d",
+  "body_chars": 88404,
+  "raw_path": null,
+  "raw_sha256": "957122c5733dfcf2433c8e23edaa6dacf9df908cb879cd57340da7ece9de91f0",
+  "final_url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+  "canonical_url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+  "http_status": 200,
+  "extraction_method": "html:.icms-help-docs-content",
+  "body_links": [
+    {
+      "label": "业务空间 ID",
+      "url": "https://help.aliyun.com/zh/model-studio/regions#h2_migrate_domain"
+    },
+    {
+      "label": "获取与配置 API Key",
+      "url": "https://help.aliyun.com/zh/model-studio/get-api-key"
+    },
+    {
+      "label": "安装 SDK",
+      "url": "https://help.aliyun.com/zh/model-studio/install-sdk"
+    },
+    {
+      "label": "百炼控制台",
+      "url": "https://bailian.console.aliyun.com/model/market"
+    },
+    {
+      "label": "视频理解（Qwen-VL）",
+      "url": "https://help.aliyun.com/zh/model-studio/vision#80dbf6ca8fh6s"
+    },
+    {
+      "label": "图像与视频理解",
+      "url": "https://help.aliyun.com/zh/model-studio/vision"
+    },
+    {
+      "label": "输入 Base64 编码的本地文件",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni#c516d1e824x03"
+    },
+    {
+      "label": "视频理解（Qwen-VL、QVQ）",
+      "url": "https://help.aliyun.com/zh/model-studio/vision#80dbf6ca8fh6s"
+    },
+    {
+      "label": "视频理解（Qwen-Omni）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni"
+    },
+    {
+      "label": "输入 Base64 编码的本地文件",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni#c516d1e824x03"
+    },
+    {
+      "label": "Qwen-VL 与 QVQ",
+      "url": "https://help.aliyun.com/zh/model-studio/vision"
+    },
+    {
+      "label": "MiniMax/MiniMax-M3.1-Flash 和 MiniMax/MiniMax-M3",
+      "url": "https://help.aliyun.com/zh/model-studio/minimax-api-by-minimax"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache#825f201c5fy6o"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4"
+    },
+    {
+      "label": "思维链摘要与加密",
+      "url": "https://help.aliyun.com/zh/model-studio/cot-summary#multi-turn"
+    },
+    {
+      "label": "前缀续写",
+      "url": "https://help.aliyun.com/zh/model-studio/partial-mode"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4"
+    },
+    {
+      "label": "流式输出",
+      "url": "https://help.aliyun.com/zh/model-studio/stream"
+    },
+    {
+      "label": "文本生成模型概述",
+      "url": "https://help.aliyun.com/zh/model-studio/text-generation#11241147efwpm"
+    },
+    {
+      "label": "非实时（Qwen-Omni）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni"
+    },
+    {
+      "label": "Qwen3.8-Omni-Flash",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni#qwen38-offline"
+    },
+    {
+      "label": "非实时（Qwen-Omni）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni"
+    },
+    {
+      "label": "非实时（Qwen-Omni）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni"
+    },
+    {
+      "label": "概述",
+      "url": "https://help.aliyun.com/zh/model-studio/text-generation"
+    },
+    {
+      "label": "概述",
+      "url": "https://help.aliyun.com/zh/model-studio/text-generation"
+    },
+    {
+      "label": "结构化输出",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-structured-output"
+    },
+    {
+      "label": "支持的模型",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-structured-output#7a8e438e89xeq"
+    },
+    {
+      "label": "获取指定格式的输出",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-structured-output#a4f5d7108anxd"
+    },
+    {
+      "label": "配置指南",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-structured-output#001cb6ae072tc"
+    },
+    {
+      "label": "处理高分辨率图像",
+      "url": "https://help.aliyun.com/zh/model-studio/vision"
+    },
+    {
+      "label": "支持的模型",
+      "url": "https://help.aliyun.com/zh/model-studio/deep-thinking#78286fdc35hlw"
+    },
+    {
+      "label": "思维链摘要与加密",
+      "url": "https://help.aliyun.com/zh/model-studio/cot-summary#enable"
+    },
+    {
+      "label": "传递思考过程",
+      "url": "https://help.aliyun.com/zh/model-studio/deep-thinking#jln7docdq5et5"
+    },
+    {
+      "label": "限制思考长度",
+      "url": "https://help.aliyun.com/zh/model-studio/deep-thinking#e7c0002fe4meu"
+    },
+    {
+      "label": "Qwen3.8 Omni",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni#qwen38-offline"
+    },
+    {
+      "label": "代码解释器",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-code-interpreter"
+    },
+    {
+      "label": "Function Calling",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-function-calling"
+    },
+    {
+      "label": "链接",
+      "url": "https://json-schema.org/understanding-json-schema"
+    },
+    {
+      "label": "并行工具调用",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-function-calling#cb6b5c484bt4x"
+    },
+    {
+      "label": "联网搜索",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search"
+    },
+    {
+      "label": "联网搜索",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search"
+    },
+    {
+      "label": "输入输出 AI 安全护栏",
+      "url": "https://help.aliyun.com/zh/model-studio/content-security"
+    },
+    {
+      "label": "业务空间维度开关",
+      "url": "https://help.aliyun.com/zh/model-studio/content-security#h2-workspace-switch"
+    },
+    {
+      "label": "生成 PPT",
+      "url": "https://help.aliyun.com/zh/model-studio/data-mining-qwen-doc#f6a7b8c9d0pp1"
+    },
+    {
+      "label": "流式输出",
+      "url": "https://help.aliyun.com/zh/model-studio/stream"
+    },
+    {
+      "label": "图像与视频理解",
+      "url": "https://help.aliyun.com/zh/model-studio/vision"
+    },
+    {
+      "label": "视觉理解",
+      "url": "https://help.aliyun.com/zh/model-studio/vision#80dbf6ca8fh6s"
+    },
+    {
+      "label": "Function Calling",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-function-calling"
+    },
+    {
+      "label": "长上下文（Qwen-Long）",
+      "url": "https://help.aliyun.com/zh/model-studio/long-context-qwen-long"
+    },
+    {
+      "label": "生成 PPT",
+      "url": "https://help.aliyun.com/zh/model-studio/data-mining-qwen-doc#f6a7b8c9d0pp1"
+    },
+    {
+      "label": "思维链摘要与加密",
+      "url": "https://help.aliyun.com/zh/model-studio/cot-summary#multi-turn"
+    },
+    {
+      "label": "吞吐预留概述",
+      "url": "https://help.aliyun.com/zh/model-studio/tpm-reservation"
+    },
+    {
+      "label": "补充说明",
+      "url": "https://help.aliyun.com/zh/model-studio/text-generation#e710782c79xqy"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache#825f201c5fy6o"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache#825f201c5fy6o"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    {
+      "label": "联网搜索",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search"
+    },
+    {
+      "label": "账单次数与 count 字段不一致",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search#faq-search-billing-count-mismatch-title"
+    },
+    {
+      "label": "思维链摘要与加密",
+      "url": "https://help.aliyun.com/zh/model-studio/cot-summary#multi-turn"
+    },
+    {
+      "label": "Qwen-Omni",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-omni"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache#825f201c5fy6o"
+    },
+    {
+      "label": "显式缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    {
+      "label": "联网搜索",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search"
+    },
+    {
+      "label": "账单次数与 count 字段不一致",
+      "url": "https://help.aliyun.com/zh/model-studio/web-search#faq-search-billing-count-mismatch-title"
+    },
+    {
+      "label": "错误码",
+      "url": "https://help.aliyun.com/zh/model-studio/error-code"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "bailian.chat.qwen-api-via-openai-chat-completions",
+    "body_sha256": "2dba2d9b975cdd5c641282e03955cd48b9291fd72c2e78dffa93f64f8ce6462d",
+    "body_path": "bailian/chat/qwen-api-via-openai-chat-completions.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+    "checked_at": "2026-12-03T09:15:28.310575+00:00",
+    "extraction_method": "html:.icms-help-docs-content",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+  "previous_body_sha256": "2dba2d9b975cdd5c641282e03955cd48b9291fd72c2e78dffa93f64f8ce6462d",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

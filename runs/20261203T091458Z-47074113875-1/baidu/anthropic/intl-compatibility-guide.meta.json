@@ -1,0 +1,104 @@
+{
+  "source_id": "baidu.anthropic.intl-compatibility-guide",
+  "vendor": "baidu",
+  "protocol": "anthropic",
+  "page_id": "intl-compatibility-guide",
+  "variant": "default",
+  "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+  "role": "candidate",
+  "relationship": "complements",
+  "note": "国际站英文文档，不能代表中国站字段；中国站入口仍待官方目录定位。",
+  "locale": "en",
+  "scope": "international",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "selector": ".post",
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:42.815726+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+      "started_at": "2026-12-03T09:15:42.815741+00:00",
+      "http_status": 200,
+      "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+      "raw_path": null,
+      "raw_sha256": "2ae5a45ee4e6fdc6bfbc2560ead98a852d547288f5496605b67387b038f1d83b",
+      "content_type": "text/html; charset=utf-8"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "baidu/anthropic/intl-compatibility-guide.md",
+  "body_sha256": "d52fff8ee46f65020279bf2e06af4d5e2df3b65ef280de1e6703c11b49c6a324",
+  "body_chars": 4572,
+  "raw_path": null,
+  "raw_sha256": "2ae5a45ee4e6fdc6bfbc2560ead98a852d547288f5496605b67387b038f1d83b",
+  "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "html:.post",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-claude-api-compatibility"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#supported-scope"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-api-calls"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#http-request-example"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-sdk-compatibility"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#claude-code-usage-example"
+    },
+    {
+      "label": "Claude Code Environment Variables",
+      "url": "https://code.claude.com/docs/en/settings#environment-variables"
+    },
+    {
+      "label": "Model Documentation",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en"
+    },
+    {
+      "label": "Model Documentation",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en"
+    },
+    {
+      "label": "",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#claude-agent-sdk-compatibility"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "baidu.anthropic.intl-compatibility-guide",
+    "body_sha256": "d52fff8ee46f65020279bf2e06af4d5e2df3b65ef280de1e6703c11b49c6a324",
+    "body_path": "baidu/anthropic/intl-compatibility-guide.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+    "checked_at": "2026-12-03T09:15:42.815726+00:00",
+    "extraction_method": "html:.post",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+  "previous_body_sha256": "d52fff8ee46f65020279bf2e06af4d5e2df3b65ef280de1e6703c11b49c6a324",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}

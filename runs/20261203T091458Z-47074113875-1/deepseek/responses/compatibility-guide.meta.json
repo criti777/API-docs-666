@@ -1,0 +1,187 @@
+{
+  "source_id": "deepseek.responses.compatibility-guide",
+  "vendor": "deepseek",
+  "protocol": "responses",
+  "page_id": "compatibility-guide",
+  "variant": "default",
+  "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+  "role": "compatibility_guide",
+  "relationship": "complements",
+  "note": "与API参考互补，不能二选一。",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [],
+  "min_chars": 300,
+  "public_capture": true,
+  "checked_at": "2026-12-03T09:15:22.236560+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "freshness": "live_http",
+  "attempts": [
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+      "started_at": "2026-12-03T09:15:22.236575+00:00",
+      "http_status": 200,
+      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+      "raw_path": null,
+      "raw_sha256": "4920a15a7f2fe640896a0f41697de0172155b5dfdb7e0a1d17dedaa4e81ab456",
+      "content_type": "text/html"
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "deepseek/responses/compatibility-guide.md",
+  "body_sha256": "12d15d861ee9520b81db25588ab93255443fc7c985d553792a9db38802f61e26",
+  "body_chars": 11536,
+  "raw_path": null,
+  "raw_sha256": "4920a15a7f2fe640896a0f41697de0172155b5dfdb7e0a1d17dedaa4e81ab456",
+  "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+  "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+  "http_status": 200,
+  "extraction_method": "html:article",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://api-docs.deepseek.com/zh-cn/"
+    },
+    {
+      "label": "打开 Markdown",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#将-deepseek-模型接入-codex"
+    },
+    {
+      "label": "接入 Codex",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#通过-responses-api-调用-deepseek-模型"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#streaming"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#image-input"
+    },
+    {
+      "label": "对话补全",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/#limits"
+    },
+    {
+      "label": "Files API",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#input_image-字段"
+    },
+    {
+      "label": "Files API",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#使用限制"
+    },
+    {
+      "label": "图像理解：限制",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/#limits"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#compatibility-details"
+    },
+    {
+      "label": "OpenAI 官方 API 手册",
+      "url": "https://developers.openai.com/api/reference/resources/responses/methods/create"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#顶层请求参数"
+    },
+    {
+      "label": "模型 & 价格",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    },
+    {
+      "label": "限速与用户隔离",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit/"
+    },
+    {
+      "label": "模型内容安全",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
+    },
+    {
+      "label": "会话标题",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
+    },
+    {
+      "label": "上下文硬盘缓存",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#multi-turn-conversation"
+    },
+    {
+      "label": "文件解析",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
+    },
+    {
+      "label": "延迟加载工具",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#tools"
+    },
+    {
+      "label": "延迟加载工具",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
+    },
+    {
+      "label": "联网工具",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#responses-api"
+    },
+    {
+      "label": "接入 Codex",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#响应字段"
+    },
+    {
+      "label": "上下文缓存",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/"
+    },
+    {
+      "label": "​",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#server-tool-usage"
+    }
+  ],
+  "response_headers": {},
+  "previous_check_failed": false,
+  "last_success": {
+    "source_id": "deepseek.responses.compatibility-guide",
+    "body_sha256": "12d15d861ee9520b81db25588ab93255443fc7c985d553792a9db38802f61e26",
+    "body_path": "deepseek/responses/compatibility-guide.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+    "checked_at": "2026-12-03T09:15:22.236560+00:00",
+    "extraction_method": "html:article",
+    "origin_manifest": "manifest.json"
+  },
+  "previous_normalizer_version": "1.3.0-public",
+  "previous_final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+  "previous_body_sha256": "12d15d861ee9520b81db25588ab93255443fc7c985d553792a9db38802f61e26",
+  "change_status": "unchanged",
+  "raw_retention": "omitted_from_public_snapshot",
+  "public_redaction_version": "1"
+}
