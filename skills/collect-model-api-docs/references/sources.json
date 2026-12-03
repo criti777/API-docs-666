@@ -1,7 +1,4 @@
 {
-  "schema_version": "2.0",
-  "checked_on": "2026-12-03",
-  "scope": "公开模型推理接口文档；非SDK实测；中国站优先，国际站单独标记。",
   "vendors": {
     "huawei": "华为云 MaaS",
     "volcengine": "火山方舟",
@@ -23,918 +20,449 @@
       "vendor": "huawei",
       "protocol": "chat",
       "page_id": "v2-reference",
-      "variant": "maas-v2",
-      "url": "https://support.huaweicloud.com/model-call-maas/model-call-019.html",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "用户明确纳入；与OpenAI兼容接口分别采集，不合并字段。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-019.md",
+      "format": "markdown",
       "required_markers": [
         "messages",
         "model"
-      ],
-      "min_chars": 300
+      ]
     },
     {
       "source_id": "huawei.chat.openai-reference",
       "vendor": "huawei",
       "protocol": "chat",
       "page_id": "openai-reference",
-      "variant": "openai-compatible",
-      "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.md",
+      "format": "markdown",
       "required_markers": [
         "messages",
         "model"
-      ],
-      "min_chars": 300
+      ]
     },
     {
       "source_id": "huawei.anthropic.messages-reference",
       "vendor": "huawei",
       "protocol": "anthropic",
       "page_id": "messages-reference",
-      "variant": "default",
-      "url": "https://support.huaweicloud.com/model-call-maas/model-call-022.html",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-022.md",
+      "format": "markdown",
       "required_markers": [
         "messages",
         "max_tokens"
-      ],
-      "min_chars": 300
+      ]
+    },
+    {
+      "source_id": "huawei.responses.reference",
+      "vendor": "huawei",
+      "protocol": "responses",
+      "page_id": "reference",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-036.md",
+      "format": "markdown",
+      "required_markers": [
+        "Responses"
+      ]
     },
     {
       "source_id": "volcengine.chat.chat-api",
       "vendor": "volcengine",
       "protocol": "chat",
       "page_id": "chat-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/chat-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/chat-api.md",
+      "format": "markdown",
       "required_markers": [
         "messages"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.anthropic.messages-api",
       "vendor": "volcengine",
       "protocol": "anthropic",
       "page_id": "messages-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/messages-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/messages-api.md",
+      "format": "markdown",
       "required_markers": [
         "messages"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.anthropic.messages-count-tokens-api",
       "vendor": "volcengine",
       "protocol": "anthropic",
       "page_id": "messages-count-tokens-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/messages-count-tokens-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/messages-count-tokens-api.md",
+      "format": "markdown",
       "required_markers": [
         "messages"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.create-model-responses-api",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "create-model-responses-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/create-model-responses-api.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.list-model-responses-api",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "list-model-responses-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/list-model-responses-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/list-model-responses-api.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.get-response-context-api",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "get-response-context-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/get-response-context-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/get-response-context-api.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.delete-model-responses-api",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "delete-model-responses-api",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/delete-model-responses-api?lang=zh",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/delete-model-responses-api.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.response-lifecycle",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "response-lifecycle",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh",
-      "role": "streaming_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/response-lifecycle.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.output-and-text",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "output-and-text",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/output-and-text?lang=zh",
-      "role": "streaming_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/output-and-text.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.streaming-responses-tools",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "streaming-responses-tools",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
-      "role": "streaming_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/streaming-responses-tools.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.audio-and-errors",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "audio-and-errors",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/audio-and-errors?lang=zh",
-      "role": "streaming_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/audio-and-errors.md",
+      "format": "markdown",
       "required_markers": [
         "response"
-      ],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      ]
     },
     {
       "source_id": "volcengine.responses.migration-guide",
       "vendor": "volcengine",
       "protocol": "responses",
       "page_id": "migration-guide",
-      "variant": "default",
-      "url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": "#doc-viewer-container"
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-migration.md",
+      "format": "markdown"
     },
     {
       "source_id": "deepseek.chat.reference",
       "vendor": "deepseek",
       "protocol": "chat",
       "page_id": "api",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+      "format": "markdown",
       "required_markers": [
         "# Chat Completions API",
         "POST /chat/completions",
         "messages"
-      ],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
-      ],
-      "expected_content_type": "text/markdown"
+      ]
     },
     {
       "source_id": "deepseek.responses.reference",
       "vendor": "deepseek",
       "protocol": "responses",
       "page_id": "api",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md",
+      "format": "markdown",
       "required_markers": [
         "# Responses API",
         "POST /responses",
         "input"
-      ],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/api/create-response.md"
-      ],
-      "expected_content_type": "text/markdown"
+      ]
     },
     {
       "source_id": "deepseek.anthropic.reference",
       "vendor": "deepseek",
       "protocol": "anthropic",
       "page_id": "api",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md",
+      "format": "markdown",
       "required_markers": [
         "# Messages API",
         "POST /anthropic/v1/messages",
         "messages"
-      ],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
-      ],
-      "expected_content_type": "text/markdown"
+      ]
     },
     {
       "source_id": "deepseek.responses.compatibility-guide",
       "vendor": "deepseek",
       "protocol": "responses",
       "page_id": "compatibility",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "与API参考互补，不能二选一。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
-      ],
-      "expected_content_type": "text/markdown"
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md",
+      "format": "markdown"
     },
     {
       "source_id": "deepseek.anthropic.compatibility-guide",
       "vendor": "deepseek",
       "protocol": "anthropic",
       "page_id": "compatibility",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "与API参考互补，不能二选一。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
-      ],
-      "expected_content_type": "text/markdown"
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md",
+      "format": "markdown"
     },
     {
       "source_id": "deepseek.chat.thinking_mode",
       "vendor": "deepseek",
       "protocol": "common",
       "page_id": "thinking-mode",
-      "variant": "cross-protocol",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md"
-      ],
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md",
+      "format": "markdown",
       "applies_to": [
         "chat",
         "anthropic",
         "responses"
-      ],
-      "expected_content_type": "text/markdown"
+      ]
     },
     {
       "source_id": "deepseek.chat.tool_calls",
       "vendor": "deepseek",
       "protocol": "common",
       "page_id": "tool-calls",
-      "variant": "cross-protocol",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
-      ],
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md",
+      "format": "markdown",
       "applies_to": [
         "chat",
         "anthropic",
         "responses"
-      ],
-      "expected_content_type": "text/markdown"
+      ]
     },
     {
       "source_id": "zhipu.chat.compatibility-guide",
       "vendor": "zhipu",
       "protocol": "chat",
       "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
-        "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction"
-      ]
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.anthropic.compatibility-guide",
       "vendor": "zhipu",
       "protocol": "anthropic",
       "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
-        "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction"
-      ]
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "format": "markdown",
+      "warning": "兼容指南，不是完整Messages字段规范。"
     },
     {
       "source_id": "zhipu.responses.compatibility-guide",
       "vendor": "zhipu",
       "protocol": "responses",
       "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/cn/guide/develop/responses/introduction",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/cn/guide/develop/responses/introduction.md",
-        "https://docs.bigmodel.cn/cn/guide/develop/responses/introduction"
-      ]
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/responses/introduction.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.chat.reference",
       "vendor": "zhipu",
       "protocol": "chat",
       "page_id": "reference",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/api-reference/模型-api/对话补全",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/api-reference/模型-api/对话补全.md",
-        "https://docs.bigmodel.cn/api-reference/模型-api/对话补全"
-      ]
+      "url": "https://docs.bigmodel.cn/api-reference/模型-api/对话补全.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.responses.create",
       "vendor": "zhipu",
       "protocol": "responses",
       "page_id": "create",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/api-reference/response/创建-response",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/api-reference/response/创建-response.md",
-        "https://docs.bigmodel.cn/api-reference/response/创建-response"
-      ]
+      "url": "https://docs.bigmodel.cn/api-reference/response/创建-response.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.responses.retrieve",
       "vendor": "zhipu",
       "protocol": "responses",
       "page_id": "retrieve",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/api-reference/response/查询-response",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/api-reference/response/查询-response.md",
-        "https://docs.bigmodel.cn/api-reference/response/查询-response"
-      ]
+      "url": "https://docs.bigmodel.cn/api-reference/response/查询-response.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.responses.input-items",
       "vendor": "zhipu",
       "protocol": "responses",
       "page_id": "input-items",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/api-reference/response/查询输入项列表",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/api-reference/response/查询输入项列表.md",
-        "https://docs.bigmodel.cn/api-reference/response/查询输入项列表"
-      ]
+      "url": "https://docs.bigmodel.cn/api-reference/response/查询输入项列表.md",
+      "format": "markdown"
     },
     {
       "source_id": "zhipu.responses.delete",
       "vendor": "zhipu",
       "protocol": "responses",
       "page_id": "delete",
-      "variant": "default",
-      "url": "https://docs.bigmodel.cn/api-reference/response/删除-response",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://docs.bigmodel.cn/api-reference/response/删除-response.md",
-        "https://docs.bigmodel.cn/api-reference/response/删除-response"
-      ]
+      "url": "https://docs.bigmodel.cn/api-reference/response/删除-response.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.chat.qwen-api-via-openai-chat-completions",
       "vendor": "bailian",
       "protocol": "chat",
       "page_id": "qwen-api-via-openai-chat-completions",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.anthropic.anthropic-api-messages",
       "vendor": "bailian",
       "protocol": "anthropic",
       "page_id": "anthropic-api-messages",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/anthropic-api-messages",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/anthropic-api-messages.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.responses.qwen-api-via-openai-responses",
       "vendor": "bailian",
       "protocol": "responses",
       "page_id": "qwen-api-via-openai-responses",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-responses",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-responses.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.responses.retrieve-a-response",
       "vendor": "bailian",
       "protocol": "responses",
       "page_id": "retrieve-a-response",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/retrieve-a-response.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.responses.delete-a-response",
       "vendor": "bailian",
       "protocol": "responses",
       "page_id": "delete-a-response",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/delete-a-response",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/delete-a-response.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.responses.list-input-items",
       "vendor": "bailian",
       "protocol": "responses",
       "page_id": "list-input-items",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/list-input-items",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/list-input-items.md",
+      "format": "markdown"
     },
     {
       "source_id": "bailian.responses.compatibility-guide",
       "vendor": "bailian",
       "protocol": "responses",
       "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://help.aliyun.com/zh/model-studio/compatibility-with-openai-responses-api",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "记录最终跳转地址，若与创建响应正文一致只标alias，不重复解释。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".icms-help-docs-content"
+      "url": "https://help.aliyun.com/zh/model-studio/compatibility-with-openai-responses-api.md",
+      "format": "markdown"
     },
     {
       "source_id": "baidu.chat.text-reference",
       "vendor": "baidu",
       "protocol": "chat",
       "page_id": "text-reference",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/wmwbl48n4",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/wmwbl48n4.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.create",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "create",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/dmwbl48vd",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/dmwbl48vd.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.response-object",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "response-object",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/pmwbl48ta",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/pmwbl48ta.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.retrieve",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "retrieve",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/tmwbl48q1",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/tmwbl48q1.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.input-items",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "input-items",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/emwbl4911",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/emwbl4911.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.delete",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "delete",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/Ymwbl48ru",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/Ymwbl48ru.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "baidu.responses.streaming",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "streaming",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-api/s/mmwbl48xk",
-      "role": "streaming_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/mmwbl48xk.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     },
     {
       "source_id": "ctyun.chat.reference",
       "vendor": "ctyun",
       "protocol": "chat",
       "page_id": "reference",
-      "variant": "default",
       "url": "https://www.ctyun.cn/document/11061839/11099156",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "产品归属：天翼云星辰TokenHub运营服务平台；官方目录当前列出三协议。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
+      "format": "html",
       "selector": "#mdContent"
     },
     {
@@ -942,17 +470,8 @@
       "vendor": "ctyun",
       "protocol": "anthropic",
       "page_id": "reference",
-      "variant": "default",
       "url": "https://www.ctyun.cn/document/11061839/11099117",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "产品归属：天翼云星辰TokenHub运营服务平台；官方目录当前列出三协议。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
+      "format": "html",
       "selector": "#mdContent"
     },
     {
@@ -960,418 +479,72 @@
       "vendor": "ctyun",
       "protocol": "responses",
       "page_id": "reference",
-      "variant": "default",
       "url": "https://www.ctyun.cn/document/11061839/11101268",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "产品归属：天翼云星辰TokenHub运营服务平台；官方目录当前列出三协议。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
+      "format": "html",
       "selector": "#mdContent"
     },
     {
       "source_id": "ctyun.chat.errors",
       "vendor": "ctyun",
-      "protocol": "chat",
+      "protocol": "common",
       "page_id": "errors",
-      "variant": "default",
       "url": "https://www.ctyun.cn/document/11061839/11099345",
-      "role": "error_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": "#mdContent"
-    },
-    {
-      "source_id": "ctyun.anthropic.errors",
-      "vendor": "ctyun",
-      "protocol": "anthropic",
-      "page_id": "errors",
-      "variant": "default",
-      "url": "https://www.ctyun.cn/document/11061839/11099345",
-      "role": "error_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": "#mdContent"
-    },
-    {
-      "source_id": "ctyun.responses.errors",
-      "vendor": "ctyun",
-      "protocol": "responses",
-      "page_id": "errors",
-      "variant": "default",
-      "url": "https://www.ctyun.cn/document/11061839/11099345",
-      "role": "error_reference",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": "#mdContent"
+      "format": "html",
+      "selector": "#mdContent",
+      "applies_to": [
+        "chat",
+        "anthropic",
+        "responses"
+      ]
     },
     {
       "source_id": "siliconflow.chat.reference",
       "vendor": "siliconflow",
       "protocol": "chat",
       "page_id": "reference",
-      "variant": "default",
       "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "en",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "format": "html",
+      "selector": "article",
       "required_markers": [
         "model",
         "messages"
       ],
-      "min_chars": 300,
-      "selector": "article",
-      "known_extraction_gaps": "静态HTML部分嵌套Array Item对象未加载，需官方schema或浏览器展开补采。"
+      "warning": "静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。"
     },
     {
       "source_id": "siliconflow.anthropic.reference",
       "vendor": "siliconflow",
       "protocol": "anthropic",
       "page_id": "reference",
-      "variant": "default",
       "url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "en",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
+      "format": "html",
+      "selector": "article",
       "required_markers": [
         "model",
         "messages"
       ],
-      "min_chars": 300,
-      "selector": "article",
-      "known_extraction_gaps": "静态HTML部分嵌套Array Item对象未加载，需官方schema或浏览器展开补采。"
+      "warning": "静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。"
     },
     {
       "source_id": "baidu.responses.usage-guide",
       "vendor": "baidu",
       "protocol": "responses",
       "page_id": "usage-guide",
-      "variant": "default",
       "url": "https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "locale": "zh-CN",
-      "scope": "china-site",
-      "official_evidence": "中国站千帆开发指南官方目录",
-      "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "note": "当前中国站官方目录入口。",
-      "official_md_url": "https://cloud.baidu.com/api/doc/4mi400l1m.md",
-      "native_export_note": "官方MD导出入口已实测200；API页导出仍含JSON和HTML，当前正文提取适配尚未切换，日常抓取仍用网页。"
+      "format": "html",
+      "selector": ".post"
     }
   ],
   "gaps": [
     {
-      "vendor": "huawei",
-      "protocol": "responses",
-      "status": "not_found",
-      "reason": "已查中国站MaaS API概览及官方站点搜索，未找到明确Responses API入口；普通HTTP Responses说明不算此协议。",
-      "checked_urls": [
-        "https://support.huaweicloud.com/api-maas/api-maas-0002.html"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "zhipu",
+      "vendor": "baidu",
       "protocol": "anthropic",
-      "status": "partial",
-      "reason": "已确认Claude兼容指南；本轮官方索引未见独立的Messages完整字段参考，不套用Anthropic原厂字段。",
-      "checked_urls": [
-        "https://docs.bigmodel.cn/llms.txt",
-        "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction"
-      ],
-      "as_of": "2026-12-03"
+      "reason": "未找到完整API字段规范；配置教程不采集。"
     },
     {
       "vendor": "siliconflow",
       "protocol": "responses",
-      "status": "not_found",
-      "reason": "检查当前官方API目录及官方域名搜索，暂未找到Responses接口参考；不等于不支持。",
-      "checked_urls": [
-        "https://api-docs.siliconflow.cn/docs/api/chat-completions-post",
-        "https://api-docs.siliconflow.cn/docs/api/messages-post"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "siliconflow",
-      "protocol": "chat",
-      "status": "partial",
-      "reason": "静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。",
-      "checked_urls": [
-        "https://api-docs.siliconflow.cn/docs/api/chat-completions-post"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "siliconflow",
-      "protocol": "anthropic",
-      "status": "partial",
-      "reason": "静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。",
-      "checked_urls": [
-        "https://api-docs.siliconflow.cn/docs/api/messages-post"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "huawei",
-      "protocol": "chat",
-      "status": "partial",
-      "reason": "实时HTTP及浏览器返回403；已保存官方网页阅读服务的完整分段正文，但缓存时效未知。",
-      "checked_urls": [
-        "https://support.huaweicloud.com/model-call-maas/model-call-019.html",
-        "https://support.huaweicloud.com/model-call-maas/model-call-021.html"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "huawei",
-      "protocol": "anthropic",
-      "status": "partial",
-      "reason": "实时HTTP及浏览器返回403；已保存官方网页阅读服务的完整分段正文，但缓存时效未知。",
-      "checked_urls": [
-        "https://support.huaweicloud.com/model-call-maas/model-call-022.html"
-      ],
-      "as_of": "2026-12-03"
-    },
-    {
-      "vendor": "baidu",
-      "protocol": "anthropic",
-      "status": "not_found",
-      "reason": "未找到完整Anthropic API字段规范；按用户确认留空，接入指南不作为字段参考。",
-      "checked_urls": [
-        "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp"
-      ],
-      "as_of": "2026-12-03"
-    }
-  ],
-  "exclusions": [
-    {
-      "vendor": "huawei",
-      "protocol": "chat",
-      "variant": "maas-v1",
-      "reason": "用户明确排除拟废弃V1，保留V2/OpenAI。"
-    }
-  ],
-  "excluded_sources": [
-    {
-      "source_id": "deepseek.chat.json_mode",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "json_mode",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/json_mode.md"
-      ],
-      "exclusion_reason": "主要协议说明已被Chat API参考覆盖；暂不纳入常规采集。"
-    },
-    {
-      "source_id": "deepseek.chat.kv_cache",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "kv_cache",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "fetch_urls": [
-        "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
-      ],
-      "exclusion_reason": "缓存统计字段已在API参考中；缓存运行机制暂不在协议字段比较范围。"
-    },
-    {
-      "source_id": "baidu.chat.vision-reference",
-      "vendor": "baidu",
-      "protocol": "chat",
-      "page_id": "vision-reference",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/ymwbl48ky.md",
-      "exclusion_reason": "用户限定Chat仅文本生成。"
-    },
-    {
-      "source_id": "baidu.responses.candidate-create-a",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-create-a",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "alias_of": "baidu.responses.create",
-      "official_md_url": "https://cloud.baidu.com/api/doc/omwbqlrbd.md",
-      "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
-    },
-    {
-      "source_id": "baidu.responses.candidate-create-b",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-create-b",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "alias_of": "baidu.responses.create",
-      "official_md_url": "https://cloud.baidu.com/api/doc/Pmwbk7e69.md",
-      "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
-    },
-    {
-      "source_id": "baidu.responses.candidate-object",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-object",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "alias_of": "baidu.responses.response-object",
-      "official_md_url": "https://cloud.baidu.com/api/doc/6mwbqlfvg.md",
-      "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
-    },
-    {
-      "source_id": "baidu.responses.candidate-stream",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-stream",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-      "role": "candidate",
-      "relationship": "complements",
-      "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/smwbqlg4b.md",
-      "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
-    },
-    {
-      "source_id": "baidu.anthropic.intl-compatibility-guide",
-      "vendor": "baidu",
-      "protocol": "anthropic",
-      "page_id": "intl-compatibility-guide",
-      "variant": "default",
-      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-      "role": "candidate",
-      "relationship": "complements",
-      "note": "国际站英文文档，不能代表中国站字段；中国站入口仍待官方目录定位。",
-      "locale": "en",
-      "scope": "international",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "official_md_url": "https://cloud.baidu.com/api/doc/tmv7krpfw.md",
-      "exclusion_reason": "用户确认：未找到完整Anthropic API字段规范，指南不作为接口参考。"
-    },
-    {
-      "source_id": "baidu.anthropic.cn-compatibility-guide",
-      "vendor": "baidu",
-      "protocol": "anthropic",
-      "page_id": "cn-compatibility-guide",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "locale": "zh-CN",
-      "scope": "china-site",
-      "official_evidence": "中国站千帆开发指南官方目录",
-      "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "note": "当前中国站官方目录入口。",
-      "official_md_url": "https://cloud.baidu.com/api/doc/6mh3e6gjp.md",
-      "exclusion_reason": "用户确认：未找到完整Anthropic API字段规范，指南不作为接口参考。"
+      "reason": "尚未找到明确官方文档，不等于不支持。"
     }
   ]
 }

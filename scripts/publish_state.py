@@ -72,7 +72,7 @@ def main():
         if os.environ.get('GITHUB_STEP_SUMMARY'):
             report = 'https://github.com/' + repo + '/blob/snapshots/' + latest['report_path']
             with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as handle:
-                handle.write(f"### 本轮采集\n\n正文抓取 {latest['fetched']}/{latest['total']}；失败 {latest['failed']}。\n\n[查看变化与待核验项]({report})\n\nHTTP成功不等于字段完整性通过。\n")
+                handle.write(f"### 本轮采集\n\n正文抓取 {latest['fetched']}/{latest['total']}；失败 {latest['failed']}。\n\n[查看采集报告与缺口]({report})\n\nHTTP成功不等于字段完整性通过。\n")
 
 
 if __name__ == '__main__':
