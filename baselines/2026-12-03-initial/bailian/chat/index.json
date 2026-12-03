@@ -4,6 +4,10 @@
   "sources": [
     "bailian.chat.qwen-api-via-openai-chat-completions"
   ],
+  "direct_sources": [
+    "bailian.chat.qwen-api-via-openai-chat-completions"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }

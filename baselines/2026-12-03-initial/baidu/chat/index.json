@@ -5,6 +5,11 @@
     "baidu.chat.text-reference",
     "baidu.chat.vision-reference"
   ],
+  "direct_sources": [
+    "baidu.chat.text-reference",
+    "baidu.chat.vision-reference"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }

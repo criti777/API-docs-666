@@ -3,7 +3,17 @@
   "protocol": "anthropic",
   "sources": [
     "deepseek.anthropic.reference",
+    "deepseek.anthropic.compatibility-guide",
+    "deepseek.chat.thinking_mode",
+    "deepseek.chat.tool_calls"
+  ],
+  "direct_sources": [
+    "deepseek.anthropic.reference",
     "deepseek.anthropic.compatibility-guide"
+  ],
+  "shared_sources": [
+    "deepseek.chat.thinking_mode",
+    "deepseek.chat.tool_calls"
   ],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"

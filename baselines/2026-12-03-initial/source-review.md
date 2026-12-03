@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 华为云 MaaS | 2/2 页已抓取；存在待核验项 | 1/1 页已抓取；存在待核验项 | 未定位明确文档；存在待核验项 |
 | 火山方舟 | 1/1 页已抓取 | 2/2 页已抓取 | 9/9 页已抓取 |
-| DeepSeek | 5/5 页已抓取 | 2/2 页已抓取 | 2/2 页已抓取 |
+| DeepSeek | 3/3 页已抓取 | 4/4 页已抓取 | 4/4 页已抓取 |
 | 智谱开放平台 | 2/2 页已抓取 | 1/1 页已抓取；存在待核验项 | 5/5 页已抓取 |
 | 阿里云百炼 | 1/1 页已抓取 | 1/1 页已抓取 | 5/5 页已抓取 |
 | 百度千帆 | 2/2 页已抓取 | 2/2 页已抓取；存在待核验项 | 11/11 页已抓取 |
@@ -44,15 +44,13 @@
 
 | 协议 | 页面 | 角色 / 变体 | 状态 | 官方 URL |
 |---|---|---|---|---|
-| chat | reference | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/) |
-| responses | reference | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-response/) |
-| anthropic | reference | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-message/) |
-| responses | compatibility-guide | compatibility_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/responses_api/) |
-| anthropic | compatibility-guide | compatibility_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/) |
-| chat | thinking_mode | capability_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/) |
-| chat | tool_calls | capability_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/tool_calls/) |
-| chat | json_mode | capability_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/json_mode/) |
-| chat | kv_cache | capability_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/kv_cache/) |
+| chat | api | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/) |
+| responses | api | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-response/) |
+| anthropic | api | api_reference / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/api/create-message/) |
+| responses | compatibility | compatibility_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/responses_api/) |
+| anthropic | compatibility | compatibility_guide / default | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/) |
+| common | thinking-mode | capability_guide / cross-protocol | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/) |
+| common | tool-calls | capability_guide / cross-protocol | fetched | [官方页面](https://api-docs.deepseek.com/zh-cn/guides/tool_calls/) |
 
 ## 智谱开放平台
 

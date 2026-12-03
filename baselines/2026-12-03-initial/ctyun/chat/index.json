@@ -5,6 +5,11 @@
     "ctyun.chat.reference",
     "ctyun.chat.errors"
   ],
+  "direct_sources": [
+    "ctyun.chat.reference",
+    "ctyun.chat.errors"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }

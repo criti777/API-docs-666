@@ -8,6 +8,14 @@
     "bailian.responses.list-input-items",
     "bailian.responses.compatibility-guide"
   ],
+  "direct_sources": [
+    "bailian.responses.qwen-api-via-openai-responses",
+    "bailian.responses.retrieve-a-response",
+    "bailian.responses.delete-a-response",
+    "bailian.responses.list-input-items",
+    "bailian.responses.compatibility-guide"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }

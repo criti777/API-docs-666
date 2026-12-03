@@ -4,6 +4,10 @@
   "sources": [
     "siliconflow.anthropic.reference"
   ],
+  "direct_sources": [
+    "siliconflow.anthropic.reference"
+  ],
+  "shared_sources": [],
   "gaps": [
     "静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。"
   ],

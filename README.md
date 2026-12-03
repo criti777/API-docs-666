@@ -8,7 +8,7 @@
 
 ## 先看什么
 
-最新来源复核：八家来源均已核查下载方式，详情见下方Markdown清单；DeepSeek已按确认方案切换为7份官方MD和公共目录。历史基线保留当时的结果，不代表本次复核结论。
+最新来源复核：八家来源均已核查下载方式，详情见下方Markdown清单；DeepSeek已按确认方案切换为7份官方MD和公共目录。initial按用户确认逐家更新，各页保留实际采集时间。
 
 - [全部厂商的协议文档与官方 Markdown 入口](OFFICIAL_DOC_URLS.md)
 - [百度 Responses 目录阅读导航](baselines/2026-12-03-initial/baidu/responses/README.md)
@@ -16,7 +16,7 @@
 `state/` 是本地运行后生成的输出目录，已被 Git 忽略，所以刚 clone 的仓库里没有它。云端运行结果在独立的 `snapshots` 分支。
 
 - [官方文档入口总表与已知问题](docs/official-sources.md)
-- [首批 62 个页面记录及采集状态](baselines/2026-12-03-initial/source-review.md)
+- [当前基线页面记录及采集状态](baselines/2026-12-03-initial/source-review.md)
 - [首批材料目录](baselines/2026-12-03-initial/)
 - [Skill 的完整工作流程](skills/collect-model-api-docs/SKILL.md)
 - [可维护的来源清单 sources.json](skills/collect-model-api-docs/references/sources.json)
@@ -26,7 +26,7 @@
 
 ## DeepSeek：三个协议目录＋公共目录
 
-[查看实际下载的新结构样本](baselines/2026-12-03-deepseek-md/deepseek/README.md)。此批次只更新DeepSeek，七份MD全部成功下载；其他厂商和历史批次保留原记录。
+[查看实际下载的新结构样本](baselines/2026-12-03-initial/deepseek/README.md)。按用户要求直接更新initial中的DeepSeek，七份MD全部成功下载；其他厂商保留原采集结果。
 
 | 目录 | 正文文件 |
 |---|---|
@@ -35,7 +35,7 @@
 | `deepseek/responses/` | `api.md`、`compatibility.md` |
 | `deepseek/common/` | `thinking-mode.md`、`tool-calls.md` |
 
-公共指南只保存一份，三个协议的index.json引用其source_id。JSON输出和上下文缓存指南保留在sources.json的excluded_sources中，不参加常规采集。当前配置共60条活动来源，其中DeepSeek7条；原62条首批材料不重写。其他厂商的新MD入口仍待逐家确认接入。
+公共指南只保存一份，三个协议的index.json引用其source_id。JSON输出和上下文缓存指南保留在sources.json的excluded_sources中，不参加常规采集。当前配置共60条活动来源，其中DeepSeek7条；initial现为60条活动来源记录，旧DeepSeek材料已替换。其他厂商的新MD入口仍待逐家确认接入。
 
 新批次采用交接格式v2，支持common/applies_to；历史v1仍可校验和用作差异基线。公共文档变化时，changes.json列出affected_protocols，供第二个skill判断重查范围。
 

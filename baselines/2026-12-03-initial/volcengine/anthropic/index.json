@@ -5,6 +5,11 @@
     "volcengine.anthropic.messages-api",
     "volcengine.anthropic.messages-count-tokens-api"
   ],
+  "direct_sources": [
+    "volcengine.anthropic.messages-api",
+    "volcengine.anthropic.messages-count-tokens-api"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }

@@ -1,12 +1,12 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "run_id": "run-20261203-01",
   "started_at": "2026-12-03T08:21:18.584115+00:00",
   "completed_at": "2026-12-03T08:29:11.256454+00:00",
   "normalizer_version": "1.3.0-public",
   "previous_manifest": null,
   "registry": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
     "checked_on": "2026-12-03",
     "scope": "公开模型推理接口文档；非SDK实测；中国站优先，国际站单独标记。",
     "vendors": {
@@ -322,171 +322,6 @@
         "required_markers": [],
         "min_chars": 300,
         "selector": "#doc-viewer-container"
-      },
-      {
-        "source_id": "deepseek.chat.reference",
-        "vendor": "deepseek",
-        "protocol": "chat",
-        "page_id": "reference",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-        "role": "api_reference",
-        "relationship": "primary",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [
-          "model",
-          "Request",
-          "Responses"
-        ],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.responses.reference",
-        "vendor": "deepseek",
-        "protocol": "responses",
-        "page_id": "reference",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-        "role": "api_reference",
-        "relationship": "primary",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [
-          "model",
-          "Request",
-          "Responses"
-        ],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.anthropic.reference",
-        "vendor": "deepseek",
-        "protocol": "anthropic",
-        "page_id": "reference",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-        "role": "api_reference",
-        "relationship": "primary",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [
-          "model",
-          "Request",
-          "Responses"
-        ],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.responses.compatibility-guide",
-        "vendor": "deepseek",
-        "protocol": "responses",
-        "page_id": "compatibility-guide",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-        "role": "compatibility_guide",
-        "relationship": "complements",
-        "note": "与API参考互补，不能二选一。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.anthropic.compatibility-guide",
-        "vendor": "deepseek",
-        "protocol": "anthropic",
-        "page_id": "compatibility-guide",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-        "role": "compatibility_guide",
-        "relationship": "complements",
-        "note": "与API参考互补，不能二选一。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.chat.thinking_mode",
-        "vendor": "deepseek",
-        "protocol": "chat",
-        "page_id": "thinking_mode",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-        "role": "capability_guide",
-        "relationship": "complements",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.chat.tool_calls",
-        "vendor": "deepseek",
-        "protocol": "chat",
-        "page_id": "tool_calls",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-        "role": "capability_guide",
-        "relationship": "complements",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.chat.json_mode",
-        "vendor": "deepseek",
-        "protocol": "chat",
-        "page_id": "json_mode",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-        "role": "capability_guide",
-        "relationship": "complements",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
-      },
-      {
-        "source_id": "deepseek.chat.kv_cache",
-        "vendor": "deepseek",
-        "protocol": "chat",
-        "page_id": "kv_cache",
-        "variant": "default",
-        "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-        "role": "capability_guide",
-        "relationship": "complements",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300
       },
       {
         "source_id": "zhipu.chat.compatibility-guide",
@@ -1206,6 +1041,175 @@
         "min_chars": 300,
         "selector": ".post",
         "note": "当前中国站官方目录入口。"
+      },
+      {
+        "source_id": "deepseek.chat.reference",
+        "vendor": "deepseek",
+        "protocol": "chat",
+        "page_id": "api",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
+        "role": "api_reference",
+        "relationship": "primary",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [
+          "# Chat Completions API",
+          "POST /chat/completions",
+          "messages"
+        ],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.responses.reference",
+        "vendor": "deepseek",
+        "protocol": "responses",
+        "page_id": "api",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
+        "role": "api_reference",
+        "relationship": "primary",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [
+          "# Responses API",
+          "POST /responses",
+          "input"
+        ],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/api/create-response.md"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.anthropic.reference",
+        "vendor": "deepseek",
+        "protocol": "anthropic",
+        "page_id": "api",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
+        "role": "api_reference",
+        "relationship": "primary",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [
+          "# Messages API",
+          "POST /anthropic/v1/messages",
+          "messages"
+        ],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.responses.compatibility-guide",
+        "vendor": "deepseek",
+        "protocol": "responses",
+        "page_id": "compatibility",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+        "role": "compatibility_guide",
+        "relationship": "complements",
+        "note": "与API参考互补，不能二选一。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.anthropic.compatibility-guide",
+        "vendor": "deepseek",
+        "protocol": "anthropic",
+        "page_id": "compatibility",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
+        "role": "compatibility_guide",
+        "relationship": "complements",
+        "note": "与API参考互补，不能二选一。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.chat.thinking_mode",
+        "vendor": "deepseek",
+        "protocol": "common",
+        "page_id": "thinking-mode",
+        "variant": "cross-protocol",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+        "role": "capability_guide",
+        "relationship": "complements",
+        "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md"
+        ],
+        "applies_to": [
+          "chat",
+          "anthropic",
+          "responses"
+        ],
+        "expected_content_type": "text/markdown"
+      },
+      {
+        "source_id": "deepseek.chat.tool_calls",
+        "vendor": "deepseek",
+        "protocol": "common",
+        "page_id": "tool-calls",
+        "variant": "cross-protocol",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
+        "role": "capability_guide",
+        "relationship": "complements",
+        "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+        ],
+        "applies_to": [
+          "chat",
+          "anthropic",
+          "responses"
+        ],
+        "expected_content_type": "text/markdown"
       }
     ],
     "gaps": [
@@ -1299,6 +1303,50 @@
         "protocol": "chat",
         "variant": "maas-v1",
         "reason": "用户明确排除拟废弃V1，保留V2/OpenAI。"
+      }
+    ],
+    "excluded_sources": [
+      {
+        "source_id": "deepseek.chat.json_mode",
+        "vendor": "deepseek",
+        "protocol": "chat",
+        "page_id": "json_mode",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
+        "role": "capability_guide",
+        "relationship": "complements",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/json_mode.md"
+        ],
+        "exclusion_reason": "主要协议说明已被Chat API参考覆盖；暂不纳入常规采集。"
+      },
+      {
+        "source_id": "deepseek.chat.kv_cache",
+        "vendor": "deepseek",
+        "protocol": "chat",
+        "page_id": "kv_cache",
+        "variant": "default",
+        "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
+        "role": "capability_guide",
+        "relationship": "complements",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "fetch_urls": [
+          "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+        ],
+        "exclusion_reason": "缓存统计字段已在API参考中；缓存运行机制暂不在协议字段比较范围。"
       }
     ]
   },
@@ -3163,1439 +3211,6 @@
         "final_url": "https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh",
         "checked_at": "2026-12-03T08:21:35.938066+00:00",
         "extraction_method": "html:#doc-viewer-container",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.chat.reference",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "reference",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [
-        "model",
-        "Request",
-        "Responses"
-      ],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:35.993245+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-          "started_at": "2026-12-03T08:21:35.993259+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-          "raw_path": null,
-          "raw_sha256": "4f56cc537cd1be717ad9d2517b033e1fc4aa23272afe43ce01d18115310cf703",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/chat/reference.md",
-      "body_sha256": "6b2d05a841796373429ae29dfd5539ba737a3050bc5695b77f3c12a068b5286a",
-      "body_chars": 24961,
-      "raw_path": null,
-      "raw_sha256": "4f56cc537cd1be717ad9d2517b033e1fc4aa23272afe43ce01d18115310cf703",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/#request"
-        },
-        {
-          "label": "图像理解指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api"
-        },
-        {
-          "label": "对话前缀续写",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/chat_prefix_completion"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#chat-completions-api"
-        },
-        {
-          "label": "Vision 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api"
-        },
-        {
-          "label": "用户元信息标记指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/latest_reminder/"
-        },
-        {
-          "label": "模型 & 价格",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#chat-completions-api"
-        },
-        {
-          "label": "Tool Calls 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/"
-        },
-        {
-          "label": "JSON Schema 参考",
-          "url": "https://json-schema.org/understanding-json-schema/"
-        },
-        {
-          "label": "Tool Calls 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#chat-completions-api"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#read-links"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
-        },
-        {
-          "label": "会话标题指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
-        },
-        {
-          "label": "限速与隔离",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/#responses"
-        },
-        {
-          "label": "联网工具 - 引用",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#citations"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#chat-completions-api"
-        },
-        {
-          "label": "会话标题指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety#handling-refusals"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#chat-completions-api"
-        },
-        {
-          "label": "联网工具 - 引用",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#citations"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#chat-completions-api"
-        },
-        {
-          "label": "会话标题指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety#handling-refusals"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#chat-completions-api"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.chat.reference",
-        "body_sha256": "6b2d05a841796373429ae29dfd5539ba737a3050bc5695b77f3c12a068b5286a",
-        "body_path": "deepseek/chat/reference.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
-        "checked_at": "2026-12-03T08:21:35.993245+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.responses.reference",
-      "vendor": "deepseek",
-      "protocol": "responses",
-      "page_id": "reference",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [
-        "model",
-        "Request",
-        "Responses"
-      ],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:38.319611+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-          "started_at": "2026-12-03T08:21:38.319628+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-          "raw_path": null,
-          "raw_sha256": "d664c92642c550acf07d76e8dd79e85a29796f8704515212483b4c9fdf49486e",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/responses/reference.md",
-      "body_sha256": "8babd4ac7e7ad14bb5f58c9aee629fefb881b5acf219e4c4112ba683a6b7ea77",
-      "body_chars": 27060,
-      "raw_path": null,
-      "raw_sha256": "d664c92642c550acf07d76e8dd79e85a29796f8704515212483b4c9fdf49486e",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md"
-        },
-        {
-          "label": "Responses API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/#request"
-        },
-        {
-          "label": "文件解析",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#responses-api"
-        },
-        {
-          "label": "Responses API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#multi-turn-conversation"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api"
-        },
-        {
-          "label": "文件解析指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api"
-        },
-        {
-          "label": "文件解析指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#responses-api"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "Tool Calls 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/"
-        },
-        {
-          "label": "JSON Schema 参考",
-          "url": "https://json-schema.org/understanding-json-schema/"
-        },
-        {
-          "label": "Responses API 指南",
-          "url": "https://api-docs.deepseek.com/guides/responses_api#streaming"
-        },
-        {
-          "label": "Responses API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#responses-api"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "Tool Calls 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/"
-        },
-        {
-          "label": "JSON Schema 参考",
-          "url": "https://json-schema.org/understanding-json-schema/"
-        },
-        {
-          "label": "限速与用户隔离",
-          "url": "https://api-docs.deepseek.com/quick_start/rate_limit"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
-        },
-        {
-          "label": "会话标题指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/#responses"
-        },
-        {
-          "label": "上下文硬盘缓存",
-          "url": "https://api-docs.deepseek.com/guides/kv_cache"
-        },
-        {
-          "label": "服务端工具用量",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#server-tool-usage"
-        },
-        {
-          "label": "Responses API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#streaming"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.responses.reference",
-        "body_sha256": "8babd4ac7e7ad14bb5f58c9aee629fefb881b5acf219e4c4112ba683a6b7ea77",
-        "body_path": "deepseek/responses/reference.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
-        "checked_at": "2026-12-03T08:21:38.319611+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.anthropic.reference",
-      "vendor": "deepseek",
-      "protocol": "anthropic",
-      "page_id": "reference",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [
-        "model",
-        "Request",
-        "Responses"
-      ],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:39.900940+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-          "started_at": "2026-12-03T08:21:39.900957+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-          "raw_path": null,
-          "raw_sha256": "32a669ce59da48919d664233ebceb975901f8bda3b78286f60c8b2cac3d19e32",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/anthropic/reference.md",
-      "body_sha256": "309b0d49adb112501d0df63360a8d2da10c4db40977f4dce3933791373596cc8",
-      "body_chars": 45764,
-      "raw_path": null,
-      "raw_sha256": "32a669ce59da48919d664233ebceb975901f8bda3b78286f60c8b2cac3d19e32",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
-        },
-        {
-          "label": "Anthropic API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/#request"
-        },
-        {
-          "label": "Files API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api#anthropic-compatible-files-api"
-        },
-        {
-          "label": "Anthropic API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api"
-        },
-        {
-          "label": "视觉理解指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/"
-        },
-        {
-          "label": "Files API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api#anthropic-compatible-files-api"
-        },
-        {
-          "label": "文件解析指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api"
-        },
-        {
-          "label": "视觉理解指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/"
-        },
-        {
-          "label": "Files API 指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api#anthropic-compatible-files-api"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#response-blocks"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#response-blocks"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "用户元信息标记指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/latest_reminder/"
-        },
-        {
-          "label": "模型 & 价格",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#read-links"
-        },
-        {
-          "label": "限流与隔离",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
-        },
-        {
-          "label": "会话标题指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/#responses"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#response-blocks"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#response-blocks"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/#handling-refusals"
-        },
-        {
-          "label": "服务端工具用量",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#server-tool-usage"
-        },
-        {
-          "label": "流式输出",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#streaming"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#response-blocks"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#response-blocks"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/#handling-refusals"
-        },
-        {
-          "label": "服务端工具用量",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#server-tool-usage"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#response-blocks"
-        },
-        {
-          "label": "联网工具指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#response-blocks"
-        },
-        {
-          "label": "模型内容安全指南",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/#handling-refusals"
-        },
-        {
-          "label": "服务端工具用量",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#server-tool-usage"
-        },
-        {
-          "label": "错误码",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/error_codes/"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.anthropic.reference",
-        "body_sha256": "309b0d49adb112501d0df63360a8d2da10c4db40977f4dce3933791373596cc8",
-        "body_path": "deepseek/anthropic/reference.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
-        "checked_at": "2026-12-03T08:21:39.900940+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.responses.compatibility-guide",
-      "vendor": "deepseek",
-      "protocol": "responses",
-      "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "与API参考互补，不能二选一。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:40.407660+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-          "started_at": "2026-12-03T08:21:40.407684+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-          "raw_path": null,
-          "raw_sha256": "4920a15a7f2fe640896a0f41697de0172155b5dfdb7e0a1d17dedaa4e81ab456",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/responses/compatibility-guide.md",
-      "body_sha256": "12d15d861ee9520b81db25588ab93255443fc7c985d553792a9db38802f61e26",
-      "body_chars": 11536,
-      "raw_path": null,
-      "raw_sha256": "4920a15a7f2fe640896a0f41697de0172155b5dfdb7e0a1d17dedaa4e81ab456",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#将-deepseek-模型接入-codex"
-        },
-        {
-          "label": "接入 Codex",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#通过-responses-api-调用-deepseek-模型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#streaming"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#image-input"
-        },
-        {
-          "label": "对话补全",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/#limits"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#input_image-字段"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#使用限制"
-        },
-        {
-          "label": "图像理解：限制",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision/#limits"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#compatibility-details"
-        },
-        {
-          "label": "OpenAI 官方 API 手册",
-          "url": "https://developers.openai.com/api/reference/resources/responses/methods/create"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#顶层请求参数"
-        },
-        {
-          "label": "模型 & 价格",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
-        },
-        {
-          "label": "限速与用户隔离",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit/"
-        },
-        {
-          "label": "模型内容安全",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
-        },
-        {
-          "label": "会话标题",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
-        },
-        {
-          "label": "上下文硬盘缓存",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#multi-turn-conversation"
-        },
-        {
-          "label": "文件解析",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#tools"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#responses-api"
-        },
-        {
-          "label": "接入 Codex",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#响应字段"
-        },
-        {
-          "label": "上下文缓存",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/#server-tool-usage"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.responses.compatibility-guide",
-        "body_sha256": "12d15d861ee9520b81db25588ab93255443fc7c985d553792a9db38802f61e26",
-        "body_path": "deepseek/responses/compatibility-guide.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
-        "checked_at": "2026-12-03T08:21:40.407660+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.anthropic.compatibility-guide",
-      "vendor": "deepseek",
-      "protocol": "anthropic",
-      "page_id": "compatibility-guide",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "note": "与API参考互补，不能二选一。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:41.975822+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-          "started_at": "2026-12-03T08:21:41.975842+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-          "raw_path": null,
-          "raw_sha256": "2c458f35dd84df9e346cb507ec17e314485a9bd631cd97dfd0c83556a8a107e0",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/anthropic/compatibility-guide.md",
-      "body_sha256": "ca92610d7615f68eaf83d2c51c289af10eb5c265dd08d34561ae439246984f95",
-      "body_chars": 12039,
-      "raw_path": null,
-      "raw_sha256": "2c458f35dd84df9e346cb507ec17e314485a9bd631cd97dfd0c83556a8a107e0",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
-        },
-        {
-          "label": "Messages API 参考文档",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#将-deepseek-模型接入-claude-code"
-        },
-        {
-          "label": "接入 Claude Code",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#通过-anthropic-api-调用-deepseek-模型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#anthropic-模型映射"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#anthropic-api-兼容性细节"
-        },
-        {
-          "label": "Anthropic 官方 API 手册",
-          "url": "https://platform.claude.com/docs/en/api/python/beta/messages/create"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#http-header"
-        },
-        {
-          "label": "Files API",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api/#anthropic-compatible-files-api"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#简单字段"
-        },
-        {
-          "label": "限速与隔离",
-          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit/"
-        },
-        {
-          "label": "模型内容安全",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/"
-        },
-        {
-          "label": "会话标题",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#tool-字段"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#tools"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#declare-tools"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#延迟加载工具"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#tool_choice"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#回传工具结果"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#从工具结果中加载工具"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#mid-conversation-system-messages"
-        },
-        {
-          "label": "模型列表 API",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/list-models/#responses"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#message-字段"
-        },
-        {
-          "label": "文件解析",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing/#document-qa"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "延迟加载工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "联网工具 - 多轮对话",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#multi-turn"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#server-tool-usage"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#联网工具的服务端工具块"
-        },
-        {
-          "label": "联网工具",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#response-blocks"
-        },
-        {
-          "label": "模型内容安全",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety/#handling-refusals"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#streaming"
-        },
-        {
-          "label": "Messages API 参考文档",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.anthropic.compatibility-guide",
-        "body_sha256": "ca92610d7615f68eaf83d2c51c289af10eb5c265dd08d34561ae439246984f95",
-        "body_path": "deepseek/anthropic/compatibility-guide.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
-        "checked_at": "2026-12-03T08:21:41.975822+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.chat.thinking_mode",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "thinking_mode",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:42.622731+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-          "started_at": "2026-12-03T08:21:42.622749+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-          "raw_path": null,
-          "raw_sha256": "7f5aeb874d317dc13aee7ccd6dbe0510fda6f84a71c9bb6699f9bf4d8eb6c289",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/chat/thinking_mode.md",
-      "body_sha256": "226a72f95955e91d7c236e15690e1a4cf190ff61b157e9859f8a89187d3c5727",
-      "body_chars": 10815,
-      "raw_path": null,
-      "raw_sha256": "7f5aeb874d317dc13aee7ccd6dbe0510fda6f84a71c9bb6699f9bf4d8eb6c289",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#思考模式开关与思考强度控制"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#输入输出参数"
-        },
-        {
-          "label": "工具调用",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#tool-calls"
-        },
-        {
-          "label": "多轮对话拼接",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#%E5%A4%9A%E8%BD%AE%E5%AF%B9%E8%AF%9D%E6%8B%BC%E6%8E%A5"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#多轮对话拼接"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#样例代码"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#tool-calls"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#样例代码-1"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.chat.thinking_mode",
-        "body_sha256": "226a72f95955e91d7c236e15690e1a4cf190ff61b157e9859f8a89187d3c5727",
-        "body_path": "deepseek/chat/thinking_mode.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
-        "checked_at": "2026-12-03T08:21:42.622731+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.chat.tool_calls",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "tool_calls",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:43.111481+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-          "started_at": "2026-12-03T08:21:43.111499+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-          "raw_path": null,
-          "raw_sha256": "34f36c919c9ceb8c8cbddebe8499bfd88b70454e8661aba04dc1afc51fe3f61d",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/chat/tool_calls.md",
-      "body_sha256": "90d95ebbd382ca3038cb98b3b2e3470471561b73162d1f68542cdc91bae814ac",
-      "body_chars": 16305,
-      "raw_path": null,
-      "raw_sha256": "34f36c919c9ceb8c8cbddebe8499bfd88b70454e8661aba04dc1afc51fe3f61d",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#非思考模式"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#样例代码"
-        },
-        {
-          "label": "对话补全",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#思考模式"
-        },
-        {
-          "label": "思考模式",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/#tool-calls"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#deferred-tool-loading"
-        },
-        {
-          "label": "上下文硬盘缓存",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#anthropic-api"
-        },
-        {
-          "label": "模型列表 API",
-          "url": "https://api-docs.deepseek.com/zh-cn/api/list-models/#responses"
-        },
-        {
-          "label": "对话中途的 system 消息",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/#mid-conversation-system-messages"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#responses-api"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#chat-completion-api"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#在对话中间插入工具调用"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#在对话中间插入-system-消息"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#strict-模式beta"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#strict-模式支持的-json-schema-类型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#object-类型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#string-类型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#numberinteger-类型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#array-类型"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#enum"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#anyof"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/#ref-和-def"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.chat.tool_calls",
-        "body_sha256": "90d95ebbd382ca3038cb98b3b2e3470471561b73162d1f68542cdc91bae814ac",
-        "body_path": "deepseek/chat/tool_calls.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
-        "checked_at": "2026-12-03T08:21:43.111481+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.chat.json_mode",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "json_mode",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:44.094980+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-          "started_at": "2026-12-03T08:21:44.094997+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-          "raw_path": null,
-          "raw_sha256": "f1c7cb3b34a8b8d8c08683b803762cc220e1833ad479fd854bea09584e1da7a4",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/chat/json_mode.md",
-      "body_sha256": "9e186b23f4ac8cb50d2bc81645258c9bcafea01acb7513a80c732e86315c9b94",
-      "body_chars": 1883,
-      "raw_path": null,
-      "raw_sha256": "f1c7cb3b34a8b8d8c08683b803762cc220e1833ad479fd854bea09584e1da7a4",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/#注意事项"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/#样例代码"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.chat.json_mode",
-        "body_sha256": "9e186b23f4ac8cb50d2bc81645258c9bcafea01acb7513a80c732e86315c9b94",
-        "body_path": "deepseek/chat/json_mode.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
-        "checked_at": "2026-12-03T08:21:44.094980+00:00",
-        "extraction_method": "html:article",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "deepseek.chat.kv_cache",
-      "vendor": "deepseek",
-      "protocol": "chat",
-      "page_id": "kv_cache",
-      "variant": "default",
-      "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-      "role": "capability_guide",
-      "relationship": "complements",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "checked_at": "2026-12-03T08:21:44.137466+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-          "started_at": "2026-12-03T08:21:44.137480+00:00",
-          "http_status": 200,
-          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-          "raw_path": null,
-          "raw_sha256": "07ad75a1b87d9488bb947d5e81fe7decc97dfa969b47046bbaa8bccb64aa1e26",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "deepseek/chat/kv_cache.md",
-      "body_sha256": "26fb4f8b1627da96012034a10717dc57e2acd504dfea8eb638ca7c87e0f0c03d",
-      "body_chars": 2946,
-      "raw_path": null,
-      "raw_sha256": "07ad75a1b87d9488bb947d5e81fe7decc97dfa969b47046bbaa8bccb64aa1e26",
-      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-      "canonical_url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-      "http_status": 200,
-      "extraction_method": "html:article",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://api-docs.deepseek.com/zh-cn/"
-        },
-        {
-          "label": "打开 Markdown",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#缓存落盘与命中规则"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#缓存前缀落盘时机"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#例一多轮对话"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#例二长文本问答"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#查看缓存命中情况"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#硬盘缓存与输出随机性"
-        },
-        {
-          "label": "​",
-          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/#其它说明"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "deepseek.chat.kv_cache",
-        "body_sha256": "26fb4f8b1627da96012034a10717dc57e2acd504dfea8eb638ca7c87e0f0c03d",
-        "body_path": "deepseek/chat/kv_cache.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache/",
-        "checked_at": "2026-12-03T08:21:44.137466+00:00",
-        "extraction_method": "html:article",
         "run_id": "run-20261203-01",
         "origin_manifest": "manifest.json"
       },
@@ -8570,8 +7185,1553 @@
       "public_capture": true,
       "public_redaction_version": "1",
       "raw_retention": "omitted_from_public_snapshot"
+    },
+    {
+      "source_id": "deepseek.chat.reference",
+      "vendor": "deepseek",
+      "protocol": "chat",
+      "page_id": "api",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/",
+      "role": "api_reference",
+      "relationship": "primary",
+      "note": "",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [
+        "# Chat Completions API",
+        "POST /chat/completions",
+        "messages"
+      ],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:28.852871+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+          "started_at": "2026-12-03T11:52:28.852881+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+          "raw_path": null,
+          "raw_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/chat/api.md",
+      "body_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+      "body_chars": 40256,
+      "raw_path": null,
+      "raw_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "CreateChatCompletionRequest",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-request"
+        },
+        {
+          "label": "CreateChatCompletionResponse",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-response"
+        },
+        {
+          "label": "CreateChatCompletionStreamResponse",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-create-chat-completion-stream-response"
+        },
+        {
+          "label": "ChatCompletionRequestMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-message"
+        },
+        {
+          "label": "模型 & 价格",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
+        },
+        {
+          "label": "ChatCompletionStreamOptions",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-stream-options"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "ChatCompletionTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool"
+        },
+        {
+          "label": "ChatCompletionDeepSeekWebSearchTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-deep-seek-web-search-tool"
+        },
+        {
+          "label": "ChatCompletionDeepSeekReadUrlTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-deep-seek-read-url-tool"
+        },
+        {
+          "label": "ChatCompletionToolChoiceOption",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool-choice-option"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+        },
+        {
+          "label": "会话标题指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "限速与隔离",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+        },
+        {
+          "label": "ChatCompletionResponseMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-response-message"
+        },
+        {
+          "label": "ChatCompletionTokenLogprob",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+        },
+        {
+          "label": "ChatCompletionTokenLogprob",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+        },
+        {
+          "label": "CompletionUsage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-completion-usage"
+        },
+        {
+          "label": "ChatCompletionStreamResponseDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-stream-response-delta"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "ChatCompletionTokenLogprob",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+        },
+        {
+          "label": "ChatCompletionTokenLogprob",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-token-logprob"
+        },
+        {
+          "label": "ChatCompletionRequestSystemMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-system-message"
+        },
+        {
+          "label": "ChatCompletionRequestUserMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-user-message"
+        },
+        {
+          "label": "ChatCompletionRequestAssistantMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-assistant-message"
+        },
+        {
+          "label": "ChatCompletionRequestToolMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-tool-message"
+        },
+        {
+          "label": "ChatCompletionRequestLatestReminderMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-latest-reminder-message"
+        },
+        {
+          "label": "FunctionObject",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-function-object"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#read-links"
+        },
+        {
+          "label": "ChatCompletionToolChoice",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-tool-choice"
+        },
+        {
+          "label": "ChatCompletionNamedToolChoice",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-named-tool-choice"
+        },
+        {
+          "label": "ChatCompletionMessageToolCalls",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-calls"
+        },
+        {
+          "label": "联网工具 - 引用",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#citations"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "会话标题指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "ChatCompletionMessageToolCallChunk",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-call-chunk"
+        },
+        {
+          "label": "联网工具 - 引用",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#citations"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "会话标题指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+        },
+        {
+          "label": "图像理解指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md"
+        },
+        {
+          "label": "ChatCompletionRequestContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part"
+        },
+        {
+          "label": "对话前缀续写",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/chat_prefix_completion.md"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#chat-completions-api"
+        },
+        {
+          "label": "Vision 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md"
+        },
+        {
+          "label": "ChatCompletionRequestContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part"
+        },
+        {
+          "label": "用户元信息标记指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/latest_reminder.md"
+        },
+        {
+          "label": "FunctionParameters",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-function-parameters"
+        },
+        {
+          "label": "Tool Calls 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+        },
+        {
+          "label": "ChatCompletionMessageToolCall",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-message-tool-call"
+        },
+        {
+          "label": "ChatCompletionRequestContentPartText",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-text"
+        },
+        {
+          "label": "ChatCompletionRequestContentPartImage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-image"
+        },
+        {
+          "label": "ChatCompletionRequestContentPartFile",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md#schema-chat-completion-request-content-part-file"
+        },
+        {
+          "label": "Tool Calls 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+        },
+        {
+          "label": "JSON Schema 参考",
+          "url": "https://json-schema.org/understanding-json-schema/"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.chat.reference",
+        "body_sha256": "7f5c7b1bb0aa20506e6cdae5e9741f0250e9248910737716a4786415daa619fc",
+        "body_path": "deepseek/chat/api.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md",
+        "checked_at": "2026-12-03T11:52:28.852871+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.responses.reference",
+      "vendor": "deepseek",
+      "protocol": "responses",
+      "page_id": "api",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-response/",
+      "role": "api_reference",
+      "relationship": "primary",
+      "note": "",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [
+        "# Responses API",
+        "POST /responses",
+        "input"
+      ],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-response.md"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:28.853929+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md",
+          "started_at": "2026-12-03T11:52:28.853939+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md",
+          "raw_path": null,
+          "raw_sha256": "81366839947ff58805e5662d83f067b8f4470b64869c7b2f67603626354db325",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/responses/api.md",
+      "body_sha256": "81366839947ff58805e5662d83f067b8f4470b64869c7b2f67603626354db325",
+      "body_chars": 33182,
+      "raw_path": null,
+      "raw_sha256": "81366839947ff58805e5662d83f067b8f4470b64869c7b2f67603626354db325",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "Responses API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+        },
+        {
+          "label": "CreateResponseRequest",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-create-response-request"
+        },
+        {
+          "label": "Response",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response"
+        },
+        {
+          "label": "Responses API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md#streaming"
+        },
+        {
+          "label": "文件解析",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing.md"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#responses-api"
+        },
+        {
+          "label": "ResponseInputItem",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-item"
+        },
+        {
+          "label": "Responses API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md#streaming"
+        },
+        {
+          "label": "Responses API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "ResponseTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-tool"
+        },
+        {
+          "label": "限速与用户隔离",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+        },
+        {
+          "label": "会话标题指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "ResponseOutputItem",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-output-item"
+        },
+        {
+          "label": "ResponseUsage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-usage"
+        },
+        {
+          "label": "Responses API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md#multi-turn-conversation"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "ResponseInputContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-content-part"
+        },
+        {
+          "label": "ResponseInputContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-content-part"
+        },
+        {
+          "label": "ResponseTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-tool"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#responses-api"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "FunctionParameters",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-function-parameters"
+        },
+        {
+          "label": "AnthropicDeepSeekWebToolsKind",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-anthropic-deep-seek-web-tools-kind"
+        },
+        {
+          "label": "上下文硬盘缓存",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+        },
+        {
+          "label": "服务端工具用量",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md#server-tool-usage"
+        },
+        {
+          "label": "ResponseInputTextContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-text-content-part"
+        },
+        {
+          "label": "ResponseInputImageContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-image-content-part"
+        },
+        {
+          "label": "ResponseInputFileContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-file-content-part"
+        },
+        {
+          "label": "ResponseInputReasoningTextContentPart",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md#schema-response-input-reasoning-text-content-part"
+        },
+        {
+          "label": "Tool Calls 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+        },
+        {
+          "label": "JSON Schema 参考",
+          "url": "https://json-schema.org/understanding-json-schema/"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+        },
+        {
+          "label": "文件解析指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing.md#document-qa"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.responses.reference",
+        "body_sha256": "81366839947ff58805e5662d83f067b8f4470b64869c7b2f67603626354db325",
+        "body_path": "deepseek/responses/api.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-response.md",
+        "checked_at": "2026-12-03T11:52:28.853929+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.anthropic.reference",
+      "vendor": "deepseek",
+      "protocol": "anthropic",
+      "page_id": "api",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-message/",
+      "role": "api_reference",
+      "relationship": "primary",
+      "note": "",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [
+        "# Messages API",
+        "POST /anthropic/v1/messages",
+        "messages"
+      ],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:28.854545+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md",
+          "started_at": "2026-12-03T11:52:28.854557+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md",
+          "raw_path": null,
+          "raw_sha256": "1b0cdb2e5f4d2f885c6ca1d087e8e3d96b12dfad71078bcd8d6f6bd510bdcb91",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/anthropic/api.md",
+      "body_sha256": "1b0cdb2e5f4d2f885c6ca1d087e8e3d96b12dfad71078bcd8d6f6bd510bdcb91",
+      "body_chars": 58604,
+      "raw_path": null,
+      "raw_sha256": "1b0cdb2e5f4d2f885c6ca1d087e8e3d96b12dfad71078bcd8d6f6bd510bdcb91",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "Anthropic API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+        },
+        {
+          "label": "Files API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md#anthropic-compatible-files-api"
+        },
+        {
+          "label": "CreateMessageRequest",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-create-message-request"
+        },
+        {
+          "label": "AnthropicMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message"
+        },
+        {
+          "label": "流式输出",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md#streaming"
+        },
+        {
+          "label": "AnthropicMessageStreamEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-stream-event"
+        },
+        {
+          "label": "错误码",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/error_codes.md"
+        },
+        {
+          "label": "AnthropicErrorResponse",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-error-response"
+        },
+        {
+          "label": "Anthropic API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+        },
+        {
+          "label": "Anthropic API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+        },
+        {
+          "label": "AnthropicMessageParam",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-param"
+        },
+        {
+          "label": "AnthropicSystemContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-system-content"
+        },
+        {
+          "label": "模型 & 价格",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
+        },
+        {
+          "label": "AnthropicThinkingConfig",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-thinking-config"
+        },
+        {
+          "label": "AnthropicOutputConfig",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-output-config"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "AnthropicTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool"
+        },
+        {
+          "label": "AnthropicToolChoice",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-choice"
+        },
+        {
+          "label": "AnthropicMetadata",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-metadata"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+        },
+        {
+          "label": "会话标题指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "AnthropicMessageOutputBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-output-block"
+        },
+        {
+          "label": "AnthropicStopDetails",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-stop-details"
+        },
+        {
+          "label": "AnthropicMessageUsage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-usage"
+        },
+        {
+          "label": "AnthropicMessageStartEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-start-event"
+        },
+        {
+          "label": "AnthropicContentBlockStartEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-content-block-start-event"
+        },
+        {
+          "label": "AnthropicContentBlockDeltaEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-content-block-delta-event"
+        },
+        {
+          "label": "AnthropicContentBlockStopEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-content-block-stop-event"
+        },
+        {
+          "label": "AnthropicMessageDeltaEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-delta-event"
+        },
+        {
+          "label": "AnthropicMessageStopEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-stop-event"
+        },
+        {
+          "label": "AnthropicPingEvent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-ping-event"
+        },
+        {
+          "label": "AnthropicUserMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-user-message"
+        },
+        {
+          "label": "AnthropicAssistantMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-assistant-message"
+        },
+        {
+          "label": "AnthropicSystemMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-system-message"
+        },
+        {
+          "label": "AnthropicLatestReminderMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-latest-reminder-message"
+        },
+        {
+          "label": "AnthropicTextContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-content"
+        },
+        {
+          "label": "AnthropicSystemBlocks",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-system-blocks"
+        },
+        {
+          "label": "AnthropicNullValue",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-null-value"
+        },
+        {
+          "label": "AnthropicClientTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-client-tool"
+        },
+        {
+          "label": "AnthropicWebSearchTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-tool"
+        },
+        {
+          "label": "AnthropicDeepSeekWebSearchTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-web-search-tool"
+        },
+        {
+          "label": "AnthropicDeepSeekReadUrlTool",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-read-url-tool"
+        },
+        {
+          "label": "AnthropicToolChoiceAuto",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-choice-auto"
+        },
+        {
+          "label": "AnthropicToolChoiceAny",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-choice-any"
+        },
+        {
+          "label": "AnthropicToolChoiceNamed",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-choice-named"
+        },
+        {
+          "label": "AnthropicToolChoiceNone",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-choice-none"
+        },
+        {
+          "label": "AnthropicNullValue",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-null-value"
+        },
+        {
+          "label": "限流与隔离",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "AnthropicOutputThinkingBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-output-thinking-block"
+        },
+        {
+          "label": "AnthropicToolUseBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-use-block"
+        },
+        {
+          "label": "AnthropicOutputServerToolUseBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-output-server-tool-use-block"
+        },
+        {
+          "label": "AnthropicWebSearchToolResultBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-tool-result-block"
+        },
+        {
+          "label": "AnthropicWebFetchToolResultBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-fetch-tool-result-block"
+        },
+        {
+          "label": "模型内容安全指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+        },
+        {
+          "label": "服务端工具用量",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md#server-tool-usage"
+        },
+        {
+          "label": "AnthropicMessage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message"
+        },
+        {
+          "label": "AnthropicMessageOutputBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-output-block"
+        },
+        {
+          "label": "AnthropicContentBlockDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-content-block-delta"
+        },
+        {
+          "label": "AnthropicStopDetails",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-stop-details"
+        },
+        {
+          "label": "AnthropicMessageUsage",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-message-usage"
+        },
+        {
+          "label": "AnthropicUserContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-user-content"
+        },
+        {
+          "label": "AnthropicAssistantContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-assistant-content"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "AnthropicTextContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-content"
+        },
+        {
+          "label": "AnthropicSystemMessageBlocks",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-system-message-blocks"
+        },
+        {
+          "label": "用户元信息标记指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/latest_reminder.md"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#read-links"
+        },
+        {
+          "label": "AnthropicWebSearchResultLocation",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-result-location"
+        },
+        {
+          "label": "AnthropicDeepSeekWebToolsKind",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-web-tools-kind"
+        },
+        {
+          "label": "AnthropicWebSearchResultContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-result-content"
+        },
+        {
+          "label": "AnthropicDeepSeekWebToolsKind",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-web-tools-kind"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#response-blocks"
+        },
+        {
+          "label": "AnthropicWebFetchResult",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-fetch-result"
+        },
+        {
+          "label": "AnthropicWebFetchToolResultError",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-fetch-tool-result-error"
+        },
+        {
+          "label": "AnthropicDeepSeekWebToolsKind",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-web-tools-kind"
+        },
+        {
+          "label": "AnthropicTextDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-delta"
+        },
+        {
+          "label": "AnthropicThinkingDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-thinking-delta"
+        },
+        {
+          "label": "AnthropicSignatureDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-signature-delta"
+        },
+        {
+          "label": "AnthropicInputJsonDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-input-json-delta"
+        },
+        {
+          "label": "AnthropicCitationsDelta",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-citations-delta"
+        },
+        {
+          "label": "AnthropicTextContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-content"
+        },
+        {
+          "label": "AnthropicUserBlocks",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-user-blocks"
+        },
+        {
+          "label": "AnthropicTextContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-content"
+        },
+        {
+          "label": "AnthropicAssistantBlocks",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-assistant-blocks"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "AnthropicToolAdditionBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-addition-block"
+        },
+        {
+          "label": "AnthropicWebSearchResult",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-result"
+        },
+        {
+          "label": "AnthropicWebSearchToolResultError",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-tool-result-error"
+        },
+        {
+          "label": "联网工具指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#response-blocks"
+        },
+        {
+          "label": "AnthropicWebSearchResultLocation",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-result-location"
+        },
+        {
+          "label": "AnthropicUserContentBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-user-content-block"
+        },
+        {
+          "label": "AnthropicAssistantContentBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-assistant-content-block"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "AnthropicImageBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-image-block"
+        },
+        {
+          "label": "AnthropicDocumentBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-document-block"
+        },
+        {
+          "label": "AnthropicToolResultBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-result-block"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "AnthropicThinkingBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-thinking-block"
+        },
+        {
+          "label": "AnthropicToolUseBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-use-block"
+        },
+        {
+          "label": "AnthropicServerToolUseBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-server-tool-use-block"
+        },
+        {
+          "label": "AnthropicWebSearchToolResultBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-search-tool-result-block"
+        },
+        {
+          "label": "AnthropicWebFetchToolResultBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-web-fetch-tool-result-block"
+        },
+        {
+          "label": "视觉理解指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md"
+        },
+        {
+          "label": "AnthropicImageSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-image-source"
+        },
+        {
+          "label": "文件解析指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing.md#document-qa"
+        },
+        {
+          "label": "AnthropicFileDocumentSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-file-document-source"
+        },
+        {
+          "label": "AnthropicTextDocumentSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-document-source"
+        },
+        {
+          "label": "AnthropicToolResultContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-result-content"
+        },
+        {
+          "label": "AnthropicDeepSeekWebToolsKind",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-deep-seek-web-tools-kind"
+        },
+        {
+          "label": "AnthropicBase64ImageSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-base-64-image-source"
+        },
+        {
+          "label": "AnthropicUrlImageSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-url-image-source"
+        },
+        {
+          "label": "AnthropicFileImageSource",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-file-image-source"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+        },
+        {
+          "label": "AnthropicTextContent",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-content"
+        },
+        {
+          "label": "AnthropicToolResultBlocks",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-result-blocks"
+        },
+        {
+          "label": "AnthropicNullValue",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-null-value"
+        },
+        {
+          "label": "Files API 指南",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md#anthropic-compatible-files-api"
+        },
+        {
+          "label": "AnthropicToolResultContentBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-result-content-block"
+        },
+        {
+          "label": "AnthropicTextBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-text-block"
+        },
+        {
+          "label": "AnthropicImageBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-image-block"
+        },
+        {
+          "label": "AnthropicToolReferenceBlock",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md#schema-anthropic-tool-reference-block"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.anthropic.reference",
+        "body_sha256": "1b0cdb2e5f4d2f885c6ca1d087e8e3d96b12dfad71078bcd8d6f6bd510bdcb91",
+        "body_path": "deepseek/anthropic/api.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md",
+        "checked_at": "2026-12-03T11:52:28.854545+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.responses.compatibility-guide",
+      "vendor": "deepseek",
+      "protocol": "responses",
+      "page_id": "compatibility",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api/",
+      "role": "compatibility_guide",
+      "relationship": "complements",
+      "note": "与API参考互补，不能二选一。",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:28.855439+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md",
+          "started_at": "2026-12-03T11:52:28.855448+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md",
+          "raw_path": null,
+          "raw_sha256": "c6a4724e273a1096f6d5aaa86332457ac20165a0b0aa76088554b8e0a310ce45",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/responses/compatibility.md",
+      "body_sha256": "c6a4724e273a1096f6d5aaa86332457ac20165a0b0aa76088554b8e0a310ce45",
+      "body_chars": 23299,
+      "raw_path": null,
+      "raw_sha256": "c6a4724e273a1096f6d5aaa86332457ac20165a0b0aa76088554b8e0a310ce45",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "接入 Codex",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex.md"
+        },
+        {
+          "label": "对话补全",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md#limits"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md"
+        },
+        {
+          "label": "图像理解：限制",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/vision.md#limits"
+        },
+        {
+          "label": "OpenAI 官方 API 手册",
+          "url": "https://developers.openai.com/api/reference/resources/responses/methods/create"
+        },
+        {
+          "label": "模型 & 价格",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
+        },
+        {
+          "label": "限速与用户隔离",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+        },
+        {
+          "label": "模型内容安全",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+        },
+        {
+          "label": "会话标题",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "上下文硬盘缓存",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+        },
+        {
+          "label": "文件解析",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing.md#document-qa"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "联网工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#responses-api"
+        },
+        {
+          "label": "接入 Codex",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/codex.md"
+        },
+        {
+          "label": "上下文缓存",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.responses.compatibility-guide",
+        "body_sha256": "c6a4724e273a1096f6d5aaa86332457ac20165a0b0aa76088554b8e0a310ce45",
+        "body_path": "deepseek/responses/compatibility.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api.md",
+        "checked_at": "2026-12-03T11:52:28.855439+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.anthropic.compatibility-guide",
+      "vendor": "deepseek",
+      "protocol": "anthropic",
+      "page_id": "compatibility",
+      "variant": "default",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/",
+      "role": "compatibility_guide",
+      "relationship": "complements",
+      "note": "与API参考互补，不能二选一。",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:32.773066+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md",
+          "started_at": "2026-12-03T11:52:32.773082+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md",
+          "raw_path": null,
+          "raw_sha256": "bef4ba76952d963b1bdb6391181e16293732d6a15a73156fed73bcc448fd9c73",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/anthropic/compatibility.md",
+      "body_sha256": "bef4ba76952d963b1bdb6391181e16293732d6a15a73156fed73bcc448fd9c73",
+      "body_chars": 23468,
+      "raw_path": null,
+      "raw_sha256": "bef4ba76952d963b1bdb6391181e16293732d6a15a73156fed73bcc448fd9c73",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "Messages API 参考文档",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
+        },
+        {
+          "label": "接入 Claude Code",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code.md"
+        },
+        {
+          "label": "Anthropic 官方 API 手册",
+          "url": "https://platform.claude.com/docs/en/api/python/beta/messages/create"
+        },
+        {
+          "label": "Files API",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api.md#anthropic-compatible-files-api"
+        },
+        {
+          "label": "限速与隔离",
+          "url": "https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit.md"
+        },
+        {
+          "label": "模型内容安全",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md"
+        },
+        {
+          "label": "会话标题",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/conversation_title.md"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "联网工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#declare-tools"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "模型列表 API",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/list-models.md#responses"
+        },
+        {
+          "label": "文件解析",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/document_parsing.md#document-qa"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "延迟加载工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md#deferred-tool-loading"
+        },
+        {
+          "label": "联网工具 - 多轮对话",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#multi-turn"
+        },
+        {
+          "label": "联网工具",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools.md#response-blocks"
+        },
+        {
+          "label": "模型内容安全",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/safety.md#handling-refusals"
+        },
+        {
+          "label": "Messages API 参考文档",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-message.md"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.anthropic.compatibility-guide",
+        "body_sha256": "bef4ba76952d963b1bdb6391181e16293732d6a15a73156fed73bcc448fd9c73",
+        "body_path": "deepseek/anthropic/compatibility.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md",
+        "checked_at": "2026-12-03T11:52:32.773066+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.chat.thinking_mode",
+      "vendor": "deepseek",
+      "protocol": "common",
+      "page_id": "thinking-mode",
+      "variant": "cross-protocol",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "role": "capability_guide",
+      "relationship": "complements",
+      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md"
+      ],
+      "applies_to": [
+        "chat",
+        "anthropic",
+        "responses"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:32.773419+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md",
+          "started_at": "2026-12-03T11:52:32.773428+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md",
+          "raw_path": null,
+          "raw_sha256": "c2e5684064d385674cf1830f1007b3cc9172b2043307f88c7bcdb89e80440498",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/common/thinking-mode.md",
+      "body_sha256": "c2e5684064d385674cf1830f1007b3cc9172b2043307f88c7bcdb89e80440498",
+      "body_chars": 10348,
+      "raw_path": null,
+      "raw_sha256": "c2e5684064d385674cf1830f1007b3cc9172b2043307f88c7bcdb89e80440498",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "工具调用",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md#tool-calls"
+        },
+        {
+          "label": "多轮对话拼接",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md#多轮对话拼接"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.chat.thinking_mode",
+        "body_sha256": "c2e5684064d385674cf1830f1007b3cc9172b2043307f88c7bcdb89e80440498",
+        "body_path": "deepseek/common/thinking-mode.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md",
+        "checked_at": "2026-12-03T11:52:32.773419+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
+    },
+    {
+      "source_id": "deepseek.chat.tool_calls",
+      "vendor": "deepseek",
+      "protocol": "common",
+      "page_id": "tool-calls",
+      "variant": "cross-protocol",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls/",
+      "role": "capability_guide",
+      "relationship": "complements",
+      "note": "跨协议公共指南，仅采集一份；各协议index通过source_id引用。保留旧source_id以关联历史。",
+      "locale": "zh-CN",
+      "scope": "public-api",
+      "official_evidence": "官方页面的打开 Markdown 链接；2026-12-03 已实测 text/markdown 正文",
+      "review_status": "content_review_required",
+      "required_markers": [],
+      "min_chars": 300,
+      "fetch_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md"
+      ],
+      "applies_to": [
+        "chat",
+        "anthropic",
+        "responses"
+      ],
+      "expected_content_type": "text/markdown",
+      "public_capture": true,
+      "checked_at": "2026-12-03T11:52:32.809181+00:00",
+      "fetch_status": "fetched",
+      "comparison_ready": false,
+      "freshness": "live_http",
+      "attempts": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md",
+          "started_at": "2026-12-03T11:52:32.809198+00:00",
+          "http_status": 200,
+          "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md",
+          "raw_path": null,
+          "raw_sha256": "046c2f53a0c8536f8f121b54e5a1ad8df4d92f359edf0765e9fbfbb75ee2181e",
+          "content_type": "text/markdown; charset=utf-8"
+        }
+      ],
+      "normalizer_version": "1.3.0-public",
+      "body_path": "deepseek/common/tool-calls.md",
+      "body_sha256": "046c2f53a0c8536f8f121b54e5a1ad8df4d92f359edf0765e9fbfbb75ee2181e",
+      "body_chars": 14367,
+      "raw_path": null,
+      "raw_sha256": "046c2f53a0c8536f8f121b54e5a1ad8df4d92f359edf0765e9fbfbb75ee2181e",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md",
+      "canonical_url": null,
+      "http_status": 200,
+      "extraction_method": "official_markdown",
+      "body_links": [
+        {
+          "label": "对话补全",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion.md"
+        },
+        {
+          "label": "思考模式",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode.md#tool-calls"
+        },
+        {
+          "label": "上下文硬盘缓存",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
+        },
+        {
+          "label": "模型列表 API",
+          "url": "https://api-docs.deepseek.com/zh-cn/api/list-models.md#responses"
+        },
+        {
+          "label": "对话中途的 system 消息",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api.md#mid-conversation-system-messages"
+        }
+      ],
+      "response_headers": {},
+      "previous_check_failed": false,
+      "last_success": {
+        "source_id": "deepseek.chat.tool_calls",
+        "body_sha256": "046c2f53a0c8536f8f121b54e5a1ad8df4d92f359edf0765e9fbfbb75ee2181e",
+        "body_path": "deepseek/common/tool-calls.md",
+        "normalizer_version": "1.3.0-public",
+        "final_url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls.md",
+        "checked_at": "2026-12-03T11:52:32.809181+00:00",
+        "extraction_method": "official_markdown",
+        "origin_manifest": "manifest.json"
+      },
+      "previous_normalizer_version": null,
+      "previous_final_url": null,
+      "previous_body_sha256": null,
+      "change_status": "baseline",
+      "raw_retention": "omitted_from_public_snapshot",
+      "public_redaction_version": "1"
     }
   ],
   "removed_source_ids": [],
-  "publication_note": "Public edition: original response bytes and reader dumps omitted; response hashes retained. Emails and sensitive URL query values redacted from document text."
+  "publication_note": "Public edition: original response bytes and reader dumps omitted; response hashes retained. Emails and sensitive URL query values redacted from document text.",
+  "revision_note": "用户要求原位更新initial：DeepSeek替换为7份官方MD及common目录，其他厂商保留原采集结果；各页时间见checked_at。",
+  "revised_at": "2026-12-03T11:56:07.318791+00:00"
 }

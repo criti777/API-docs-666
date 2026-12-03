@@ -4,9 +4,14 @@
   "sources": [
     "deepseek.chat.reference",
     "deepseek.chat.thinking_mode",
-    "deepseek.chat.tool_calls",
-    "deepseek.chat.json_mode",
-    "deepseek.chat.kv_cache"
+    "deepseek.chat.tool_calls"
+  ],
+  "direct_sources": [
+    "deepseek.chat.reference"
+  ],
+  "shared_sources": [
+    "deepseek.chat.thinking_mode",
+    "deepseek.chat.tool_calls"
   ],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"

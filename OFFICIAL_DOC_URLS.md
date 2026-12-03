@@ -86,7 +86,7 @@ Responses按用途分为：创建/查询详情/查询输入项/删除四份接�
 
 找到9份官方MD，均已下载验证。用户确认纳入7份，另2份保留来源但退出常规采集。公共指南完整保存一份，不摘录、不拼接。
 
-[查看实际新结构样本](baselines/2026-12-03-deepseek-md/deepseek/README.md)。
+[查看实际新结构样本](baselines/2026-12-03-initial/deepseek/README.md)。
 
 ### Chat Completions
 

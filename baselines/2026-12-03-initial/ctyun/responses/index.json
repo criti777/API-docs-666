@@ -5,6 +5,11 @@
     "ctyun.responses.reference",
     "ctyun.responses.errors"
   ],
+  "direct_sources": [
+    "ctyun.responses.reference",
+    "ctyun.responses.errors"
+  ],
+  "shared_sources": [],
   "gaps": [],
   "coverage_status": "core_pages_captured_review_pending"
 }
