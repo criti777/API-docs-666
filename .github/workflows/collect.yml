@@ -1,0 +1,69 @@
+name: Collect official API docs
+
+on:
+  schedule:
+    - cron: '17 0 * * *' # UTC; Beijing 08:17. GitHub may delay scheduled jobs.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-api-docs-snapshots
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    # Forks can run manually; edit this guard to opt their own repo into daily runs.
+    if: github.event_name != 'schedule' || github.repository == 'criti777/API-docs-666'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      STATE_DIR: ${{ runner.temp }}/api-docs-state
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Assign immutable run ID
+        run: echo "RUN_ID=$(date -u +%Y%m%dT%H%M%SZ)-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_ENV"
+      - name: Load snapshot history
+        id: prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/publish_state.py prepare --state-dir "$STATE_DIR"
+      - name: Capture documents and detect text changes
+        id: capture
+        continue-on-error: true
+        run: python scripts/run_daily.py --state-dir "$STATE_DIR" --run-id "$RUN_ID"
+      - name: Save completed run, including page failures
+        id: publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/publish_state.py publish --state-dir "$STATE_DIR" --run-id "$RUN_ID"
+      - name: Package this run for recovery
+        if: always() && steps.prepare.outcome == 'success'
+        run: |
+          if [ -d "$STATE_DIR/runs/$RUN_ID" ]; then
+            tar -C "$STATE_DIR" -czf "$RUNNER_TEMP/api-docs-$RUN_ID.tar.gz" "runs/$RUN_ID"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always() && steps.prepare.outcome == 'success'
+        with:
+          name: api-docs-${{ env.RUN_ID }}
+          path: ${{ runner.temp }}/api-docs-*.tar.gz
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Surface collection failures
+        if: always() && steps.capture.outcome == 'failure'
+        run: |
+          echo 'Some pages failed or the run did not finish. Inspect the saved report/artifact; do not infer no change.'
+          exit 1

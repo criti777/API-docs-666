@@ -1,0 +1,63 @@
+{
+  "source_id": "volcengine.responses.streaming-responses-tools",
+  "vendor": "volcengine",
+  "protocol": "responses",
+  "page_id": "streaming-responses-tools",
+  "variant": "default",
+  "url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
+  "role": "streaming_reference",
+  "relationship": "complements",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [
+    "response"
+  ],
+  "min_chars": 300,
+  "selector": "#doc-viewer-container",
+  "checked_at": "2026-12-03T08:21:35.180997+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "attempts": [
+    {
+      "url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
+      "started_at": "2026-12-03T08:21:35.181014+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
+      "raw_path": null,
+      "raw_sha256": "4aea2e87abf44e17d81066d4e4187c372b6002499919a7e9c0057434f45e1ce7",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "volcengine/responses/streaming-responses-tools.md",
+  "body_sha256": "1f22aad9a62db2de08abc0971f16f4a625f524615b853143fa10d7ef29e4be00",
+  "body_chars": 34182,
+  "raw_path": null,
+  "raw_sha256": "4aea2e87abf44e17d81066d4e4187c372b6002499919a7e9c0057434f45e1ce7",
+  "final_url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
+  "canonical_url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools",
+  "http_status": 200,
+  "extraction_method": "html:#doc-viewer-container",
+  "body_links": [],
+  "response_headers": {},
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "freshness": "live_http",
+  "last_success": {
+    "source_id": "volcengine.responses.streaming-responses-tools",
+    "body_sha256": "1f22aad9a62db2de08abc0971f16f4a625f524615b853143fa10d7ef29e4be00",
+    "body_path": "volcengine/responses/streaming-responses-tools.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh",
+    "checked_at": "2026-12-03T08:21:35.180997+00:00",
+    "extraction_method": "html:#doc-viewer-container",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

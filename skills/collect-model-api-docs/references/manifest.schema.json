@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "API documentation baseline manifest v1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "registry",
+    "documents",
+    "normalizer_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "normalizer_version": {
+      "type": "string"
+    },
+    "registry": {
+      "type": "object",
+      "required": [
+        "vendors",
+        "sources",
+        "gaps",
+        "exclusions"
+      ]
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "vendor",
+          "protocol",
+          "variant",
+          "role",
+          "url",
+          "fetch_status",
+          "review_status",
+          "comparison_ready",
+          "attempts"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "protocol": {
+            "enum": [
+              "chat",
+              "anthropic",
+              "responses"
+            ]
+          },
+          "fetch_status": {
+            "enum": [
+              "fetched",
+              "failed"
+            ]
+          },
+          "comparison_ready": {
+            "type": "boolean"
+          },
+          "review_status": {
+            "enum": [
+              "content_review_required",
+              "verified",
+              "partial",
+              "unresolved"
+            ]
+          },
+          "body_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempts": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

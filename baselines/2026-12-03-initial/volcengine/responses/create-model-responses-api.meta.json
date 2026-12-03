@@ -1,0 +1,216 @@
+{
+  "source_id": "volcengine.responses.create-model-responses-api",
+  "vendor": "volcengine",
+  "protocol": "responses",
+  "page_id": "create-model-responses-api",
+  "variant": "default",
+  "url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "zh-CN",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "content_review_required",
+  "required_markers": [
+    "response"
+  ],
+  "min_chars": 300,
+  "selector": "#doc-viewer-container",
+  "checked_at": "2026-12-03T08:21:23.884989+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "attempts": [
+    {
+      "url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
+      "started_at": "2026-12-03T08:21:23.885005+00:00",
+      "http_status": 200,
+      "final_url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
+      "raw_path": null,
+      "raw_sha256": "a8e22540fefb0f377bbc69ac1df45ebeb0fc00470338c33a79dd3c5acb77de72",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "volcengine/responses/create-model-responses-api.md",
+  "body_sha256": "7bb3386e269c92b923a6abfd55f0cc1bb73be9dafe5dc0de448c386e346397bd",
+  "body_chars": 82119,
+  "raw_path": null,
+  "raw_sha256": "a8e22540fefb0f377bbc69ac1df45ebeb0fc00470338c33a79dd3c5acb77de72",
+  "final_url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
+  "canonical_url": "https://docs.volcengine.com/docs/ark/create-model-responses-api",
+  "http_status": 200,
+  "extraction_method": "html:#doc-viewer-container",
+  "body_links": [
+    {
+      "label": "Base URL 及鉴权",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/base-url-and-authentication"
+    },
+    {
+      "label": "API Key 管理",
+      "url": "https://ark.volcengine.com/region:cn-beijing/apiKey"
+    },
+    {
+      "label": "开启数据上报",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/sdk-common-examples#d5f5495b"
+    },
+    {
+      "label": "分析统计",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/manage-inference-endpoints#db0a7d46"
+    },
+    {
+      "label": "控制图片理解的精细度",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/image-understanding#bf4d9224"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "控制图片理解的精细度",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/image-understanding#bf4d9224"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "Files API",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/upload-files-api"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "模型列表",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/context-cache#manage-clear"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "深度思考能力模型",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list#text-and-code"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "关键规则",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#key-rules"
+    },
+    {
+      "label": "回传思考内容加密块使用示例",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-model-invocation-practice#encrypted-thinking-block-examples"
+    },
+    {
+      "label": "文档",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-deep-thinking#dc4c1547"
+    },
+    {
+      "label": "在线推理（低延迟）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-low-latency"
+    },
+    {
+      "label": "在线推理（TPM 保障包）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/tpm-guarantee-package"
+    },
+    {
+      "label": "在线推理（常规）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-standard"
+    },
+    {
+      "label": "在线推理（低优）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/online-inference-flex"
+    },
+    {
+      "label": "filter 表达式",
+      "url": "https://www.volcengine.com/docs/84313/1419289#filter-%E8%A1%A8%E8%BE%BE%E5%BC%8F"
+    },
+    {
+      "label": "知识库 API 文档",
+      "url": "https://www.volcengine.com/docs/84313/1350012"
+    },
+    {
+      "label": "Response 生命周期",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/response-lifecycle"
+    },
+    {
+      "label": "语音转写与错误事件",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/audio-and-errors"
+    },
+    {
+      "label": "Output Item 与文本回答",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/output-and-text"
+    },
+    {
+      "label": "工具调用事件",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/streaming-responses-tools"
+    }
+  ],
+  "response_headers": {},
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "freshness": "live_http",
+  "last_success": {
+    "source_id": "volcengine.responses.create-model-responses-api",
+    "body_sha256": "7bb3386e269c92b923a6abfd55f0cc1bb73be9dafe5dc0de448c386e346397bd",
+    "body_path": "volcengine/responses/create-model-responses-api.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh",
+    "checked_at": "2026-12-03T08:21:23.884989+00:00",
+    "extraction_method": "html:#doc-viewer-container",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

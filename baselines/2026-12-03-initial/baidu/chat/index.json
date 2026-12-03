@@ -1,0 +1,10 @@
+{
+  "vendor": "baidu",
+  "protocol": "chat",
+  "sources": [
+    "baidu.chat.text-reference",
+    "baidu.chat.vision-reference"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}

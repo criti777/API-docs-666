@@ -1,0 +1,110 @@
+{
+  "source_id": "siliconflow.anthropic.reference",
+  "vendor": "siliconflow",
+  "protocol": "anthropic",
+  "page_id": "reference",
+  "variant": "default",
+  "url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
+  "role": "api_reference",
+  "relationship": "primary",
+  "note": "",
+  "locale": "en",
+  "scope": "public-api",
+  "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+  "review_status": "partial",
+  "required_markers": [
+    "model",
+    "messages"
+  ],
+  "min_chars": 300,
+  "selector": "article",
+  "checked_at": "2026-12-03T08:22:12.085237+00:00",
+  "fetch_status": "fetched",
+  "comparison_ready": false,
+  "attempts": [
+    {
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
+      "started_at": "2026-12-03T08:22:12.085253+00:00",
+      "http_status": 200,
+      "final_url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
+      "raw_path": null,
+      "raw_sha256": "e22aff5d0d1ec3c3afc65279d9fb39b27418a5b722c74ecdb49547eaa7d82a30",
+      "content_type": ""
+    }
+  ],
+  "normalizer_version": "1.3.0-public",
+  "body_path": "siliconflow/anthropic/reference.md",
+  "body_sha256": "06fd32d21b8d9675031a85671d678fc535294834380f0062e2e9762d0cc33db0",
+  "body_chars": 15646,
+  "raw_path": null,
+  "raw_sha256": "e22aff5d0d1ec3c3afc65279d9fb39b27418a5b722c74ecdb49547eaa7d82a30",
+  "final_url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
+  "canonical_url": null,
+  "http_status": 200,
+  "extraction_method": "html:article",
+  "body_links": [
+    {
+      "label": "Authorization",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post#authorization"
+    },
+    {
+      "label": "Header Parameters",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post#header-parameters"
+    },
+    {
+      "label": "Request Body",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post#request-body"
+    },
+    {
+      "label": "Models",
+      "url": "https://cloud.siliconflow.cn/models?types=chat"
+    },
+    {
+      "label": "JSON\nschema",
+      "url": "https://json-schema.org/draft/2020-12"
+    },
+    {
+      "label": "vision input models",
+      "url": "https://cloud.siliconflow.cn/me/models?tags=VLM"
+    },
+    {
+      "label": "JSON\nschema",
+      "url": "https://json-schema.org/draft/2020-12"
+    },
+    {
+      "label": "Response Headers",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post#response-headers"
+    },
+    {
+      "label": "Response Body",
+      "url": "https://api-docs.siliconflow.cn/docs/api/messages-post#response-body"
+    },
+    {
+      "label": "Create a Chat Completion POST Creates a model response for the given chat conversation.",
+      "url": "https://api-docs.siliconflow.cn/docs/api/chat-completions-post"
+    },
+    {
+      "label": "Create a System One decision request (TypeSafe) POST [Alpha]Make yes/no judgments, option selections, or scoring assessments based on the given input, suited for quick decision scenarios.\nThis API is still in a testing and validation stage; it may be adjusted or discontinued.\nCurrently free of charge; if charging starts, it will be announced separately.",
+      "url": "https://api-docs.siliconflow.cn/docs/api/systemone-post"
+    }
+  ],
+  "response_headers": {},
+  "previous_body_sha256": null,
+  "change_status": "baseline",
+  "freshness": "live_http",
+  "review_note": "页内有未展开、未加载的嵌套数组schema；完整HTML保留，正文需要浏览器展开或官方schema补全。",
+  "last_success": {
+    "source_id": "siliconflow.anthropic.reference",
+    "body_sha256": "06fd32d21b8d9675031a85671d678fc535294834380f0062e2e9762d0cc33db0",
+    "body_path": "siliconflow/anthropic/reference.md",
+    "normalizer_version": "1.3.0-public",
+    "final_url": "https://api-docs.siliconflow.cn/docs/api/messages-post",
+    "checked_at": "2026-12-03T08:22:12.085237+00:00",
+    "extraction_method": "html:article",
+    "run_id": "run-20261203-01",
+    "origin_manifest": "manifest.json"
+  },
+  "public_capture": true,
+  "public_redaction_version": "1",
+  "raw_retention": "omitted_from_public_snapshot"
+}

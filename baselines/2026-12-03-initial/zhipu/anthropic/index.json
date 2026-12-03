@@ -1,0 +1,11 @@
+{
+  "vendor": "zhipu",
+  "protocol": "anthropic",
+  "sources": [
+    "zhipu.anthropic.compatibility-guide"
+  ],
+  "gaps": [
+    "已确认Claude兼容指南；本轮官方索引未见独立的Messages完整字段参考，不套用Anthropic原厂字段。"
+  ],
+  "coverage_status": "incomplete"
+}

@@ -1,0 +1,10 @@
+{
+  "vendor": "volcengine",
+  "protocol": "anthropic",
+  "sources": [
+    "volcengine.anthropic.messages-api",
+    "volcengine.anthropic.messages-count-tokens-api"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}

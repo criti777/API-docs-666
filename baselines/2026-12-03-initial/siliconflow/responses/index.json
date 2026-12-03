@@ -1,0 +1,9 @@
+{
+  "vendor": "siliconflow",
+  "protocol": "responses",
+  "sources": [],
+  "gaps": [
+    "检查当前官方API目录及官方域名搜索，暂未找到Responses接口参考；不等于不支持。"
+  ],
+  "coverage_status": "incomplete"
+}

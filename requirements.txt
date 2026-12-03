@@ -1,0 +1,1 @@
+-r skills/collect-model-api-docs/scripts/requirements.txt

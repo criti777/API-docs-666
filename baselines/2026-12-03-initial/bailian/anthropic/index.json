@@ -1,0 +1,9 @@
+{
+  "vendor": "bailian",
+  "protocol": "anthropic",
+  "sources": [
+    "bailian.anthropic.anthropic-api-messages"
+  ],
+  "gaps": [],
+  "coverage_status": "core_pages_captured_review_pending"
+}
