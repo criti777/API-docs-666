@@ -18,11 +18,13 @@
 | Chat：MaaS标准API V2 | [网页](https://support.huaweicloud.com/model-call-maas/model-call-019.html) | [下载/查看MD](https://support.huaweicloud.com/model-call-maas/model-call-019.md) | 官方索引列明；网页阅读服务读到 text/markdown 正文；Python直连403 | 待用户复核 |
 | Chat：OpenAI兼容接口 | [网页](https://support.huaweicloud.com/model-call-maas/model-call-021.html) | [下载/查看MD](https://support.huaweicloud.com/model-call-maas/model-call-021.md) | 官方索引列明；网页阅读服务读到 text/markdown 正文；Python直连403 | 待用户复核 |
 | Anthropic兼容接口 | [网页](https://support.huaweicloud.com/model-call-maas/model-call-022.html) | [下载/查看MD](https://support.huaweicloud.com/model-call-maas/model-call-022.md) | 官方索引列明；网页阅读服务读到 text/markdown 正文；Python直连403 | 待用户复核 |
-| Responses API | [网页](https://support.huaweicloud.com/model-call-maas/model-call-036.html) | [下载/查看MD](https://support.huaweicloud.com/model-call-maas/model-call-036.md) | 官方索引列明MD；HTML参考已读到；MD正文尚未成功获取，Python直连403 | 待用户复核 |
+| Responses API | [网页](https://support.huaweicloud.com/model-call-maas/model-call-036.html) | [下载/查看MD](https://support.huaweicloud.com/model-call-maas/model-call-036.md) | 官方索引列明MD；用户确认浏览器可见 Responses API；采集环境直连403 | 用户已确认可打开，完整性待复核 |
 
 **纠正：此前“华为 Responses 尚未定位”的记录已过时。** 本轮从官方产品索引定位到 `model-call-036`，HTML页明确是 Responses API 参考。MD链接由官方索引给出，不是仅凭后缀猜测。
 
 复核重点：四个入口是否为预期接口版本；MD是否能打开/下载；参数表、嵌套字段和流式说明是否齐全。前三份MD已被阅读服务识别为Markdown，但本轮尚未完成逐字段与HTML对照。
+
+最近下载实测：四个MD地址在当前采集执行环境的Python请求均返回HTTP 403，直接下载成功0/4；`036.md`另用curl复测也是403。这个结果只说明当前执行环境未下载成功，不否定用户浏览器可以访问，也不表示官方缺少MD文档。
 
 ## 其余厂商 — 按顺序逐家复核
 
