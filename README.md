@@ -8,6 +8,11 @@
 
 ## 先看什么
 
+- [全部厂商的协议文档 URL（TXT）](OFFICIAL_DOC_URLS.txt)
+- [百度 Responses 目录阅读导航](baselines/2026-12-03-initial/baidu/responses/README.md)
+
+`state/` 是本地运行后生成的输出目录，已被 Git 忽略，所以刚 clone 的仓库里没有它。云端运行结果在独立的 `snapshots` 分支。
+
 - [官方文档入口总表与已知问题](docs/official-sources.md)
 - [首批 62 个页面记录及采集状态](baselines/2026-12-03-initial/source-review.md)
 - [首批材料目录](baselines/2026-12-03-initial/)
