@@ -119,9 +119,8 @@
 | `siliconflow.chat.reference` | chat | [官方来源](https://api-docs.siliconflow.cn/docs/api/chat-completions-post) | HTML | `siliconflow/chat/reference.md` |
 | `siliconflow.anthropic.reference` | anthropic | [官方来源](https://api-docs.siliconflow.cn/docs/api/messages-post) | HTML | `siliconflow/anthropic/reference.md` |
 
-- `siliconflow.chat.reference`：静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。
+- 两份参考均从同一官方页面内嵌数据还原当前接口的嵌套字段、折叠响应、模型/媒体页签及代码示例，并在原Markdown内保留请求Schema。仅解析数据，不执行网页脚本，不抓取其他页面。
 
-- `siliconflow.anthropic.reference`：静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。
 
 ## 未登记文档入口的协议
 
@@ -134,7 +133,7 @@
 - DeepSeek 两份公共指南和天翼云共用错误说明各保存一次。
 - 智谱采集八份 MD，不额外下载 OpenAPI JSON。
 - 百度保留文本 Chat 和七份 Responses 文档，维持 HTML 采集；不把含 JSON/HTML 的 `.md` 导出误当纯 Markdown，不采视觉及重复候选。
-- 硅基两份 HTML 文档保留嵌套字段缺失警告；下载成功不等于内容完整。
+- 硅基页面结构或内部引用无法解析时明确记为失败，不回退到缺少嵌套字段的静态正文；官网未写的字段或流式事件不补造，下载成功不等于官方规范完整。
 - 每批仅输出 `manifest.json`、`report.md` 和厂商正文目录；不生成单篇 meta、协议 index 或原始网页。
 
 详细规则见 [SKILL.md](skills/collect-model-api-docs/SKILL.md)；输出字段见 [contract.md](skills/collect-model-api-docs/references/contract.md)。

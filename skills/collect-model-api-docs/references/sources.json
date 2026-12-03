@@ -509,7 +509,7 @@
         "model",
         "messages"
       ],
-      "warning": "静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。"
+      "extractor": "siliconflow_page"
     },
     {
       "source_id": "siliconflow.anthropic.reference",
@@ -523,7 +523,7 @@
         "model",
         "messages"
       ],
-      "warning": "静态HTML的嵌套字段可能未加载；正文不完整，需人工补采。"
+      "extractor": "siliconflow_page"
     },
     {
       "source_id": "baidu.responses.usage-guide",

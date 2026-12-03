@@ -11,7 +11,7 @@ try:
 except ImportError:
     sys.exit('Install beautifulsoup4 and markdownify in the execution environment first.')
 from public_content import redact, redact_values, PUBLIC_VERSION
-VERSION = '3.0.0'
+VERSION = '3.1.0'
 PROTOCOLS = ('chat', 'anthropic', 'responses')
 SCHEMA_VERSION = '3.0'
 
@@ -40,6 +40,10 @@ def normalize(text):
     return text.strip()+'\n'
 
 def extract(raw, url, source, content_type=''):
+    if source.get('extractor') == 'siliconflow_page':
+        from siliconflow_page import extract_page
+        body, links = extract_page(raw, url)
+        return normalize(body), 'html:siliconflow_page_v1', links, None
     text=raw.decode('utf-8-sig',errors='replace')
     if source.get('format') == 'markdown':
         if re.search(r'<(?:!doctype|html|head|body|script)\b', text[:4000], re.I):
@@ -133,6 +137,9 @@ def run(registry, output, workers=4, timeout=30):
         validate_source(s)
         if s['vendor'] not in registry['vendors']:raise ValueError('Unknown vendor')
         if s.get('format') not in ('markdown','html'):raise ValueError('Invalid format')
+        if s.get('extractor') not in (None, 'siliconflow_page'):raise ValueError('Unknown extractor')
+        if s.get('extractor') == 'siliconflow_page' and (s['vendor'] != 'siliconflow' or s['format'] != 'html'):
+            raise ValueError('SiliconFlow extractor requires a SiliconFlow HTML source')
     if len({s['source_id'] for s in sources})!=len(sources):raise ValueError('Duplicate source ID')
     if len({(s['vendor'],s['protocol'],s['page_id']) for s in sources})!=len(sources):raise ValueError('Duplicate output path')
     # Refuse accidental mixing with a previous run. Caller can choose a fresh path.
