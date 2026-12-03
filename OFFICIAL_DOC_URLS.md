@@ -1,6 +1,6 @@
 # 八厂商协议文档与官方 Markdown 入口
 
-更新日期：2026-12-03。当前逐厂商人工复核，先核对华为；其余七家为原始来源清单，尚未完成本轮下载方式复核。
+更新日期：2026-12-03。当前逐厂商人工复核：华为已定位官方MD（当前执行环境直连受阻）；火山12页官方MD已直接下载成功。其余六家尚未完成本轮下载方式复核。
 
 > 官方网页存在、官方 MD 入口存在、当前网络能自动下载、字段完整性通过，是四个不同状态。不要互相替代。
 
@@ -26,38 +26,46 @@
 
 最近下载实测：四个MD地址在当前采集执行环境的Python请求均返回HTTP 403，直接下载成功0/4；`036.md`另用curl复测也是403。这个结果只说明当前执行环境未下载成功，不否定用户浏览器可以访问，也不表示官方缺少MD文档。
 
-## 其余厂商 — 按顺序逐家复核
+## 其他厂商 — 按顺序逐家复核
 
-### 火山方舟
+### 火山方舟 — 官方 Markdown 下载已验证
 
-本轮人工复核：尚未开始。
+核验日期：2026-12-03。本轮12页均通过Python直接下载，HTTP 200、Content-Type为text/markdown，返回正文标题与官方索引相符；尚未逐字段比对完整性，待用户复核。
 
-#### Chat Completions
+- 官方索引：[llms.txt](https://ark.volcengine.com/llms.txt)
+- 官方说明：[通过 URL 读取](https://docs.volcengine.com/docs/ark/read-docs-from-urls?lang=zh)、[llms.txt 使用说明](https://docs.volcengine.com/docs/ark/read-ark-docs-with-llms-txt?lang=zh)
+- 下载链接直接取自官方索引，位于 `ark.volcengine.com/region:cn-beijing/docs/`。
+- 已实测旧文档站的 `https://docs.volcengine.com/docs/ark/chat-api.md?lang=zh` 虽返回HTTP 200，实际为text/html，不是MD下载地址。不能只检查后缀或状态码。
+- 本轮更新来源复核清单；采集配置及历史快照仍保留原版本，尚未切换到这些新入口。
 
-| 页面 | 类型 | 官网网页 | 官方 MD / 原生来源状态 |
-|---|---|---|---|
-| `chat-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/chat-api?lang=zh) | 待核验，不预判没有官方MD |
+#### Chat Completions（1页）
 
-#### Anthropic Messages
+| 文档 | 官网网页 | 官方 Markdown | 下载验证 | 内容复核 |
+|---|---|---|---|---|
+| 对话(Chat) API | [网页](https://docs.volcengine.com/docs/ark/chat-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/chat-api.md) | HTTP 200；text/markdown；144,950字节 | 待用户复核 |
 
-| 页面 | 类型 | 官网网页 | 官方 MD / 原生来源状态 |
-|---|---|---|---|
-| `messages-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/messages-api?lang=zh) | 待核验，不预判没有官方MD |
-| `messages-count-tokens-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/messages-count-tokens-api?lang=zh) | 待核验，不预判没有官方MD |
+#### Anthropic Messages（2页）
 
-#### Responses API
+| 文档 | 官网网页 | 官方 Markdown | 下载验证 | 内容复核 |
+|---|---|---|---|---|
+| 创建 Message | [网页](https://docs.volcengine.com/docs/ark/messages-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/messages-api.md) | HTTP 200；text/markdown；35,191字节 | 待用户复核 |
+| 统计 Messages 请求 token 数 | [网页](https://docs.volcengine.com/docs/ark/messages-count-tokens-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/messages-count-tokens-api.md) | HTTP 200；text/markdown；13,635字节 | 待用户复核 |
 
-| 页面 | 类型 | 官网网页 | 官方 MD / 原生来源状态 |
-|---|---|---|---|
-| `create-model-responses-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh) | 待核验，不预判没有官方MD |
-| `list-model-responses-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/list-model-responses-api?lang=zh) | 待核验，不预判没有官方MD |
-| `get-response-context-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/get-response-context-api?lang=zh) | 待核验，不预判没有官方MD |
-| `delete-model-responses-api` | 接口参考 | [网页](https://docs.volcengine.com/docs/ark/delete-model-responses-api?lang=zh) | 待核验，不预判没有官方MD |
-| `response-lifecycle` | 流式参考 | [网页](https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh) | 待核验，不预判没有官方MD |
-| `output-and-text` | 流式参考 | [网页](https://docs.volcengine.com/docs/ark/output-and-text?lang=zh) | 待核验，不预判没有官方MD |
-| `streaming-responses-tools` | 流式参考 | [网页](https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh) | 待核验，不预判没有官方MD |
-| `audio-and-errors` | 流式参考 | [网页](https://docs.volcengine.com/docs/ark/audio-and-errors?lang=zh) | 待核验，不预判没有官方MD |
-| `migration-guide` | 兼容指南 | [网页](https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh) | 待核验，不预判没有官方MD |
+#### Responses API（9页）
+
+| 文档 | 官网网页 | 官方 Markdown | 下载验证 | 内容复核 |
+|---|---|---|---|---|
+| 创建 Response | [网页](https://docs.volcengine.com/docs/ark/create-model-responses-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/create-model-responses-api.md) | HTTP 200；text/markdown；211,270字节 | 待用户复核 |
+| 查询 Response 详情 | [网页](https://docs.volcengine.com/docs/ark/list-model-responses-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/list-model-responses-api.md) | HTTP 200；text/markdown；60,070字节 | 待用户复核 |
+| 查询 Response 输入项列表 | [网页](https://docs.volcengine.com/docs/ark/get-response-context-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/get-response-context-api.md) | HTTP 200；text/markdown；103,369字节 | 待用户复核 |
+| 删除 Response | [网页](https://docs.volcengine.com/docs/ark/delete-model-responses-api?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/delete-model-responses-api.md) | HTTP 200；text/markdown；3,800字节 | 待用户复核 |
+| Response 生命周期 | [网页](https://docs.volcengine.com/docs/ark/response-lifecycle?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/response-lifecycle.md) | HTTP 200；text/markdown；345,961字节 | 待用户复核 |
+| Output Item 与文本回答 | [网页](https://docs.volcengine.com/docs/ark/output-and-text?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/output-and-text.md) | HTTP 200；text/markdown；96,392字节 | 待用户复核 |
+| 工具调用事件 | [网页](https://docs.volcengine.com/docs/ark/streaming-responses-tools?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/streaming-responses-tools.md) | HTTP 200；text/markdown；44,936字节 | 待用户复核 |
+| 语音转写与错误事件 | [网页](https://docs.volcengine.com/docs/ark/audio-and-errors?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/audio-and-errors.md) | HTTP 200；text/markdown；6,595字节 | 待用户复核 |
+| 迁移至 Responses API | [网页](https://docs.volcengine.com/docs/ark/responses-api-migration?lang=zh) | [MD](https://ark.volcengine.com/region:cn-beijing/docs/responses-api-migration.md) | HTTP 200；text/markdown；25,948字节 | 待用户复核 |
+
+Responses按用途分为：创建/查询详情/查询输入项/删除四份接口参考；生命周期/Output Item与文本/工具调用/语音转写与错误四份流式说明；一份迁移指南。Token计数是Anthropic的配套接口，迁移指南是补充解释，均不等于主生成接口的另一套版本。
 
 ### DeepSeek
 
