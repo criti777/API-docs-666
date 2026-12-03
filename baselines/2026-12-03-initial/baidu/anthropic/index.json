@@ -1,17 +1,11 @@
 {
   "vendor": "baidu",
   "protocol": "anthropic",
-  "sources": [
-    "baidu.anthropic.intl-compatibility-guide",
-    "baidu.anthropic.cn-compatibility-guide"
-  ],
-  "direct_sources": [
-    "baidu.anthropic.intl-compatibility-guide",
-    "baidu.anthropic.cn-compatibility-guide"
-  ],
+  "sources": [],
+  "direct_sources": [],
   "shared_sources": [],
   "gaps": [
-    "中国站兼容指南已定位；尚未定位独立的完整Messages字段参考。国际站单独保留，不替代中国站。"
+    "未找到完整Anthropic API字段规范；按用户确认留空，接入指南不作为字段参考。"
   ],
   "coverage_status": "incomplete"
 }

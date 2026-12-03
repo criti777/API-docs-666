@@ -15,7 +15,7 @@
 | DeepSeek | 主参考1页 | 参考＋兼容指南，2页 | 参考＋兼容指南，2页 | 加common两页：7份纳入采集；另2份已下载但排除 |
 | 智谱 | 参考＋兼容指南，2页 | 兼容指南，1页 | 4份操作参考＋兼容指南，5页 | 8/8官方MD成功；另有2份OpenAPI JSON |
 | 百炼 | 1页 | 1页 | 4份操作参考＋兼容指南，5页 | 7/7官方MD下载成功 |
-| 百度 | 文本、视觉，2页 | 中国站、国际站指南，2页 | 7份正文入口＋4个重复别名 | 未确认独立MD；参数JSON及指南正文JSON均可获取 |
+| 百度 | 文本生成1页 | 留空：未找到完整规范 | 7份，重复别名不采集 | 官方MD导出入口已确认，API页内仍含JSON/HTML |
 | 天翼云 | 参考＋共用错误说明 | 参考＋共用错误说明 | 参考＋共用错误说明 | 6条关联、4个唯一网页；详见本节原生正文核验 |
 | 硅基流动 | 1页 | 1页 | 当前未定位明确文档 | 未确认原生MD；两页有内嵌请求JSON Schema |
 
@@ -186,44 +186,22 @@ Responses按用途分为：创建/查询详情/查询输入项/删除四份接�
 
 ## 百度千帆
 
-本轮15个网页均HTTP 200，未确认独立官方MD下载地址；已找到两种官方原生数据来源：
+用户确认：Chat仅文本生成；Anthropic暂无完整API字段规范，目录留空并备注。Responses保留主入口、操作参考、响应及流式说明，重复候选退出正文采集。
 
-- 12个API页（含4个别名）内嵌 `script#API_DOC_DATA`，含请求、响应、嵌套参数、说明和示例。采集时应解析这些数据，避免只转换网页可见文字而漏掉折叠字段。
-- 3个指南页通过网页的preload链接提供 `page-data.json`，均HTTP 200、application/json。正文位于 `result.data.markdownRemark.html`，实际是HTML，不是原始Markdown。可只转换这一块正文，减少导航污染。
+官方MD规则已实测：`https://cloud.baidu.com/api/doc/{文档ID}.md`。下列8个导出入口均HTTP 200、text/markdown;charset=utf-8；API页响应实际包含API_DOC_DATA JSON和HTML，使用指南为Markdown。不能只凭Content-Type将前者当作纯Markdown。当前采集器尚未切换百度导出解析，已有正文保留此前网页抓取记录。
 
-中国站与国际站Anthropic指南分别保留范围，不能互相覆盖。下列CDN JSON地址来自官方页面，属于站点实现细节；自动采集应从稳定网页入口重新发现，不假定路径永久不变。
-
-### Chat Completions
-
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
+| 协议 | 文档 | 网页 | 官方MD导出 |
 |---|---|---|---|
-| 文本生成 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/wmwbl48n4) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 视觉理解 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
+| chat | text-reference | [网页](https://cloud.baidu.com/doc/qianfan-api/s/wmwbl48n4) | [MD](https://cloud.baidu.com/api/doc/wmwbl48n4.md) |
+| responses | create | [网页](https://cloud.baidu.com/doc/qianfan-api/s/dmwbl48vd) | [MD](https://cloud.baidu.com/api/doc/dmwbl48vd.md) |
+| responses | response-object | [网页](https://cloud.baidu.com/doc/qianfan-api/s/pmwbl48ta) | [MD](https://cloud.baidu.com/api/doc/pmwbl48ta.md) |
+| responses | retrieve | [网页](https://cloud.baidu.com/doc/qianfan-api/s/tmwbl48q1) | [MD](https://cloud.baidu.com/api/doc/tmwbl48q1.md) |
+| responses | input-items | [网页](https://cloud.baidu.com/doc/qianfan-api/s/emwbl4911) | [MD](https://cloud.baidu.com/api/doc/emwbl4911.md) |
+| responses | delete | [网页](https://cloud.baidu.com/doc/qianfan-api/s/Ymwbl48ru) | [MD](https://cloud.baidu.com/api/doc/Ymwbl48ru.md) |
+| responses | streaming | [网页](https://cloud.baidu.com/doc/qianfan-api/s/mmwbl48xk) | [MD](https://cloud.baidu.com/api/doc/mmwbl48xk.md) |
+| responses | usage-guide | [网页](https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m) | [MD](https://cloud.baidu.com/api/doc/4mi400l1m.md) |
 
-### Anthropic Messages
-
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
-|---|---|---|---|
-| anthropic-claude-api-compatibility（国际站） | [网页](https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw) | [正文JSON](https://bce.bdstatic.com/p3m/bce-doc-en/online/qianfan/en/doc/qianfan/s/page-data/tmv7krpfw/page-data.json)（内含HTML） | 200；application/json；33,632字节 |
-| Anthropic Claude API 兼容（中国站） | [网页](https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp) | [正文JSON](https://bce.bdstatic.com/p3m/bce-doc/online/qianfan-docs/doc/qianfan-docs/s/page-data/6mh3e6gjp/page-data.json)（内含HTML） | 200；application/json；32,307字节 |
-
-### Responses API
-
-| 文档 | 官网网页 | 官方MD / 原生来源 | 本轮实测与关系 |
-|---|---|---|---|
-| 创建模型响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/dmwbl48vd) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| The Response Object | [网页](https://cloud.baidu.com/doc/qianfan-api/s/pmwbl48ta) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 查询模型响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/tmwbl48q1) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 获取响应上下文 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/emwbl4911) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 删除模型响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/Ymwbl48ru) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 流式响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/mmwbl48xk) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析 |
-| 创建模型响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析；与 `create` 的参数JSON哈希相同，仅保留别名关系 |
-| 创建模型响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析；与 `create` 的参数JSON哈希相同，仅保留别名关系 |
-| The Response Object | [网页](https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析；与 `response-object` 的参数JSON哈希相同，仅保留别名关系 |
-| 流式响应 | [网页](https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b) | 网页内 `API_DOC_DATA` | 200；参数JSON已解析；与 `streaming` 的参数JSON哈希相同，仅保留别名关系 |
-| Responses API 使用指南 | [网页](https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m) | [正文JSON](https://bce.bdstatic.com/p3m/bce-doc/online/qianfan-docs/doc/qianfan-docs/s/page-data/4mi400l1m/page-data.json)（内含HTML） | 200；application/json；77,070字节 |
-
-四个旧候选现在有明确的重复证据：本轮API_DOC_DATA的SHA256分别与上表主入口一致。建议新基线只保存一份对应正文，别名URL保留在索引中；以后若内容分化再重新判定。旧快照作为历史记录保留。
+创建页另指向的[Bmhsskbv5.md](https://cloud.baidu.com/api/doc/Bmhsskbv5.md)与[9mhsu5bhi.md](https://cloud.baidu.com/api/doc/9mhsu5bhi.md)也下载成功，参数JSON分别与pmwbl48ta、mmwbl48xk一致，不重复保存。
 
 ## 天翼云星辰TokenHub
 

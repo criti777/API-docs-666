@@ -35,7 +35,7 @@
 | `deepseek/responses/` | `api.md`、`compatibility.md` |
 | `deepseek/common/` | `thinking-mode.md`、`tool-calls.md` |
 
-公共指南只保存一份，三个协议的index.json引用其source_id。JSON输出和上下文缓存指南保留在sources.json的excluded_sources中，不参加常规采集。当前配置共60条活动来源，其中DeepSeek7条；initial现为60条活动来源记录，旧DeepSeek材料已替换。其他厂商的新MD入口仍待逐家确认接入。
+公共指南只保存一份，三个协议的index.json引用其source_id。JSON输出和上下文缓存指南保留在sources.json的excluded_sources中，不参加常规采集。当前配置共53条活动来源，其中DeepSeek7条；initial现为53条活动来源记录，旧DeepSeek材料已替换。其他厂商的新MD入口仍待逐家确认接入。
 
 新批次采用交接格式v2，支持common/applies_to；历史v1仍可校验和用作差异基线。公共文档变化时，changes.json列出affected_protocols，供第二个skill判断重查范围。
 

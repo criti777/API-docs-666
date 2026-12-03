@@ -11,7 +11,7 @@
 | DeepSeek | 3/3 页已抓取 | 4/4 页已抓取 | 4/4 页已抓取 |
 | 智谱开放平台 | 2/2 页已抓取 | 1/1 页已抓取；存在待核验项 | 5/5 页已抓取 |
 | 阿里云百炼 | 1/1 页已抓取 | 1/1 页已抓取 | 5/5 页已抓取 |
-| 百度千帆 | 2/2 页已抓取 | 2/2 页已抓取；存在待核验项 | 11/11 页已抓取 |
+| 百度千帆 | 1/1 页已抓取 | 未定位明确文档；存在待核验项 | 7/7 页已抓取 |
 | 天翼云星辰TokenHub | 2/2 页已抓取 | 2/2 页已抓取 | 2/2 页已抓取 |
 | 硅基流动 | 1/1 页已抓取；存在待核验项 | 1/1 页已抓取；存在待核验项 | 未定位明确文档；存在待核验项 |
 
@@ -82,19 +82,12 @@
 | 协议 | 页面 | 角色 / 变体 | 状态 | 官方 URL |
 |---|---|---|---|---|
 | chat | text-reference | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/wmwbl48n4) |
-| chat | vision-reference | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky) |
 | responses | create | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/dmwbl48vd) |
 | responses | response-object | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/pmwbl48ta) |
 | responses | retrieve | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/tmwbl48q1) |
 | responses | input-items | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/emwbl4911) |
 | responses | delete | api_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/Ymwbl48ru) |
 | responses | streaming | streaming_reference / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/mmwbl48xk) |
-| responses | candidate-create-a | candidate / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd) |
-| responses | candidate-create-b | candidate / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69) |
-| responses | candidate-object | candidate / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg) |
-| responses | candidate-stream | candidate / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b) |
-| anthropic | intl-compatibility-guide | candidate / default | fetched | [官方页面](https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw) |
-| anthropic | cn-compatibility-guide | compatibility_guide / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp) |
 | responses | usage-guide | compatibility_guide / default | fetched | [官方页面](https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m) |
 
 ## 天翼云星辰TokenHub
@@ -119,12 +112,12 @@
 
 - 华为云 MaaS / responses：已查中国站MaaS API概览及官方站点搜索，未找到明确Responses API入口；普通HTTP Responses说明不算此协议。
 - 智谱开放平台 / anthropic：已确认Claude兼容指南；本轮官方索引未见独立的Messages完整字段参考，不套用Anthropic原厂字段。
-- 百度千帆 / anthropic：中国站兼容指南已定位；尚未定位独立的完整Messages字段参考。国际站单独保留，不替代中国站。
 - 硅基流动 / responses：检查当前官方API目录及官方域名搜索，暂未找到Responses接口参考；不等于不支持。
 - 硅基流动 / chat：静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。
 - 硅基流动 / anthropic：静态正文含未加载的嵌套数组schema；原始HTML保留，但需展开或官方schema补采，不能作为完整字段基线。
 - 华为云 MaaS / chat：实时HTTP及浏览器返回403；已保存官方网页阅读服务的完整分段正文，但缓存时效未知。
 - 华为云 MaaS / anthropic：实时HTTP及浏览器返回403；已保存官方网页阅读服务的完整分段正文，但缓存时效未知。
+- 百度千帆 / anthropic：未找到完整Anthropic API字段规范；按用户确认留空，接入指南不作为字段参考。
 - 排除：huawei / maas-v1：用户明确排除拟废弃V1，保留V2/OpenAI。
 
 ## 交给第二个 skill 的文件

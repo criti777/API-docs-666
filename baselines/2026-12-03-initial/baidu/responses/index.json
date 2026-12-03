@@ -8,10 +8,6 @@
     "baidu.responses.input-items",
     "baidu.responses.delete",
     "baidu.responses.streaming",
-    "baidu.responses.candidate-create-a",
-    "baidu.responses.candidate-create-b",
-    "baidu.responses.candidate-object",
-    "baidu.responses.candidate-stream",
     "baidu.responses.usage-guide"
   ],
   "direct_sources": [
@@ -21,10 +17,6 @@
     "baidu.responses.input-items",
     "baidu.responses.delete",
     "baidu.responses.streaming",
-    "baidu.responses.candidate-create-a",
-    "baidu.responses.candidate-create-b",
-    "baidu.responses.candidate-object",
-    "baidu.responses.candidate-stream",
     "baidu.responses.usage-guide"
   ],
   "shared_sources": [],

@@ -2,12 +2,10 @@
   "vendor": "baidu",
   "protocol": "chat",
   "sources": [
-    "baidu.chat.text-reference",
-    "baidu.chat.vision-reference"
+    "baidu.chat.text-reference"
   ],
   "direct_sources": [
-    "baidu.chat.text-reference",
-    "baidu.chat.vision-reference"
+    "baidu.chat.text-reference"
   ],
   "shared_sources": [],
   "gaps": [],

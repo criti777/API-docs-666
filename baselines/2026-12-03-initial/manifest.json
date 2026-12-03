@@ -636,24 +636,6 @@
         "selector": ".post"
       },
       {
-        "source_id": "baidu.chat.vision-reference",
-        "vendor": "baidu",
-        "protocol": "chat",
-        "page_id": "vision-reference",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-        "role": "api_reference",
-        "relationship": "primary",
-        "note": "",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post"
-      },
-      {
         "source_id": "baidu.responses.create",
         "vendor": "baidu",
         "protocol": "responses",
@@ -755,99 +737,6 @@
         "note": "",
         "locale": "zh-CN",
         "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post"
-      },
-      {
-        "source_id": "baidu.responses.candidate-create-a",
-        "vendor": "baidu",
-        "protocol": "responses",
-        "page_id": "candidate-create-a",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-        "role": "candidate",
-        "relationship": "alias",
-        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post",
-        "alias_of": "baidu.responses.create"
-      },
-      {
-        "source_id": "baidu.responses.candidate-create-b",
-        "vendor": "baidu",
-        "protocol": "responses",
-        "page_id": "candidate-create-b",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-        "role": "candidate",
-        "relationship": "alias",
-        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post",
-        "alias_of": "baidu.responses.create"
-      },
-      {
-        "source_id": "baidu.responses.candidate-object",
-        "vendor": "baidu",
-        "protocol": "responses",
-        "page_id": "candidate-object",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-        "role": "candidate",
-        "relationship": "alias",
-        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post",
-        "alias_of": "baidu.responses.response-object"
-      },
-      {
-        "source_id": "baidu.responses.candidate-stream",
-        "vendor": "baidu",
-        "protocol": "responses",
-        "page_id": "candidate-stream",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-        "role": "candidate",
-        "relationship": "complements",
-        "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-        "locale": "zh-CN",
-        "scope": "public-api",
-        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post"
-      },
-      {
-        "source_id": "baidu.anthropic.intl-compatibility-guide",
-        "vendor": "baidu",
-        "protocol": "anthropic",
-        "page_id": "intl-compatibility-guide",
-        "variant": "default",
-        "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-        "role": "candidate",
-        "relationship": "complements",
-        "note": "国际站英文文档，不能代表中国站字段；中国站入口仍待官方目录定位。",
-        "locale": "en",
-        "scope": "international",
         "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
         "review_status": "content_review_required",
         "required_markers": [],
@@ -1003,25 +892,6 @@
         ],
         "min_chars": 300,
         "selector": "article"
-      },
-      {
-        "source_id": "baidu.anthropic.cn-compatibility-guide",
-        "vendor": "baidu",
-        "protocol": "anthropic",
-        "page_id": "cn-compatibility-guide",
-        "variant": "default",
-        "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-        "role": "compatibility_guide",
-        "relationship": "complements",
-        "locale": "zh-CN",
-        "scope": "china-site",
-        "official_evidence": "中国站千帆开发指南官方目录",
-        "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
-        "review_status": "content_review_required",
-        "required_markers": [],
-        "min_chars": 300,
-        "selector": ".post",
-        "note": "当前中国站官方目录入口。"
       },
       {
         "source_id": "baidu.responses.usage-guide",
@@ -1235,16 +1105,6 @@
         "as_of": "2026-12-03"
       },
       {
-        "vendor": "baidu",
-        "protocol": "anthropic",
-        "status": "partial",
-        "reason": "中国站兼容指南已定位；尚未定位独立的完整Messages字段参考。国际站单独保留，不替代中国站。",
-        "checked_urls": [
-          "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp"
-        ],
-        "as_of": "2026-12-03"
-      },
-      {
         "vendor": "siliconflow",
         "protocol": "responses",
         "status": "not_found",
@@ -1293,6 +1153,16 @@
         "reason": "实时HTTP及浏览器返回403；已保存官方网页阅读服务的完整分段正文，但缓存时效未知。",
         "checked_urls": [
           "https://support.huaweicloud.com/model-call-maas/model-call-022.html"
+        ],
+        "as_of": "2026-12-03"
+      },
+      {
+        "vendor": "baidu",
+        "protocol": "anthropic",
+        "status": "not_found",
+        "reason": "未找到完整Anthropic API字段规范；按用户确认留空，接入指南不作为字段参考。",
+        "checked_urls": [
+          "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp"
         ],
         "as_of": "2026-12-03"
       }
@@ -1347,6 +1217,150 @@
           "https://api-docs.deepseek.com/zh-cn/guides/kv_cache.md"
         ],
         "exclusion_reason": "缓存统计字段已在API参考中；缓存运行机制暂不在协议字段比较范围。"
+      },
+      {
+        "source_id": "baidu.chat.vision-reference",
+        "vendor": "baidu",
+        "protocol": "chat",
+        "page_id": "vision-reference",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
+        "role": "api_reference",
+        "relationship": "primary",
+        "note": "",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "official_md_url": "https://cloud.baidu.com/api/doc/ymwbl48ky.md",
+        "exclusion_reason": "用户限定Chat仅文本生成。"
+      },
+      {
+        "source_id": "baidu.responses.candidate-create-a",
+        "vendor": "baidu",
+        "protocol": "responses",
+        "page_id": "candidate-create-a",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
+        "role": "candidate",
+        "relationship": "alias",
+        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "alias_of": "baidu.responses.create",
+        "official_md_url": "https://cloud.baidu.com/api/doc/omwbqlrbd.md",
+        "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
+      },
+      {
+        "source_id": "baidu.responses.candidate-create-b",
+        "vendor": "baidu",
+        "protocol": "responses",
+        "page_id": "candidate-create-b",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
+        "role": "candidate",
+        "relationship": "alias",
+        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "alias_of": "baidu.responses.create",
+        "official_md_url": "https://cloud.baidu.com/api/doc/Pmwbk7e69.md",
+        "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
+      },
+      {
+        "source_id": "baidu.responses.candidate-object",
+        "vendor": "baidu",
+        "protocol": "responses",
+        "page_id": "candidate-object",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
+        "role": "candidate",
+        "relationship": "alias",
+        "note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "alias_of": "baidu.responses.response-object",
+        "official_md_url": "https://cloud.baidu.com/api/doc/6mwbqlfvg.md",
+        "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
+      },
+      {
+        "source_id": "baidu.responses.candidate-stream",
+        "vendor": "baidu",
+        "protocol": "responses",
+        "page_id": "candidate-stream",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
+        "role": "candidate",
+        "relationship": "complements",
+        "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
+        "locale": "zh-CN",
+        "scope": "public-api",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "official_md_url": "https://cloud.baidu.com/api/doc/smwbqlg4b.md",
+        "exclusion_reason": "参数JSON与主入口相同，仅保留别名。"
+      },
+      {
+        "source_id": "baidu.anthropic.intl-compatibility-guide",
+        "vendor": "baidu",
+        "protocol": "anthropic",
+        "page_id": "intl-compatibility-guide",
+        "variant": "default",
+        "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
+        "role": "candidate",
+        "relationship": "complements",
+        "note": "国际站英文文档，不能代表中国站字段；中国站入口仍待官方目录定位。",
+        "locale": "en",
+        "scope": "international",
+        "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "official_md_url": "https://cloud.baidu.com/api/doc/tmv7krpfw.md",
+        "exclusion_reason": "用户确认：未找到完整Anthropic API字段规范，指南不作为接口参考。"
+      },
+      {
+        "source_id": "baidu.anthropic.cn-compatibility-guide",
+        "vendor": "baidu",
+        "protocol": "anthropic",
+        "page_id": "cn-compatibility-guide",
+        "variant": "default",
+        "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
+        "role": "compatibility_guide",
+        "relationship": "complements",
+        "locale": "zh-CN",
+        "scope": "china-site",
+        "official_evidence": "中国站千帆开发指南官方目录",
+        "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
+        "review_status": "content_review_required",
+        "required_markers": [],
+        "min_chars": 300,
+        "selector": ".post",
+        "note": "当前中国站官方目录入口。",
+        "official_md_url": "https://cloud.baidu.com/api/doc/6mh3e6gjp.md",
+        "exclusion_reason": "用户确认：未找到完整Anthropic API字段规范，指南不作为接口参考。"
       }
     ]
   },
@@ -5167,144 +5181,6 @@
       "raw_retention": "omitted_from_public_snapshot"
     },
     {
-      "source_id": "baidu.chat.vision-reference",
-      "vendor": "baidu",
-      "protocol": "chat",
-      "page_id": "vision-reference",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-      "role": "api_reference",
-      "relationship": "primary",
-      "note": "",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:21:55.051787+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-          "started_at": "2026-12-03T08:21:55.051804+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-          "raw_path": null,
-          "raw_sha256": "2d2a35869b408e434f263ca9cf25586e6cdc2969f544886ac05ca27fb9a1aecc",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/chat/vision-reference.md",
-      "body_sha256": "c3629eca631d14ee0c717f718a9539536d5fca133f7344ab85f47e7c58531fe4",
-      "body_chars": 13064,
-      "raw_path": null,
-      "raw_sha256": "2d2a35869b408e434f263ca9cf25586e6cdc2969f544886ac05ca27fb9a1aecc",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "调试",
-          "url": "https://console.bce.baidu.com/support/?timestamp=1770277519689#/api?product=QIANFAN&project=%E5%8D%83%E5%B8%86%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B3%E5%8F%B0&parent=%E6%8E%A8%E8%8D%90%E6%A8%A1%E5%9E%8B&api=v2%2Fchat%2Fcompletions%3FchatImg-vision&method=post"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E6%94%AF%E6%8C%81%E6%A8%A1%E5%9E%8B%E5%88%97%E8%A1%A8"
-        },
-        {
-          "label": "千帆-模型列表-视觉理解",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j#%E8%A7%86%E8%A7%89%E7%90%86%E8%A7%A3"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E"
-        },
-        {
-          "label": "认证鉴权",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ym9chdsy5"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "千帆-模型列表-视觉理解",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j#%E8%A7%86%E8%A7%89%E7%90%86%E8%A7%A3"
-        },
-        {
-          "label": "千帆控制台-在线推理",
-          "url": "https://console.bce.baidu.com/qianfan/ais/console/onlineService"
-        },
-        {
-          "label": "各模型上下文长度说明",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j"
-        },
-        {
-          "label": "千帆-模型默认参数说明",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/6mh4stoyf"
-        },
-        {
-          "label": "千帆-模型默认参数说明",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/6mh4stoyf"
-        },
-        {
-          "label": "千帆-模型列表-视觉理解",
-          "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j#%E8%A7%86%E8%A7%89%E7%90%86%E8%A7%A3"
-        },
-        {
-          "label": "深度思考-enable_thinking参数",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/Wm95lyynv#enable_thinking%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "开始使用-模型-联网搜索-支持模型列表",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/Wm8r4sw29#%E6%94%AF%E6%8C%81%E6%A8%A1%E5%9E%8B%E5%88%97%E8%A1%A8"
-        },
-        {
-          "label": "JSON Schema描述",
-          "url": "https://json-schema.org/understanding-json-schema/reference"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E8%BF%94%E5%9B%9E%E5%93%8D%E5%BA%94"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky#%E9%94%99%E8%AF%AF%E7%A0%81"
-        },
-        {
-          "label": "模型错误码说明",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Om9b4yj3w"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "baidu.chat.vision-reference",
-        "body_sha256": "c3629eca631d14ee0c717f718a9539536d5fca133f7344ab85f47e7c58531fe4",
-        "body_path": "baidu/chat/vision-reference.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/ymwbl48ky",
-        "checked_at": "2026-12-03T08:21:55.051787+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
       "source_id": "baidu.responses.create",
       "vendor": "baidu",
       "protocol": "responses",
@@ -5868,502 +5744,6 @@
         "normalizer_version": "1.3.0-public",
         "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/mmwbl48xk",
         "checked_at": "2026-12-03T08:22:01.867429+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.responses.candidate-create-a",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-create-a",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:22:02.063445+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-          "started_at": "2026-12-03T08:22:02.063564+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-          "raw_path": null,
-          "raw_sha256": "d019e94f2a519b709af5bfdbfb67f852504608350920f514356ce4f222f692da",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/responses/candidate-create-a.md",
-      "body_sha256": "75bd3f6c7d8f06b4411ba187f1e2e3adf48be21a761b9a9ff75ecb893436982e",
-      "body_chars": 7668,
-      "raw_path": null,
-      "raw_sha256": "d019e94f2a519b709af5bfdbfb67f852504608350920f514356ce4f222f692da",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd#%E6%94%AF%E6%8C%81%E6%A8%A1%E5%9E%8B%E5%88%97%E8%A1%A8"
-        },
-        {
-          "label": "Responses API 使用指南-支持模型",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd#%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E"
-        },
-        {
-          "label": "认证鉴权",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ym9chdsy5"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd#%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd#%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd#%E8%BF%94%E5%9B%9E%E5%93%8D%E5%BA%94"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Bmhsskbv5"
-        },
-        {
-          "label": "流式响应",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/9mhsu5bhi"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "alias_of": "baidu.responses.create",
-      "review_note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "last_success": {
-        "source_id": "baidu.responses.candidate-create-a",
-        "body_sha256": "75bd3f6c7d8f06b4411ba187f1e2e3adf48be21a761b9a9ff75ecb893436982e",
-        "body_path": "baidu/responses/candidate-create-a.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/omwbqlrbd",
-        "checked_at": "2026-12-03T08:22:02.063445+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.responses.candidate-create-b",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-create-b",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:22:02.193123+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-          "started_at": "2026-12-03T08:22:02.193142+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-          "raw_path": null,
-          "raw_sha256": "94fb70278edcf7acc56239ffc3f7ac5fbfb9bc66417c32a1fa5ea8972219acc8",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/responses/candidate-create-b.md",
-      "body_sha256": "75bd3f6c7d8f06b4411ba187f1e2e3adf48be21a761b9a9ff75ecb893436982e",
-      "body_chars": 7668,
-      "raw_path": null,
-      "raw_sha256": "94fb70278edcf7acc56239ffc3f7ac5fbfb9bc66417c32a1fa5ea8972219acc8",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69#%E6%94%AF%E6%8C%81%E6%A8%A1%E5%9E%8B%E5%88%97%E8%A1%A8"
-        },
-        {
-          "label": "Responses API 使用指南-支持模型",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/4mi400l1m"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69#%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E"
-        },
-        {
-          "label": "认证鉴权",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/ym9chdsy5"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69#%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69#%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69#%E8%BF%94%E5%9B%9E%E5%93%8D%E5%BA%94"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Bmhsskbv5"
-        },
-        {
-          "label": "流式响应",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/9mhsu5bhi"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "alias_of": "baidu.responses.create",
-      "review_note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "last_success": {
-        "source_id": "baidu.responses.candidate-create-b",
-        "body_sha256": "75bd3f6c7d8f06b4411ba187f1e2e3adf48be21a761b9a9ff75ecb893436982e",
-        "body_path": "baidu/responses/candidate-create-b.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/Pmwbk7e69",
-        "checked_at": "2026-12-03T08:22:02.193123+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.responses.candidate-object",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-object",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-      "role": "candidate",
-      "relationship": "alias",
-      "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:22:02.245893+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-          "started_at": "2026-12-03T08:22:02.245908+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-          "raw_path": null,
-          "raw_sha256": "ce400f04d70f58ddf8d4ef4fe525e965b0d136f7d1134f61a82cf61c40015fb6",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/responses/candidate-object.md",
-      "body_sha256": "64b1e34c9d7276327ee3e213e1453d2c5a23c65be3ed5b8f1d21c6eae76d13b4",
-      "body_chars": 8062,
-      "raw_path": null,
-      "raw_sha256": "ce400f04d70f58ddf8d4ef4fe525e965b0d136f7d1134f61a82cf61c40015fb6",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "创建模型请求",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/vmhejnuy8"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg#%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg#%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg#%E8%BF%94%E5%9B%9E%E5%93%8D%E5%BA%94"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg#%E9%94%99%E8%AF%AF%E7%A0%81"
-        },
-        {
-          "label": "查看公共错误码",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Om9b4yj3w"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "alias_of": "baidu.responses.response-object",
-      "review_note": "同轮抓取正文SHA256完全一致；保留别名快照，以当前官方目录入口为主。",
-      "last_success": {
-        "source_id": "baidu.responses.candidate-object",
-        "body_sha256": "64b1e34c9d7276327ee3e213e1453d2c5a23c65be3ed5b8f1d21c6eae76d13b4",
-        "body_path": "baidu/responses/candidate-object.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/6mwbqlfvg",
-        "checked_at": "2026-12-03T08:22:02.245893+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.responses.candidate-stream",
-      "vendor": "baidu",
-      "protocol": "responses",
-      "page_id": "candidate-stream",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-      "role": "candidate",
-      "relationship": "complements",
-      "note": "搜索发现的其他官方同名页面；与当前目录入口并存，待核对版本/适用范围。",
-      "locale": "zh-CN",
-      "scope": "public-api",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:22:02.676150+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-          "started_at": "2026-12-03T08:22:02.676167+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-          "raw_path": null,
-          "raw_sha256": "32562f424784b8b92f680e99366eca225fa37e65f212f0b91844b6a124ac8f2f",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/responses/candidate-stream.md",
-      "body_sha256": "eee43bc574484856907096e41dc6367d0cd19430312a488906a192d23fce80b5",
-      "body_chars": 20387,
-      "raw_path": null,
-      "raw_sha256": "32562f424784b8b92f680e99366eca225fa37e65f212f0b91844b6a124ac8f2f",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "创建模型响应",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/vmhejnuy8"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b#%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b#%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b#%E8%BF%94%E5%9B%9E%E5%93%8D%E5%BA%94"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b"
-        },
-        {
-          "label": "The response object",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b#%E9%94%99%E8%AF%AF%E7%A0%81"
-        },
-        {
-          "label": "模型错误码说明",
-          "url": "https://cloud.baidu.com/doc/qianfan-api/s/Om9b4yj3w"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "baidu.responses.candidate-stream",
-        "body_sha256": "eee43bc574484856907096e41dc6367d0cd19430312a488906a192d23fce80b5",
-        "body_path": "baidu/responses/candidate-stream.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-api/s/smwbqlg4b",
-        "checked_at": "2026-12-03T08:22:02.676150+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.anthropic.intl-compatibility-guide",
-      "vendor": "baidu",
-      "protocol": "anthropic",
-      "page_id": "intl-compatibility-guide",
-      "variant": "default",
-      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-      "role": "candidate",
-      "relationship": "complements",
-      "note": "国际站英文文档，不能代表中国站字段；中国站入口仍待官方目录定位。",
-      "locale": "en",
-      "scope": "international",
-      "official_evidence": "官方文档目录或正文链接；域名与产品已核验",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "checked_at": "2026-12-03T08:22:05.835506+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "attempts": [
-        {
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-          "started_at": "2026-12-03T08:22:05.835522+00:00",
-          "http_status": 200,
-          "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-          "raw_path": null,
-          "raw_sha256": "2ae5a45ee4e6fdc6bfbc2560ead98a852d547288f5496605b67387b038f1d83b",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/anthropic/intl-compatibility-guide.md",
-      "body_sha256": "d52fff8ee46f65020279bf2e06af4d5e2df3b65ef280de1e6703c11b49c6a324",
-      "body_chars": 4572,
-      "raw_path": null,
-      "raw_sha256": "2ae5a45ee4e6fdc6bfbc2560ead98a852d547288f5496605b67387b038f1d83b",
-      "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-claude-api-compatibility"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#supported-scope"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-api-calls"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#http-request-example"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#anthropic-sdk-compatibility"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#claude-code-usage-example"
-        },
-        {
-          "label": "Claude Code Environment Variables",
-          "url": "https://code.claude.com/docs/en/settings#environment-variables"
-        },
-        {
-          "label": "Model Documentation",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en"
-        },
-        {
-          "label": "Model Documentation",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en"
-        },
-        {
-          "label": "",
-          "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw#claude-agent-sdk-compatibility"
-        }
-      ],
-      "response_headers": {},
-      "previous_body_sha256": null,
-      "change_status": "baseline",
-      "freshness": "live_http",
-      "last_success": {
-        "source_id": "baidu.anthropic.intl-compatibility-guide",
-        "body_sha256": "d52fff8ee46f65020279bf2e06af4d5e2df3b65ef280de1e6703c11b49c6a324",
-        "body_path": "baidu/anthropic/intl-compatibility-guide.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/tmv7krpfw",
-        "checked_at": "2026-12-03T08:22:05.835506+00:00",
         "extraction_method": "html:.post",
         "run_id": "run-20261203-01",
         "origin_manifest": "manifest.json"
@@ -6962,108 +6342,6 @@
         "run_id": "run-20261203-01",
         "origin_manifest": "manifest.json"
       },
-      "public_capture": true,
-      "public_redaction_version": "1",
-      "raw_retention": "omitted_from_public_snapshot"
-    },
-    {
-      "source_id": "baidu.anthropic.cn-compatibility-guide",
-      "vendor": "baidu",
-      "protocol": "anthropic",
-      "page_id": "cn-compatibility-guide",
-      "variant": "default",
-      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-      "role": "compatibility_guide",
-      "relationship": "complements",
-      "locale": "zh-CN",
-      "scope": "china-site",
-      "official_evidence": "中国站千帆开发指南官方目录",
-      "discovered_from": "https://cloud.baidu.com/doc/qianfan-docs/s/7m95lyy43",
-      "review_status": "content_review_required",
-      "required_markers": [],
-      "min_chars": 300,
-      "selector": ".post",
-      "note": "当前中国站官方目录入口。",
-      "checked_at": "2026-12-03T08:28:36.861821+00:00",
-      "fetch_status": "fetched",
-      "comparison_ready": false,
-      "freshness": "live_http",
-      "attempts": [
-        {
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-          "started_at": "2026-12-03T08:28:36.861837+00:00",
-          "http_status": 200,
-          "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-          "raw_path": null,
-          "raw_sha256": "bce32e777973d368e1889cdb8e5061f0f9d5503003a80986afd809334397baf6",
-          "content_type": ""
-        }
-      ],
-      "normalizer_version": "1.3.0-public",
-      "body_path": "baidu/anthropic/cn-compatibility-guide.md",
-      "body_sha256": "f231bb1c3ffb37f4707ac407b0fe3872ca593b6f2a2bf68ae51affdbbc8109fb",
-      "body_chars": 3575,
-      "raw_path": null,
-      "raw_sha256": "bce32e777973d368e1889cdb8e5061f0f9d5503003a80986afd809334397baf6",
-      "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-      "canonical_url": null,
-      "http_status": 200,
-      "extraction_method": "html:.post",
-      "body_links": [
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#%E6%94%AF%E6%8C%81%E8%8C%83%E5%9B%B4"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#anthropic-api-%E8%B0%83%E7%94%A8"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#http%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#anthropic-sdk-%E5%85%BC%E5%AE%B9"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#claude-code%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B"
-        },
-        {
-          "label": "https://code.claude.com/docs/en/settings#environment-variables",
-          "url": "https://code.claude.com/docs/en/settings#environment-variables"
-        },
-        {
-          "label": "文档",
-          "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm9cvy6rl"
-        },
-        {
-          "label": "文档",
-          "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Wm9cvy6rl"
-        },
-        {
-          "label": "",
-          "url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp#claude-agent-sdk%E5%85%BC%E5%AE%B9"
-        }
-      ],
-      "response_headers": {},
-      "previous_check_failed": false,
-      "last_success": {
-        "source_id": "baidu.anthropic.cn-compatibility-guide",
-        "body_sha256": "f231bb1c3ffb37f4707ac407b0fe3872ca593b6f2a2bf68ae51affdbbc8109fb",
-        "body_path": "baidu/anthropic/cn-compatibility-guide.md",
-        "normalizer_version": "1.3.0-public",
-        "final_url": "https://cloud.baidu.com/doc/qianfan-docs/s/6mh3e6gjp",
-        "checked_at": "2026-12-03T08:28:36.861821+00:00",
-        "extraction_method": "html:.post",
-        "run_id": "run-20261203-01",
-        "origin_manifest": "manifest.json"
-      },
-      "previous_normalizer_version": null,
-      "previous_final_url": null,
-      "previous_body_sha256": null,
-      "change_status": "baseline",
       "public_capture": true,
       "public_redaction_version": "1",
       "raw_retention": "omitted_from_public_snapshot"
@@ -8732,6 +8010,6 @@
   ],
   "removed_source_ids": [],
   "publication_note": "Public edition: original response bytes and reader dumps omitted; response hashes retained. Emails and sensitive URL query values redacted from document text.",
-  "revision_note": "用户要求原位更新initial：DeepSeek替换为7份官方MD及common目录，其他厂商保留原采集结果；各页时间见checked_at。",
-  "revised_at": "2026-12-03T11:56:07.318791+00:00"
+  "revision_note": "用户确认原位更新：DeepSeek7份；百度Chat仅文本生成，Anthropic留空，Responses排除重复候选。官方MD新入口见OFFICIAL_DOC_URLS.md，现有百度正文仍为此前网页提取。",
+  "revised_at": "2026-12-03T12:12:14.941320+00:00"
 }
