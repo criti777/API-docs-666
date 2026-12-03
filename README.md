@@ -8,7 +8,9 @@
 
 ## 先看什么
 
-- [全部厂商的协议文档 URL（TXT）](OFFICIAL_DOC_URLS.txt)
+最新来源复核：华为已定位官方 Markdown 索引及 Responses API 参考；详情与下载状态见下方 Markdown 清单。历史基线保留当时的结果，不代表本次复核结论。
+
+- [全部厂商的协议文档与官方 Markdown 入口](OFFICIAL_DOC_URLS.md)
 - [百度 Responses 目录阅读导航](baselines/2026-12-03-initial/baidu/responses/README.md)
 
 `state/` 是本地运行后生成的输出目录，已被 Git 忽略，所以刚 clone 的仓库里没有它。云端运行结果在独立的 `snapshots` 分支。

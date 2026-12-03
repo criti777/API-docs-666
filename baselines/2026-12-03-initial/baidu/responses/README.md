@@ -37,4 +37,4 @@
 
 重新检查官网页面后发现其包含 `API_DOC_DATA` JSON，其中保留 requestParam、responseBody、oneOf/anyOf、properties、items、required 等结构。后续采集器应从官方结构化数据生成可读文档，保留页面补充说明，并以新提取器版本重新采集；本导航没有改写历史正文或宣称排版已修复。
 
-全部厂商的地址见仓库根目录 [OFFICIAL_DOC_URLS.txt](../../../../OFFICIAL_DOC_URLS.txt)。
+全部厂商的地址见仓库根目录 [OFFICIAL_DOC_URLS.md](../../../../OFFICIAL_DOC_URLS.md)。
