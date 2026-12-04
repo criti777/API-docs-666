@@ -6,3 +6,6 @@ state/
 .env
 *.log
 results/
+
+# Default collection output directories (UTC+08:00 YYYYMMDDHHmm)
+[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]/

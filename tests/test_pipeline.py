@@ -1,4 +1,7 @@
 import hashlib
+import contextlib
+import datetime as dt
+import io
 import json
 from pathlib import Path
 import subprocess
@@ -116,6 +119,30 @@ class PipelineTests(unittest.TestCase):
         summary = json.loads(result.stdout)
         self.assertEqual(summary['failed'], 1)
         self.assertEqual(Path(summary['output']), self.root / 'results/run-001')
+
+    def test_default_cli_directory_uses_utc_plus_eight_and_refuses_collision(self):
+        registry = self.root / 'empty.json'
+        registry.write_text(json.dumps({'vendors': {}, 'sources': [], 'gaps': []}))
+        # The second case crosses a year boundary in UTC+08:00.
+        for instant, expected in (
+            (dt.datetime(2026, 12, 4, 1, 35, 59, tzinfo=dt.timezone.utc), '202612040935'),
+            (dt.datetime(2026, 12, 31, 16, 5, tzinfo=dt.timezone.utc), '202701010005'),
+        ):
+            class FrozenDateTime(dt.datetime):
+                @classmethod
+                def now(cls, tz=None):
+                    return instant.astimezone(tz)
+            with self.subTest(expected=expected), contextlib.chdir(self.root), \
+                    patch.object(collect.dt, 'datetime', FrozenDateTime), \
+                    patch.object(sys, 'argv', ['collect.py', '--registry', str(registry)]), \
+                    contextlib.redirect_stdout(io.StringIO()) as stdout:
+                self.assertEqual(collect.main(), 0)
+                self.assertEqual(Path(json.loads(stdout.getvalue())['output']), self.root / expected)
+                manifest = self.root / expected / 'manifest.json'
+                previous = manifest.read_bytes()
+                with self.assertRaisesRegex(FileExistsError, 'Choose another --output'):
+                    collect.main()
+                self.assertEqual(manifest.read_bytes(), previous)
 
 
 if __name__ == '__main__':

@@ -17,19 +17,21 @@
 
 ```bash
 python -m pip install -r requirements.txt
-python skills/collect-model-api-docs/scripts/collect.py --output results/run-001
+python skills/collect-model-api-docs/scripts/collect.py
 ```
 
-结果保存在执行命令时所在目录下的 `results/run-001/`，不会自动上传 GitHub。也可以通过 `--output` 指定绝对路径。每次使用一个新的目录，程序拒绝覆盖已有目录。
+默认在执行命令时所在目录下，按东八区（UTC+08:00）启动时间创建 `YYYYMMDDHHmm/`，不受电脑或服务器时区影响。例如北京时间 2026 年 12 月 4 日 09:35 运行，结果保存在 `./202612040935/`，不会自动上传 GitHub。
+
+也可以通过 `--output results/run-001` 指定相对路径或传入绝对路径。同一分钟重复运行且目录已存在时，程序报错；可指定新路径或下一分钟再运行，不会覆盖旧结果。
 
 只下载 Skill 的使用者，在该文件夹内执行：
 
 ```bash
 python -m pip install -r scripts/requirements.txt
-python scripts/collect.py --output ./results/run-001
+python scripts/collect.py
 ```
 
-可选参数：`--registry <配置文件>`、`--workers 4`、`--timeout 30`。退出码 0 表示登记来源全部下载成功；2 表示部分失败但结果已保存。下载成功不代表逐字段完整性已审核。
+可选参数：`--output <输出目录>`、`--registry <配置文件>`、`--workers 4`、`--timeout 30`。退出码 0 表示登记来源全部下载成功；2 表示部分失败但结果已保存。下载成功不代表逐字段完整性已审核。
 
 ## 输出内容
 

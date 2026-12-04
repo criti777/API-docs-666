@@ -1,5 +1,7 @@
 # 采集输出契约 v3
 
+未指定 `--output` 时，在命令当前目录下按东八区（UTC+08:00）创建 `YYYYMMDDHHmm/`，例如 `202612040935/`。时间取启动时刻，精确到分钟；目录已存在则报错，不覆盖。显式指定的相对路径仍相对于命令当前目录解析。manifest 内的时间戳保持带时区的 UTC ISO 8601 格式。
+
 输出根目录：`manifest.json`（总结果）、`report.md`（同一结果的人类可读版）及厂商目录。
 每个厂商有chat、anthropic、responses；有共享资料时加common。目录内仅正文MD，无单篇meta、协议index、原始网页或独立schema文件。硅基同页请求Schema可作为正文内的JSON代码块保留，用于保存嵌套字段及约束。
 

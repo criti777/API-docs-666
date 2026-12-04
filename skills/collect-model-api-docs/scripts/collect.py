@@ -11,7 +11,7 @@ try:
 except ImportError:
     sys.exit('Install beautifulsoup4 and markdownify in the execution environment first.')
 from public_content import redact, redact_values, PUBLIC_VERSION
-VERSION = '3.1.0'
+VERSION = '3.1.1'
 PROTOCOLS = ('chat', 'anthropic', 'responses')
 SCHEMA_VERSION = '3.0'
 
@@ -143,7 +143,10 @@ def run(registry, output, workers=4, timeout=30):
     if len({s['source_id'] for s in sources})!=len(sources):raise ValueError('Duplicate source ID')
     if len({(s['vendor'],s['protocol'],s['page_id']) for s in sources})!=len(sources):raise ValueError('Duplicate output path')
     # Refuse accidental mixing with a previous run. Caller can choose a fresh path.
-    root.mkdir(parents=True,exist_ok=False)
+    try:
+        root.mkdir(parents=True,exist_ok=False)
+    except FileExistsError:
+        raise FileExistsError(f'Output directory already exists: {root}. Choose another --output directory or retry next minute.') from None
     started=now()
     for vendor in registry['vendors']:
         for protocol in PROTOCOLS:(root/vendor/protocol).mkdir(parents=True)
@@ -163,10 +166,13 @@ def run(registry, output, workers=4, timeout=30):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--registry',type=Path,default=Path(__file__).resolve().parents[1]/'references/sources.json')
-    ap.add_argument('--output',type=Path,required=True)
+    ap.add_argument('--output',type=Path,
+                    help='Output directory (default: ./YYYYMMDDHHmm in UTC+08:00; must not exist)')
     ap.add_argument('--workers',type=int,default=4)
     ap.add_argument('--timeout',type=int,default=30)
     args=ap.parse_args()
+    if args.output is None:
+        args.output=Path(dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime('%Y%m%d%H%M'))
     m=run(json.loads(args.registry.read_text(encoding='utf-8')),args.output,args.workers,args.timeout)
     print(json.dumps({'output':str(args.output.resolve()),**m['counts']},ensure_ascii=False))
     return 2 if m['counts']['failed'] else 0
