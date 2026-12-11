@@ -11,7 +11,7 @@
 | 推理开关 | thinking.type 枚举 | chat_template_kwargs.thinking 布尔 | thinking.type 优先于 reasoning_effort；两者均省略默认思考 | 各调用显式开启/关闭，叠加矛盾配置观察优先级；记录是否提供思维链字段，无文本时保留未知。H0 L210–214、267–286；H1 L199–203、269–288；D L225–256。 |
 | 采样 | temperature 0–2，top_p 0–1；默认值分模型 | 同前 | 思考模式温度不生效；top_p 为 (0,1]，schema 的 minimum=0 同时带 exclusiveMinimum=true。flash 思考模式低于 0.95 按 0.95；非思考恒 1；pro 思考按工具启用恒 0.95 或 1，非思考才用传入值 | 先测 top_p=0 的接收状况，再分模型、思考、工具状态测 0.5/0.95/1。单次自然语言输出无法证明采样值实际生效。H0 L235–244；H1 L233–242；D L352–392。 |
 | token 预算 | max_tokens 和 max_completion_tokens 优先级/互斥受型号约束 | 同前 | D 声明 max_tokens 1–393216；省略时非思考 8K，思考 64K，effort=max 时 128K；上下文另有限制 | 短输入及只要求短答的提示，分别检查校验边界和短预算结束原因。H0 L215–234；H1 L204–223；D 请求 max_tokens。 |
-| 惩罚项 | frequency_penalty 与 presence_penalty 须按模型读取；其中 frequency_penalty 对列出的 DeepSeek 型号不支持 | 同前 | D 将两项标记 deprecated，传入无效果 | 把“接受”“是否有回显”“生效”分开记。H0 L250–259；H1 L244–253；D L512–523。 |
+| 惩罚项 | frequency_penalty 与 presence_penalty 须按模型读取；两项均不适用于 DeepSeek-V4.1-Flash-1017 和 GLM-5.4，openPangu-2.1-Pro 固定为 0 | 同前 | D 将两项标记 deprecated，传入无效果 | 把“接受”“是否有回显”“生效”分开记。H0 L250–259；H1 L244–253；D L512–523。 |
 | 流式用量 | 最终额外块 choices=[] | 默认用量块同 V2，false 的说明矛盾 | 最终内容块 choices 长度 1，finish_reason 非空、usage 含总量。include_usage=true 时中间块 usage=null，false/省略时无该键。stream_options 随非流式请求按文档返回 400 | 用同一解析器回放原始 SSE 验证能兼容两类尾块；检查 [DONE]，并以非流式+选项作负控。H0 L260–265；H1 L259–267；D L810–835。 |
 | 工具与思维链回放 | 请求表列 assistant.reasoning_content | assistant 消息表未单列同名输入 | 思考模式下携带 tools 的请求，后续请求要求完整回传 reasoning_content，即使该轮模型未调用工具；缺失官方说明会 400 | 在可复现的两轮对话中保留工具、模型、历史顺序，仅删该字段，收集第二轮错误及完整正控。H0 L192–200；H1 L188–198；D common/thinking-mode.md L130–142。 |
 | 函数结构 | tool_choice 可按模型指定函数 | 同前 | 同样列 none/auto/required 及命名函数；函数 strict 为 Beta | 构造小型本地 schema 并核验返回 arguments 是否逐条符合。普通 200 无法证明 strict 生效。H0 L291–320；H1 L293–322；D L1516–1522、1524–1564。 |
@@ -48,8 +48,8 @@
 | `chat_template_kwargs` | 未在本节索引定位 | object · 可选 〔L199〕 | 未在本节索引定位 | 已有字段定义：华为 OpenAI 兼容 Chat |
 | `chat_template_kwargs.thinking` | 未在本节索引定位 | boolean · 可选 〔L200〕 | 未在本节索引定位 | 已有字段定义：华为 OpenAI 兼容 Chat |
 | `continue_final_message` | 未在本节索引定位 | boolean · 可选 〔L224〕 | 未在本节索引定位 | 已有字段定义：华为 OpenAI 兼容 Chat |
-| `frequency_penalty` | number/null · 可选 · [-2,2] 〔L250〕 | number/null · 可选 · [-2,2] 〔L244〕 | 可选 · deprecated=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
-| `logprobs` | boolean/null · 可选 〔L246〕 | boolean/null · 可选 〔L254〕 | 可选 · boolean · 默认 false · nullable=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
+| `frequency_penalty` | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L250〕 | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L244〕 | 可选 · deprecated=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
+| `logprobs` | boolean/null · 可选，默认 false；GLM-5.4 不支持 〔L246〕 | boolean/null · 可选，默认 false；GLM-5.4 不支持 〔L254〕 | 可选 · boolean · 默认 false · nullable=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `max_completion_tokens` | integer/null · 可选 〔L215〕 | integer/null · 可选 〔L204〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `max_tokens` | integer/null · 可选 〔L225〕 | integer/null · 可选 〔L214〕 | 可选 · exclusiveMinimum=true · integer · nullable=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `messages` | object[] · 必填 〔L151〕 | object[] · 必填 〔L151〕 | 元素 · object 〔chat-completion-request-system-message, chat-completion-request-user-message, chat-completion-request-assistant-message, chat-completion-request-tool-message, chat-completion-request-latest-reminder-message〕<br>必填 · array · 最少项 1 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
@@ -75,7 +75,7 @@
 | `messages.tool_calls.id` | string · role=tool 时必填 〔L196〕 | string · role=tool 时必填 〔L191〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `messages.tool_calls.type` | string · 必填 〔L197〕 | string · role=tool 时必填 〔L192〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `model` | string · 必填 〔L150〕 | string · 必填 〔L150〕 | 必填 · string · 枚举 ["deepseek-flash","deepseek-v4-pro"] 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
-| `presence_penalty` | number/null · 可选 · [-2,2] 〔L255〕 | number/null · 可选 · [-2,2] 〔L249〕 | 可选 · deprecated=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
+| `presence_penalty` | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L255〕 | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L249〕 | 可选 · deprecated=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `reasoning_effort` | string · 可选 〔L267〕 | string · 可选 〔L269〕 | 可选 · string · 枚举 ["none","low","high","max"] 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `response_format` | 未在本节索引定位 | 未在本节索引定位 | 可选 · object · nullable=true 〔create-chat-completion-request〕 | 已有字段定义：DeepSeek Chat |
 | `response_format.type` | 未在本节索引定位 | 未在本节索引定位 | 必填 · string · 枚举 ["text","json_object"] 〔create-chat-completion-request〕 | 已有字段定义：DeepSeek Chat |
@@ -102,8 +102,8 @@
 | `tools.function.parameters` | object · 可选 〔L296〕 | object · 可选 〔L298〕 | object 〔function-parameters〕<br>可选 〔function-object〕 | 逐列核对类型、分支与约束 |
 | `tools.function.strict` | 未在本节索引定位 | 未在本节索引定位 | 可选 · boolean · 默认 false 〔function-object〕 | 已有字段定义：DeepSeek Chat |
 | `tools.type` | string · 必填 〔L292〕 | string · 必填 〔L294〕 | 必填 · string · 枚举 ["function"] 〔chat-completion-tool〕<br>必填 · string · 枚举 ["deepseek_web_search"] 〔chat-completion-deep-seek-web-search-tool〕<br>必填 · string · 枚举 ["deepseek_read_url"] 〔chat-completion-deep-seek-read-url-tool〕 | 逐列核对类型、分支与约束 |
-| `top_k` | integer · 可选 〔L245〕 | integer · 可选 〔L243〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `top_logprobs` | 未在本节索引定位 | 未在本节索引定位 | 可选 · integer · ≥0 · ≤20 · nullable=true · 默认 null 〔create-chat-completion-request〕 | 已有字段定义：DeepSeek Chat |
+| `top_k` | integer · 1–2147483647 · GLM-5.4 不支持；未列默认值 〔L245〕 | integer · 1–2147483647 · GLM-5.4 不支持；默认 20 〔L243〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `top_logprobs` | 未在本节索引定位 | 未在本节索引定位 | 可选 · integer · ≥0 · ≤20 · nullable=true · 默认 null；指定 top_logprobs 时须设 logprobs=true 〔create-chat-completion-request · top_logprobs〕 | 已有字段定义：DeepSeek Chat |
 | `top_p` | float/null · 可选 · [0,1] 〔L241〕 | float/null · 可选 · [0,1] 〔L239〕 | 可选 · number · >0 · ≤1 · nullable=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `user_id` | 未在本节索引定位 | 未在本节索引定位 | 可选 〔create-chat-completion-request〕 | 已有字段定义：DeepSeek Chat |
 
