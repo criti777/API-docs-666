@@ -32,6 +32,8 @@
 
 每次记录用例 ID、来源批次、厂商、接口和区域、实际请求/响应模型、SDK 或原始 HTTP、思考与工具模式、时间、脱敏请求、响应或 SSE 原帧。区分拒绝、接受但效果未判定、可观察效果。关联历史记录时附原用例与原始证据位置；缺关键条件时标为待复现。
 
+ZC-TOOLS 复现条件：智谱在支持 `tool_stream` 的型号（如 GLM-5.3）设置 `stream=true`、`tool_stream=true`，固定一个无副作用函数。按 `choices[].index` 和 `delta.tool_calls[].index` 分组拼接 `function.arguments`，完整后解析 JSON；回传 assistant 工具调用，再用 `role=tool` 与对应 `tool_call_id` 送回结果。无调用时记为未覆盖。ZC-USAGE 单独变更 `stream_options.chunk_include_usage`；正常结束取末值，中断缺最终用量记未知。H0/H1 的逐块累计只列 GLM-5.4。证据见 Z L350–410、426–434、506–514、891–937 与 H0/H1 的 `stream_options.chunk_include_usage`。智谱[工具流式输出指南](https://docs.bigmodel.cn/cn/guide/capabilities/stream-tool)（2026-12-11 核读）演示按工具索引追加参数片段。
+
 ## 逐字段索引
 
 同一字段在请求、同步响应、流式响应中分别列出。路径用点号连接，数组元素沿用字段名；联合类型以单元格里的 schema 名或华为原表行号定位分支。“必填”指所在对象分支。索引只列结构化定义，描述中的生效条件及文档冲突见前两节。“未在本节索引定位”需回查正文或指南。
@@ -86,7 +88,7 @@
 | `stop` | string/string[]/null · 可选 〔L266〕 | string / string[] / null · 可选 〔L268〕 | array · 最多项 4 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕<br>元素 · string 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `stream` | boolean/null · 可选 〔L260〕 | boolean/null · 可选 〔L259〕 | boolean · 默认 false 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `stream_options` | object/null · 可选 〔L264〕 | object/null · 可选 〔L263〕 | object 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
-| `stream_options.chunk_include_usage` | boolean · 可选 〔L287〕 | boolean · 可选 〔L289〕 | boolean · 默认 false 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
+| `stream_options.chunk_include_usage` | boolean · 默认 false，仅 GLM-5.4 支持逐块累计 〔H0 L287–290〕 | boolean · 默认 false，仅 GLM-5.4 支持逐块累计 〔H1 L289–292〕 | boolean · 默认 false 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
 | `stream_options.include_usage` | boolean · 可选 〔L265〕 | boolean · 可选 〔L264〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `temperature` | float/null · 可选 · [0,2] 〔L235〕 | float/null · 可选 · [0,2] 〔L233〕 | number · [0,1]，限两位小数；schema 默认 1，正文按模型区分：GLM-5.4/5.3 等为 1，GLM-4.5 系列为 0.6，GLM-4 系列为 0.75，所列视觉系列为 0.8，AutoGLM-Phone 为 0 〔Z L462–477〕<br>number · 默认 0.8 · ≥ 0 · ≤ 1 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `thinking` | object · 可选 〔L210〕 | 未在本节索引定位 | object 〔ChatThinking〕 | 已有字段定义：华为 MaaS Chat V2、智谱 Chat |
@@ -226,7 +228,7 @@
 | `choices.delta.tool_calls.id` | string 〔L382〕 | string 〔L384〕 | string 〔ChatCompletionChunk〕 | 逐列核对类型、分支与约束 |
 | `choices.delta.tool_calls.index` | 未在本节索引定位 | 未在本节索引定位 | integer 〔ChatCompletionChunk〕 | 已有字段定义：智谱 Chat |
 | `choices.delta.tool_calls.type` | string 〔L383〕 | string 〔L385〕 | string · 枚举 ["function"] 〔ChatCompletionChunk〕 | 逐列核对类型、分支与约束 |
-| `choices.finish_reason` | string 〔L370〕 | string 〔L372〕 | string · 枚举 ["stop","length","tool_calls","sensitive","network_error"] 〔ChatCompletionChunk〕 | 逐列核对类型、分支与约束 |
+| `choices.finish_reason` | string 〔L370〕 | string 〔L372〕 | string · schema 枚举 ["stop","length","tool_calls","sensitive","network_error"]；同一字段正文另列 model_context_window_exceeded，实返待测 〔Z L917–929〕 | 逐列核对类型、分支与约束 |
 | `choices.index` | integer 〔L374〕 | integer 〔L376〕 | integer 〔ChatCompletionChunk〕 | 逐列核对类型、分支与约束 |
 | `choices.logprobs` | object/null 〔L387〕 | object/null 〔L389〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `choices.logprobs.content` | object[]/null 〔L388〕 | object[]/null 〔L390〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
