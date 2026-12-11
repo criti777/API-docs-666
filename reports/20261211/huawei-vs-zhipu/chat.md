@@ -45,8 +45,8 @@
 | `chat_template_kwargs.thinking` | 未在本节索引定位 | boolean · 可选 〔L200〕 | 未在本节索引定位 | 已有字段定义：华为 OpenAI 兼容 Chat |
 | `continue_final_message` | 未在本节索引定位 | boolean · 可选 〔L224〕 | 未在本节索引定位 | 已有字段定义：华为 OpenAI 兼容 Chat |
 | `do_sample` | 未在本节索引定位 | 未在本节索引定位 | boolean · 默认 true 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕 | 已有字段定义：智谱 Chat |
-| `frequency_penalty` | number/null · 可选 · [-2,2] 〔L250〕 | number/null · 可选 · [-2,2] 〔L244〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `logprobs` | boolean/null · 可选 〔L246〕 | boolean/null · 可选 〔L254〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `frequency_penalty` | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L250〕 | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L244〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `logprobs` | boolean/null · 可选，默认 false；GLM-5.4 不支持 〔L246〕 | boolean/null · 可选，默认 false；GLM-5.4 不支持 〔L254〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `max_completion_tokens` | integer/null · 可选 〔L215〕 | integer/null · 可选 〔L204〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `max_tokens` | integer/null · 可选 〔L225〕 | integer/null · 可选 〔L214〕 | integer · ≥ 1 · ≤ 131072 〔ChatCompletionLanguageRequest〕<br>integer · ≥ 1 · ≤ 4096 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `messages` | object[] · 必填 〔L151〕 | object[] · 必填 〔L151〕 | array · 最少项 1 · 必填 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕<br>元素 · object 〔ChatCompletionLanguageRequest / 用户消息, ChatCompletionLanguageRequest / 系统消息, ChatCompletionLanguageRequest / 助手消息, ChatCompletionLanguageRequest / 工具消息, ChatCompletionAudioRequest / 用户消息, ChatCompletionAudioRequest / 系统消息, ChatCompletionAudioRequest / 助手消息〕 | 逐列核对类型、分支与约束 |
@@ -78,7 +78,7 @@
 | `messages.tool_calls.id` | string · role=tool 时必填 〔L196〕 | string · role=tool 时必填 〔L191〕 | string · 必填 〔ChatCompletionLanguageRequest / 助手消息〕 | 逐列核对类型、分支与约束 |
 | `messages.tool_calls.type` | string · 必填 〔L197〕 | string · role=tool 时必填 〔L192〕 | string · 枚举 ["function","web_search","retrieval"] · 必填 〔ChatCompletionLanguageRequest / 助手消息〕 | 逐列核对类型、分支与约束 |
 | `model` | string · 必填 〔L150〕 | string · 必填 〔L150〕 | string · 枚举 ["glm-5.4","glm-5.3","glm-5.3-flashx","glm-5.3-flashx-legal","glm-5.3-flash","glm-5.2","glm-5.1","glm-5-turbo","glm-5","glm-5v-turbo","glm-4.7","glm-4.7-flash","glm-4.7-flashx","glm-4.6","glm-4.6v","glm-4.6v-flash","glm-4.6v-flashx","glm-4.5-air","glm-4.5-airx","glm-4.5-flash","glm-4.1v-thinking-flashx","glm-4.1v-thinking-flash","glm-4v-flash","glm-4-flash-250414","glm-4-flashx-250414","autoglm-phone"] · 默认 glm-5.4 · 必填 〔ChatCompletionLanguageRequest〕<br>string · 枚举 ["glm-4-voice","禁用仅占位"] · 默认 glm-4-voice · 必填 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
-| `presence_penalty` | number/null · 可选 · [-2,2] 〔L255〕 | number/null · 可选 · [-2,2] 〔L249〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `presence_penalty` | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L255〕 | number/null · 可选 · [-2,2]；DeepSeek-V4.1-Flash-1017、GLM-5.4 不支持，openPangu-2.1-Pro 固定为 0 〔L249〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `reasoning_effort` | string · 可选 〔L267〕 | string · 可选 〔L269〕 | string · 枚举 ["max","xhigh","high","medium","low","minimal","none"] · 默认 max 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
 | `request_id` | 未在本节索引定位 | 未在本节索引定位 | string · 最短 6 · 最长 64 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕 | 已有字段定义：智谱 Chat |
 | `response_format` | 未在本节索引定位 | 未在本节索引定位 | object 〔ChatCompletionLanguageRequest〕 | 已有字段定义：智谱 Chat |
@@ -88,7 +88,7 @@
 | `stream_options` | object/null · 可选 〔L264〕 | object/null · 可选 〔L263〕 | object 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
 | `stream_options.chunk_include_usage` | boolean · 可选 〔L287〕 | boolean · 可选 〔L289〕 | boolean · 默认 false 〔ChatCompletionLanguageRequest〕 | 逐列核对类型、分支与约束 |
 | `stream_options.include_usage` | boolean · 可选 〔L265〕 | boolean · 可选 〔L264〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `temperature` | float/null · 可选 · [0,2] 〔L235〕 | float/null · 可选 · [0,2] 〔L233〕 | number · 默认 1 · ≥ 0 · ≤ 1 〔ChatCompletionLanguageRequest〕<br>number · 默认 0.8 · ≥ 0 · ≤ 1 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
+| `temperature` | float/null · 可选 · [0,2] 〔L235〕 | float/null · 可选 · [0,2] 〔L233〕 | number · [0,1]，限两位小数；schema 默认 1，正文按模型区分：GLM-5.4/5.3 等为 1，GLM-4.5 系列为 0.6，GLM-4 系列为 0.75，所列视觉系列为 0.8，AutoGLM-Phone 为 0 〔Z L462–477〕<br>number · 默认 0.8 · ≥ 0 · ≤ 1 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `thinking` | object · 可选 〔L210〕 | 未在本节索引定位 | object 〔ChatThinking〕 | 已有字段定义：华为 MaaS Chat V2、智谱 Chat |
 | `thinking.clear_thinking` | 未在本节索引定位 | 未在本节索引定位 | boolean · 默认 true 〔ChatThinking〕 | 已有字段定义：智谱 Chat |
 | `thinking.type` | string · 必填 〔L211〕 | 未在本节索引定位 | string · 枚举 ["enabled","disabled"] · 默认 enabled 〔ChatThinking〕 | 已有字段定义：华为 MaaS Chat V2、智谱 Chat |
@@ -125,8 +125,8 @@
 | `tools.web_search.search_query` | 未在本节索引定位 | 未在本节索引定位 | string 〔WebSearchObject〕 | 已有字段定义：智谱 Chat |
 | `tools.web_search.search_recency_filter` | 未在本节索引定位 | 未在本节索引定位 | string · 枚举 ["oneDay","oneWeek","oneMonth","oneYear","noLimit"] 〔WebSearchObject〕 | 已有字段定义：智谱 Chat |
 | `tools.web_search.search_result` | 未在本节索引定位 | 未在本节索引定位 | boolean 〔WebSearchObject〕 | 已有字段定义：智谱 Chat |
-| `top_k` | integer · 可选 〔L245〕 | integer · 可选 〔L243〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `top_p` | float/null · 可选 · [0,1] 〔L241〕 | float/null · 可选 · [0,1] 〔L239〕 | number · 默认 0.95 · ≥ 0.01 · ≤ 1 〔ChatCompletionLanguageRequest〕<br>number · 默认 0.6 · ≥ 0.01 · ≤ 1 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
+| `top_k` | integer · 1–2147483647 · GLM-5.4 不支持；未列默认值 〔L245〕 | integer · 1–2147483647 · GLM-5.4 不支持；默认 20 〔L243〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `top_p` | float/null · 可选 · [0,1] 〔L241〕 | float/null · 可选 · [0,1] 〔L239〕 | number · [0.01,1]，限两位小数；schema 默认 0.95，正文另列 GLM-4 系列 0.9、所列视觉系列 0.6、AutoGLM-Phone 0.85 〔Z L478–493〕<br>number · 默认 0.6 · ≥ 0.01 · ≤ 1 〔ChatCompletionAudioRequest〕 | 逐列核对类型、分支与约束 |
 | `user_id` | 未在本节索引定位 | 未在本节索引定位 | string · 最短 6 · 最长 128 〔ChatCompletionLanguageRequest, ChatCompletionAudioRequest〕 | 已有字段定义：智谱 Chat |
 | `watermark_enabled` | 未在本节索引定位 | 未在本节索引定位 | boolean 〔ChatCompletionAudioRequest〕 | 已有字段定义：智谱 Chat |
 
