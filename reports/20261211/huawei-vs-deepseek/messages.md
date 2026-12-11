@@ -42,13 +42,15 @@
 | HM-03 | 按相同提示发送 stream=true；另用客户端在中途主动断开并注明人为操作。 | 保存原始帧和结束记号。主动断连只测客户端的不完整处理，不能作为厂家服务异常记录。 |
 | HM-04 | 原始 HTTP 测 max_tokens 缺省、null、0、1；固定 thinking 后分别测，不要求生成超长输出。 | 区分服务端校验、SDK 校验、截断、自动封顶和可用证据不足。1 token 下同时记 stop_reason 与 usage。 |
 | HM-05 | 用固定无副作用客户端工具在可关闭思考的模型上建立成功对照，然后依次改工具定义的 input_schema、单个工具名、tool_choice 与 thinking。 | 保存原始 JSON 形状、400 参数路径、实际 tool_use 块。实例中仅出现一次工具调用不能证明“强制”。 |
-| HM-06 | 同一轮真实工具调用后对照完整回传，再分别移走思考块、用错 ID、让文本块排在工具结果之前。 | 记录模型名称、是否进入下一轮、HTTP 码、错误字段；保留会话 ID 配对以区分恢复成功与未验证。 |
+| HM-06 | 同一轮真实工具调用后对照完整回传，再分别移走思考块、用错 ID、让文本块排在工具结果之前。 | 记录模型名称、是否进入下一轮、HTTP 码、错误字段；逐项保存 assistant 的 tool_use.id 与下一条 user 的 tool_result.tool_use_id；移除 thinking 后成功仅说明请求获受理，无法单凭状态码判断恢复过程。 |
 | HM-07 | 对新生成的两张颜色相反小图，在各自已知支持的模型送入 user；分开测 assistant、Pro、file 引用。 | 对照文本请求，记录识别是否随图变、占位符、错误及 beta 头。跨模型结果仅归属对应模型。 |
 | HM-08 | 发送相同长前缀，正常非流式后再跑两次流式，读取首帧及末个 message_delta。 | 缓存命中只在返回命中计数时确认；保留原始计数及推导公式，对照非流式统计口径与历史解析器假设。 |
 
 上述条目均为文档证据和待执行用例，本次没有 API 实测数据。
 
 每次记录用例 ID、来源批次、厂商、接口和区域、实际请求/响应模型、SDK 或原始 HTTP、思考与工具模式、时间、脱敏请求、响应或 SSE 原帧。区分拒绝、接受但效果未判定、可观察效果。关联历史记录时附原用例与原始证据位置；缺关键条件时标为待复现。
+
+离线回放 HM-03/HM-08：H460–489 有 10 个命名事件，最后为 `message_stop`，其后还有 `[DONE]`；D api:129–149 有 7 个命名事件，包含 `ping`，止于 `message_stop`。两例最终 `message_delta.usage.output_tokens` 分别为 9、3。截去 `message_stop` 的 DeepSeek 样本应记不完整。华为工具示例以 glm-5.3 配 disabled（H508–510），与 H376 只列 enabled 冲突；该示例可核对 H524 与 H538 的 ID 配对，用作在线正控时应选支持的型号及开关。HM-06 按块 `index` 拼接 `delta.partial_json`，到 `content_block_stop` 再解析；保留完整 assistant 内容，下一条 user 中先放全部匹配的工具结果，再放文本（D api:115–117；G144–154）。
 
 ## 逐字段索引
 
@@ -354,7 +356,7 @@
 | `message.usage.service_tier` | string 〔L332〕 | 必填 · string · 枚举 ["standard"] 〔anthropic-message-usage〕 | 逐列核对类型、分支与约束 |
 | `message.usage.total_tokens` | integer 〔L333〕 | 未在本节索引定位 | 已有字段定义：华为 Anthropic Messages |
 | `type` | string 〔L320, L336, L345, L351, L353, L367〕 | 必填 · string · 枚举 ["message_start"] 〔anthropic-message-start-event〕<br>必填 · string · 枚举 ["content_block_start"] 〔anthropic-content-block-start-event〕<br>必填 · string · 枚举 ["content_block_delta"] 〔anthropic-content-block-delta-event〕<br>必填 · string · 枚举 ["content_block_stop"] 〔anthropic-content-block-stop-event〕<br>必填 · string · 枚举 ["message_delta"] 〔anthropic-message-delta-event〕<br>必填 · string · 枚举 ["message_stop"] 〔anthropic-message-stop-event〕<br>必填 · string · 枚举 ["ping"] 〔anthropic-ping-event〕 | 逐列核对类型、分支与约束 |
-| `usage` | enum<string>/null 〔L361〕 | object 〔anthropic-message-usage〕<br>必填 〔anthropic-message-delta-event〕 | 逐列核对类型、分支与约束 |
+| `usage` | 表列 enum&lt;string&gt;/null，后续行定义对象成员；message_delta 示例实际为对象 〔H361–366、484〕 | object 〔anthropic-message-usage〕<br>必填 〔anthropic-message-delta-event〕 | 逐列核对类型、分支与约束 |
 | `usage.cache_creation_input_tokens` | integer 〔L364〕 | 必填 · integer · 枚举 [0] 〔anthropic-message-usage〕 | 逐列核对类型、分支与约束 |
 | `usage.cache_read_input_tokens` | integer 〔L365〕 | 必填 · integer · ≥0 〔anthropic-message-usage〕 | 逐列核对类型、分支与约束 |
 | `usage.input_tokens` | integer 〔L363〕 | 必填 · integer · ≥0 〔anthropic-message-usage〕 | 逐列核对类型、分支与约束 |
