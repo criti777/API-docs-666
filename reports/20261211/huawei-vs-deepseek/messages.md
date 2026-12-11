@@ -13,7 +13,7 @@
 | `model` | 必填。按 H135–145 所示模型 ID，如 `deepseek-v4.1-flash-1017`。 | 必填。直连 `deepseek-flash`、`deepseek-v4-pro`，另有 Claude 别名映射。（D225–240；G60–70） | 比较协议行为时保留具体部署 ID；跨厂商模型名相似不构成同一权重或版本的证据。 |
 | `messages`、`messages[].role` | 必填数组。字段表枚举 user、assistant；流式示例首条消息使用 system。（H153–158、426–432） | 至少一条消息；支持轮次间 system，但工具调用与其结果之间不得插入 system。（D241–250；G156–161） | 华为表与示例口径不同；首条和中途 system 分两次测。 |
 | `system` | 可选字符串。（H152） | 字符串或系统文本块数组（D 的 AnthropicSystemContent、AnthropicSystemBlocks）。 | 固定系统指令，分别发字符串和仅一个文本块的数组。 |
-| `messages[].content[].source`（image） | V4.1-Flash-1017 与 GLM-5.4 支持，来源为 url 或 base64；格式、张数、尺寸取决于模型。（H166–207） | Flash 支持 user 或工具结果中的图片；assistant 图片报 400。Pro 将图片替换为标志文本。接受 base64、URL、文件 ID，其中 file 需 beta 头。（G170；D header） | 用随机颜色的小图、相互颠倒的两张图，记录识别与错误；HTTP 成功不足以判定视觉输入已生效。 |
+| `messages[].content[].source`（image） | V4.1-Flash-1017 与 GLM-5.4 支持，来源为 url 或 base64；Flash-1017 最多 600 张，单边上限 8192 像素，达到 15 张时降为 4096 像素；GLM-5.4 只列 JPEG/JPG 和 PNG，最多 50 张，最大 6000×6000，单张上限原文为 5M。（H166–207） | Flash 支持 user 或工具结果中的图片；assistant 图片报 400。Pro 将图片替换为标志文本。接受 base64、URL、文件 ID，其中 file 需 beta 头。（G170；D header） | 用随机颜色的小图、相互颠倒的两张图，记录识别与错误；HTTP 成功不足以判定视觉输入已生效。 |
 | `max_tokens` | HTTP 可选可空。GLM-5.3、5.4 和 V4.1-Flash-1017 计入思考与回答，其他模型仅限回答。V4.1-Flash-1017 默认 64K，其他模型有不同默认值。（H215–220） | HTTP 可选可空、最小 1，SDK 要求填写。包括思考输出，超模型上限会截到上限。特定 Claude Code/OpenCode 主 Agent 场景可上调有效限额。（D257–269；G93、109） | 各用原始 HTTP 测省略、null、0、1 和正常值。SDK 本地拦截单独记。 |
 | `thinking.type` | enabled/disabled 随模型；GLM-5.3/5.4 表中只有 enabled，Flash-1017 两者都列，默认开启。（H210–214、368–384） | enabled 或 disabled，adaptive 映射为 enabled，budget_tokens 被忽略，显式 type 优先于 effort。（G102；D607–630） | 给两边各自的 Flash 单独测 adaptive，并记录返回思考块。 |
 | 思考强度 | 顶层 `reasoning_effort`，枚举及别名因模型而异。Flash-1017 列 none/low/high/max，默认 high；GLM-5.3/5.4 默认 max。（H241–260） | `output_config.effort`；默认强度 high，minimal→low、medium/xhigh→high、ultra→max。显式 thinking.type 决定模式。（D635–657） | 客户端按接口映射字段路径。单次思考长度不能证明实际强度。 |
@@ -110,7 +110,7 @@
 | `messages.content.source` | object · content.type=image 时必填 〔L166〕 | object 〔anthropic-base-64-image-source, anthropic-url-image-source, anthropic-file-image-source, anthropic-file-document-source, anthropic-text-document-source〕<br>必填 〔anthropic-image-block, anthropic-document-block〕 | 逐列核对类型、分支与约束 |
 | `messages.content.source.data` | string · source.type=base64 时必填 〔L203〕 | 必填 · string 〔anthropic-base-64-image-source, anthropic-text-document-source〕 | 逐列核对类型、分支与约束 |
 | `messages.content.source.file_id` | 未在本节索引定位 | 必填 · string 〔anthropic-file-image-source, anthropic-file-document-source〕 | 已有字段定义：DeepSeek Anthropic Messages |
-| `messages.content.source.media_type` | string · source.type=base64 时必填 〔L197〕 | 必填 · string · 枚举 ["image/jpeg","image/png","image/gif","image/webp"] 〔anthropic-base-64-image-source〕<br>可选 · string · 枚举 ["text/plain"] 〔anthropic-text-document-source〕 | 逐列核对类型、分支与约束 |
+| `messages.content.source.media_type` | string · base64 时必填；Flash-1017 可用 image/jpeg、image/png、image/gif、image/webp；GLM-5.4 限 JPEG/PNG 〔H170–191、197–201〕 | 必填 · string · 枚举 ["image/jpeg","image/png","image/gif","image/webp"] 〔anthropic-base-64-image-source〕<br>可选 · string · 枚举 ["text/plain"] 〔anthropic-text-document-source〕 | 逐列核对类型、分支与约束 |
 | `messages.content.source.type` | string · content.type=image 时必填 〔L192〕 | 必填 · string · 枚举 ["base64"] 〔anthropic-base-64-image-source〕<br>必填 · string · 枚举 ["url"] 〔anthropic-url-image-source〕<br>必填 · string · 枚举 ["file"] 〔anthropic-file-image-source, anthropic-file-document-source〕<br>必填 · string · 枚举 ["text"] 〔anthropic-text-document-source〕 | 逐列核对类型、分支与约束 |
 | `messages.content.source.url` | string · source.type=url 时必填 〔L207〕 | 必填 · string 〔anthropic-url-image-source〕 | 逐列核对类型、分支与约束 |
 | `messages.content.text` | 未在本节索引定位 | 必填 · string 〔anthropic-text-block〕 | 已有字段定义：DeepSeek Anthropic Messages |
@@ -191,15 +191,15 @@
 | `content.content.title` | 未在本节索引定位 | 必填 · string 〔anthropic-web-search-result〕 | 已有字段定义：DeepSeek Anthropic Messages |
 | `content.content.type` | 未在本节索引定位 | 必填 · string · 枚举 ["web_search_result"] 〔anthropic-web-search-result〕<br>必填 · string · 枚举 ["web_search_tool_result_error"] 〔anthropic-web-search-tool-result-error〕<br>必填 · string · 枚举 ["web_fetch_result"] 〔anthropic-web-fetch-result〕<br>必填 · string · 枚举 ["web_fetch_tool_result_error"] 〔anthropic-web-fetch-tool-result-error〕 | 已有字段定义：DeepSeek Anthropic Messages |
 | `content.content.url` | 未在本节索引定位 | 必填 · string 〔anthropic-web-search-result, anthropic-web-fetch-result〕 | 已有字段定义：DeepSeek Anthropic Messages |
-| `content.id` | string 〔L294〕 | 必填 · string 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
-| `content.input` | object 〔L296〕 | 必填 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
+| `content.id` | string · tool_use 块 〔H294〕 | 必填 · string 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
+| `content.input` | object · tool_use 块 〔H296〕 | 必填 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
 | `content.kind` | 未在本节索引定位 | string · 枚举 ["search","deep_search","read_link","image_search","deep_image_search"] 〔anthropic-deep-seek-web-tools-kind〕<br>可选 〔anthropic-output-server-tool-use-block, anthropic-web-search-tool-result-block, anthropic-web-fetch-tool-result-block〕 | 已有字段定义：DeepSeek Anthropic Messages |
-| `content.name` | string 〔L295〕 | 必填 · string 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
-| `content.signature` | string 〔L292〕 | 必填 · string 〔anthropic-output-thinking-block〕<br>可选 · string 〔anthropic-web-fetch-tool-result-block〕 | 逐列核对类型、分支与约束 |
-| `content.text` | string 〔L293〕 | 必填 · string 〔anthropic-text-block〕 | 逐列核对类型、分支与约束 |
-| `content.thinking` | string 〔L291〕 | 必填 · string 〔anthropic-output-thinking-block〕 | 逐列核对类型、分支与约束 |
+| `content.name` | string · tool_use 块 〔H295〕 | 必填 · string 〔anthropic-tool-use-block, anthropic-output-server-tool-use-block〕 | 逐列核对类型、分支与约束 |
+| `content.signature` | string · thinking 块 〔H292〕 | 必填 · string 〔anthropic-output-thinking-block〕<br>可选 · string 〔anthropic-web-fetch-tool-result-block〕 | 逐列核对类型、分支与约束 |
+| `content.text` | string · text 块 〔H293〕 | 必填 · string 〔anthropic-text-block〕 | 逐列核对类型、分支与约束 |
+| `content.thinking` | string · thinking 块 〔H291〕 | 必填 · string 〔anthropic-output-thinking-block〕 | 逐列核对类型、分支与约束 |
 | `content.tool_use_id` | 未在本节索引定位 | 必填 · string 〔anthropic-web-search-tool-result-block, anthropic-web-fetch-tool-result-block〕 | 已有字段定义：DeepSeek Anthropic Messages |
-| `content.type` | enum<string> 〔L286〕 | 必填 · string · 枚举 ["text"] 〔anthropic-text-block〕<br>必填 · string · 枚举 ["thinking"] 〔anthropic-output-thinking-block〕<br>必填 · string · 枚举 ["tool_use"] 〔anthropic-tool-use-block〕<br>必填 · string · 枚举 ["server_tool_use"] 〔anthropic-output-server-tool-use-block〕<br>必填 · string · 枚举 ["web_search_tool_result"] 〔anthropic-web-search-tool-result-block〕<br>必填 · string · 枚举 ["web_fetch_tool_result"] 〔anthropic-web-fetch-tool-result-block〕 | 逐列核对类型、分支与约束 |
+| `content.type` | enum<string> · text / thinking / tool_use / tool_result 〔H286–290，同步响应字段表〕 | 必填 · string · 枚举 ["text"] 〔anthropic-text-block〕<br>必填 · string · 枚举 ["thinking"] 〔anthropic-output-thinking-block〕<br>必填 · string · 枚举 ["tool_use"] 〔anthropic-tool-use-block〕<br>必填 · string · 枚举 ["server_tool_use"] 〔anthropic-output-server-tool-use-block〕<br>必填 · string · 枚举 ["web_search_tool_result"] 〔anthropic-web-search-tool-result-block〕<br>必填 · string · 枚举 ["web_fetch_tool_result"] 〔anthropic-web-fetch-tool-result-block〕 | 逐列核对类型、分支与约束 |
 | `id` | string 〔L281〕 | 必填 · string 〔anthropic-message〕 | 逐列核对类型、分支与约束 |
 | `model` | string 〔L284〕 | 必填 · string 〔anthropic-message〕 | 逐列核对类型、分支与约束 |
 | `role` | string 〔L283〕 | 必填 · string · 枚举 ["assistant"] 〔anthropic-message〕 | 逐列核对类型、分支与约束 |
