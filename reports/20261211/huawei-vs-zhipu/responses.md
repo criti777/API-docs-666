@@ -56,12 +56,12 @@
 | `input` | string/object[] · 必填 〔L145〕 | string · 必填 〔CreateResponseRequest / 文本〕<br>array · 必填 〔CreateResponseRequest / 输入项列表〕<br>元素 · object 〔InputMessage, InputFunctionCall, InputFunctionCallOutput, InputReasoning〕 | 逐列核对类型、分支与约束 |
 | `input.arguments` | string · 必填 〔L160〕 | string · 必填 〔InputFunctionCall〕 | 逐列核对类型、分支与约束 |
 | `input.call_id` | string · 必填 〔L158, L162〕 | string · 必填 〔InputFunctionCall, InputFunctionCallOutput〕 | 逐列核对类型、分支与约束 |
-| `input.content` | string/object[] · 必填 〔L154〕<br>object[] · 可选 〔L165〕 | string · 必填 〔InputMessage / 文本〕<br>object · 必填 〔InputContentPart / 文本输入, InputContentPart / 图像输入, InputContentPart / 文件输入, InputContentPart / 助手文本回放, ReasoningTextPart〕<br>array · 必填 〔InputMessage / 内容块列表〕<br>元素 · object 〔InputContentPart / 文本输入, InputContentPart / 图像输入, InputContentPart / 文件输入, InputContentPart / 助手文本回放〕 | 逐列核对类型、分支与约束 |
+| `input.content` | 消息项必填 string 或内容块数组；reasoning 项可省略，传入时为 reasoning_text 块数组 〔H154–156、164–167〕 | string · 必填 〔InputMessage / 文本〕<br>object · 仅 InputReasoning 分支直接引用 ReasoningTextPart 〔Z create:919–932、1201–1214〕<br>array · 必填 〔InputMessage / 内容块列表〕<br>元素 · object 〔InputContentPart / 文本输入, InputContentPart / 图像输入, InputContentPart / 文件输入, InputContentPart / 助手文本回放〕 | 逐列核对类型、分支与约束 |
 | `input.content.file_data` | 未在本节索引定位 | string 〔InputContentPart / 文件输入〕 | 已有字段定义：智谱 Responses API |
 | `input.content.file_url` | 未在本节索引定位 | string 〔InputContentPart / 文件输入〕 | 已有字段定义：智谱 Responses API |
 | `input.content.image_url` | 未在本节索引定位 | string · 必填 〔InputContentPart / 图像输入〕 | 已有字段定义：智谱 Responses API |
 | `input.content.text` | string · 必填 〔L156, L167〕 | string · 必填 〔InputContentPart / 文本输入, InputContentPart / 助手文本回放, ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
-| `input.content.type` | string · 必填 〔L155, L166〕 | string · 枚举 ["input_text"] · 必填 〔InputContentPart / 文本输入〕<br>string · 枚举 ["input_image"] · 必填 〔InputContentPart / 图像输入〕<br>string · 枚举 ["input_file"] · 必填 〔InputContentPart / 文件输入〕<br>string · 枚举 ["output_text"] · 必填 〔InputContentPart / 助手文本回放〕<br>string · 枚举 ["reasoning_text"] · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
+| `input.content.type` | string · 消息内容块为 input_text；推理内容块为 reasoning_text 〔H155、166〕 | string · 枚举 ["input_text"] · 必填 〔InputContentPart / 文本输入〕<br>string · 枚举 ["input_image"] · 必填 〔InputContentPart / 图像输入〕<br>string · 枚举 ["input_file"] · 必填 〔InputContentPart / 文件输入〕<br>string · 枚举 ["output_text"] · 必填 〔InputContentPart / 助手文本回放〕<br>string · 枚举 ["reasoning_text"] · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
 | `input.name` | string · 必填 〔L159〕 | string · 必填 〔InputFunctionCall〕 | 逐列核对类型、分支与约束 |
 | `input.namespace` | 未在本节索引定位 | string 〔InputFunctionCall〕 | 已有字段定义：智谱 Responses API |
 | `input.output` | string · 必填 〔L163〕 | string · 必填 〔InputFunctionCallOutput〕 | 逐列核对类型、分支与约束 |
@@ -82,13 +82,13 @@
 | `text.format` | 未在本节索引定位 | object 〔TextConfig〕 | 已有字段定义：智谱 Responses API |
 | `text.format.type` | 未在本节索引定位 | string · 枚举 ["text","json_object"] 〔TextConfig〕 | 已有字段定义：智谱 Responses API |
 | `tool_choice` | string/object · 可选 〔L210〕 | string · 枚举 ["none","auto"] 〔CreateResponseRequest〕 | 逐列核对类型、分支与约束 |
-| `tool_choice.name` | string · 必填 〔L217〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
-| `tool_choice.type` | string · 必填 〔L216〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
+| `tool_choice.name` | string · 仅指定函数（named）时必填 〔H217〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
+| `tool_choice.type` | string · 仅指定函数（named）时必填 〔H216〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
 | `tools` | object[]/null · 可选 〔L186〕 | array 〔CreateResponseRequest〕<br>元素 · object 〔FunctionTool, NamespaceTool, CustomTool, WebSearchTool〕 | 逐列核对类型、分支与约束 |
 | `tools.description` | string · 可选 〔L192〕 | string 〔FunctionTool, NamespaceTool, CustomTool〕 | 逐列核对类型、分支与约束 |
 | `tools.name` | string · 必填 〔L191〕 | string · 必填 〔FunctionTool, NamespaceTool, CustomTool〕 | 逐列核对类型、分支与约束 |
 | `tools.parameters` | object · 可选 〔L193〕 | object 〔FunctionTool〕 | 逐列核对类型、分支与约束 |
-| `tools.tools` | 未在本节索引定位 | array 〔NamespaceTool〕<br>元素 · object 〔FunctionTool〕 | 已有字段定义：智谱 Responses API |
+| `tools.tools` | namespace 工具内嵌的函数工具数组 〔H186〕 | array 〔NamespaceTool〕<br>元素 · object 〔FunctionTool〕 | 两端均有嵌套函数列表。 |
 | `tools.tools.description` | 未在本节索引定位 | string 〔FunctionTool〕 | 已有字段定义：智谱 Responses API |
 | `tools.tools.name` | 未在本节索引定位 | string · 必填 〔FunctionTool〕 | 已有字段定义：智谱 Responses API |
 | `tools.tools.parameters` | 未在本节索引定位 | object 〔FunctionTool〕 | 已有字段定义：智谱 Responses API |
@@ -124,10 +124,10 @@
 | `output.content` | object[] 〔L245〕 | object 〔OutputTextPart, ReasoningTextPart〕<br>array 〔OutputMessage / 输出文本列表〕<br>元素 · object 〔OutputTextPart〕 | 逐列核对类型、分支与约束 |
 | `output.content.annotations` | array 〔L250〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
 | `output.content.text` | string 〔L249〕 | string 〔OutputTextPart〕<br>string · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
-| `output.content.type` | string 〔L246〕 | string · 枚举 ["output_text"] 〔OutputTextPart〕<br>string · 枚举 ["reasoning_text"] · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
+| `output.content.type` | string · message 项为 output_text，reasoning 项为 reasoning_text 〔H245–249〕 | string · 枚举 ["output_text"] 〔OutputTextPart〕<br>string · 枚举 ["reasoning_text"] · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
 | `output.id` | string 〔L239〕 | string 〔OutputMessage, OutputReasoning, OutputFunctionCall, OutputWebSearchCall〕 | 逐列核对类型、分支与约束 |
 | `output.name` | string 〔L252〕 | string 〔OutputFunctionCall〕 | 逐列核对类型、分支与约束 |
-| `output.namespace` | 未在本节索引定位 | string 〔OutputFunctionCall〕 | 已有字段定义：智谱 Responses API |
+| `output.namespace` | 命名空间内的 function_call 项回显服务标识 〔H186〕 | string 〔OutputFunctionCall〕 | 读取 output[] 中的函数调用项。 |
 | `output.result` | 未在本节索引定位 | array 〔OutputWebSearchCall〕<br>元素 · object 〔OutputWebSearchCall〕 | 已有字段定义：智谱 Responses API |
 | `output.role` | string 〔L244〕 | string · 枚举 ["assistant"] 〔OutputMessage〕 | 逐列核对类型、分支与约束 |
 | `output.status` | string 〔L240〕 | string 〔OutputMessage, OutputReasoning, OutputFunctionCall, OutputWebSearchCall〕 | 逐列核对类型、分支与约束 |
