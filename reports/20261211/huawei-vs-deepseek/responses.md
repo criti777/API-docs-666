@@ -8,10 +8,10 @@
 |---|---|---|---|
 | input / instructions | input 必填，instructions 可选（H144–146） | 除 model 外 input、instructions 至少传一个（D compatibility:124–126） | 仅给 instructions、给空串、完全省略分别记录，不混为同一等价类 |
 | 输入模态与角色 | 明确不支持多模态；消息列四种角色（H123–124、148–156） | deepseek-flash 处理 input_image；image_url 与 file_id 必须恰传一个，两者均缺或同时传按指南返回 400；assistant 图片也返回 400；developer 在 flash 映射为 system，在 v4-pro 映射为 user；file_id、file_url 支持性不同（D compatibility:104–111、162） | 同一小图片换角色，与纯文本基线对照；须记录模型及具体 content type |
-| store、previous_response_id、conversation | 明确 store 固定 false，未列 previous_response_id、conversation（H147） | 无状态；指南标注上述能力不支持；兼容层常静默忽略，响应 store:false，previous_response_id:null（D compatibility:138–154、185–188） | 在首轮引入随机标记，下一轮仅传上轮 ID，再与显式回传完整历史对照，勿以 200 判断续接生效 |
+| store、previous_response_id、conversation | 明确 store 固定 false，未列 previous_response_id、conversation（H147） | 无状态；指南标注上述能力不支持；兼容层常静默忽略，响应 store:false，previous_response_id:null（D compatibility:138–154、185–188） | 在首轮引入随机标记，第二轮固定 model 和新的 input（问首轮标记），分别测试无历史、仅追加 previous_response_id、显式回传完整历史，勿以 200 判断续接生效 |
 | temperature、top_p | temperature [0,2]，top_p [0,1]，默认值依模型；华为 Flash 非思考 top_p=1（H172–181） | temperature 思考模式不生效；flash 在思考时 top_p 低于 0.95 按 0.95，非思考固定 1；v4-pro 思考时按是否启用工具固定为 0.95 或 1，非思考才使用传入值（D api:340–377；compatibility:127–128） | 不同模型 ID 分层测试；保留工具开关，读回显与分布，分别记录“可传”“回显”“行为”，不能将单次生成差异当阈值 |
 | tool_choice、工具形态 | 华为 supported model 表依模型限制 required、named；列 function、namespace（H186–215、375–389） | 指南列 none/auto/required/named；custom 限定 apply_patch、其他名为 400；web_search 只 v4-pro 可执行，flash 忽略；tool_search 只 flash 客户端执行（D compatibility:131–132、172–181） | 首选无副作用函数，检查 function_call.name、call_id 以及把 function_call_output 回传后的最终文本。模型是否调用须与接口受理分开 |
-| 输出与 SSE | 同步 status 列 completed/incomplete；流式终止表列 completed；初始无 usage，最后携带；同步日期整数秒、SSE 可为浮点秒（H223–231、285–304、366–374） | 流结束于 completed/incomplete/failed；首事件 usage:null；末事件 response.usage 含工具用量（D compatibility:30–62、196–208） | 保存 omitted 与 null 的区别，检查短 token 上限触发的分支，以及增量重组是否与 output_text.done 一致 |
+| 输出与 SSE | 同步 status 列 completed/incomplete；流式终止表列 completed；初始无 usage，最后携带；同步日期整数秒、SSE 可为浮点秒（H223–231、285–304、366–374） | 流结束于 completed/incomplete/failed；首事件 usage:null；服务端网页工具执行成功时，从末事件 response.usage.server_tool_use 读取汇总计数（D compatibility:30–62、196–208） | 保存 omitted 与 null 的区别，检查短 token 上限触发的分支，以及增量重组是否与 output_text.done 一致 |
 | parallel_tool_calls、text.verbosity、reasoning.summary | 本批华为请求字段表未明确列对应开关 | parallel_tool_calls 忽略且并行恒开；verbosity 可传无效；summary 可传但不生成摘要（D compatibility:133–137、185–188） | 用两个独立工具的确定性任务、参数省略/显式 false 的配对请求，收集多次结果。没有调用两次不能推出禁用了并行 |
 
 创建端点为华为 `POST https://api.modelarts-maas.com/v1/responses`（H133），DeepSeek `POST https://api.deepseek.com/responses`（D api:202）。华为说明服务端无状态，多轮需在 input 中回传历史（H128）。DeepSeek 指南注明流结束时无 [DONE]。华为列有终止事件，本批证据不足以断言所有模型是否另外发哨兵。
@@ -24,13 +24,15 @@
 |---|---|---|
 | DR-INPUT | input / instructions | 仅给 instructions、给空串、完全省略分别记录，不混为同一等价类 |
 | DR-MODALITY | 输入模态与角色 | 同一小图片换角色，与纯文本基线对照；须记录模型及具体 content type |
-| DR-STATE | store、previous_response_id、conversation | 在首轮引入随机标记，下一轮仅传上轮 ID，再与显式回传完整历史对照，勿以 200 判断续接生效 |
+| DR-STATE | store、previous_response_id、conversation | 在首轮引入随机标记，第二轮固定 model 和新的 input（问首轮标记），分别测试无历史、仅追加 previous_response_id、显式回传完整历史，勿以 200 判断续接生效 |
 | DR-SAMPLING | temperature、top_p | 不同模型 ID 分层测试；保留工具开关，读回显与分布，分别记录“可传”“回显”“行为”，不能将单次生成差异当阈值 |
 | DR-TOOLS | tool_choice、工具形态 | 首选无副作用函数，检查 function_call.name、call_id 以及把 function_call_output 回传后的最终文本。模型是否调用须与接口受理分开 |
 | DR-SSE | 输出与 SSE | 保存 omitted 与 null 的区别，检查短 token 上限触发的分支，以及增量重组是否与 output_text.done 一致 |
 | DR-PARALLEL | parallel_tool_calls、text.verbosity、reasoning.summary | 用两个独立工具的确定性任务、参数省略/显式 false 的配对请求，收集多次结果。没有调用两次不能推出禁用了并行 |
 
 每次记录用例 ID、来源批次、厂商、接口和区域、实际请求/响应模型、SDK 或原始 HTTP、思考与工具模式、时间、脱敏请求、响应或 SSE 原帧。区分拒绝、接受但效果未判定、可观察效果。关联历史记录时附原用例与原始证据位置；缺关键条件时标为待复现。
+
+离线回放：H704–736 的 8 个 `response.output_text.delta` 按同一 `item_id`、`content_index` 拼接，与 `output_text.done.text`、`output_item.done.item.content[0].text` 相同。此样本只覆盖正常文本输出。D api:141–193 的文本样本含序号 0–17，10 个文本增量重组后与 done 相同。DR-TOOLS 的第二次请求显式重放首轮输入与返回的调用项，再追加 `type=function_call_output`、相同 `call_id` 和本地工具结果；若有推理项，按本端支持的明文格式一并回传。只变更结果 ID 做负控，保留错误体或实际答案（H157–167、921–929；D compatibility:88–96、162–165）。
 
 ## 逐字段索引
 
@@ -198,9 +200,9 @@
 | `content_index` | integer 〔L358〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.content_part.added 示例〕 | 逐列核对类型、分支与约束 |
 | `delta` | string 〔L360〕 | 示例中出现 string；约束未据此推定 〔API · SSE response.output_text.delta 示例〕 | 逐列核对类型、分支与约束 |
 | `item` | object 〔L337〕 | 示例中出现 object；约束未据此推定 〔API · SSE response.output_item.added 示例〕 | 逐列核对类型、分支与约束 |
-| `item.content` | object/null 〔L349〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.added 示例〕 | 逐列核对类型、分支与约束 |
-| `item.content.annotations` | object/null 〔L354〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
-| `item.content.logprobs` | string 〔L355〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
+| `item.content` | 表列 object/null；message 项的 done 示例为内容块数组 〔H349、736〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.added 示例〕 | 逐列核对类型、分支与约束 |
+| `item.content.annotations` | 表列 object/null，正文及示例为空数组 〔H354、736〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
+| `item.content.logprobs` | 表列 string，message 项示例为数组 [] 〔H355、736〕 | 示例中出现 array；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
 | `item.content.text` | string 〔L353〕 | 示例中出现 string；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
 | `item.content.type` | string 〔L350〕 | 示例中出现 string；约束未据此推定 〔API · SSE response.output_item.done 示例〕 | 逐列核对类型、分支与约束 |
 | `item.id` | string 〔L338〕 | 示例中出现 string；约束未据此推定 〔API · SSE response.output_item.added 示例〕 | 逐列核对类型、分支与约束 |
@@ -283,14 +285,14 @@
 | `response.top_logprobs` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.created 示例〕 | 已有字段定义：DeepSeek Responses API |
 | `response.top_p` | float 〔L336〕 | 示例中出现 number；约束未据此推定 〔API · SSE response.created 示例〕 | 逐列核对类型、分支与约束 |
 | `response.truncation` | 未在本节索引定位 | 示例中出现 string；约束未据此推定 〔API · SSE response.created 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage` | 未在本节索引定位 | 示例中出现 null；约束未据此推定 〔API · SSE response.created 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.input_tokens` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.input_tokens_details` | 未在本节索引定位 | 示例中出现 object；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.input_tokens_details.cached_tokens` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.output_tokens` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.output_tokens_details` | 未在本节索引定位 | 示例中出现 object；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.output_tokens_details.reasoning_tokens` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
-| `response.usage.total_tokens` | 未在本节索引定位 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 已有字段定义：DeepSeek Responses API |
+| `response.usage` | object，仅 response.completed 携带；首帧省略 〔H374、739–742〕 | 首帧为 null，正常完成帧为 object 〔D api:142、193〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens` | integer，见完成帧示例 〔H374、739–742〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens_details` | object，见完成帧示例 〔H374、739–742〕 | 示例中出现 object；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens_details.cached_tokens` | integer，见完成帧示例 〔H374、739–742〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens` | integer，见完成帧示例 〔H374、739–742〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens_details` | object，见完成帧示例 〔H374、739–742〕 | 示例中出现 object；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens_details.reasoning_tokens` | integer，见完成帧示例 〔H374、739–742〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
+| `response.usage.total_tokens` | integer，见完成帧示例 〔H374、739–742〕 | 示例中出现 integer；约束未据此推定 〔API · SSE response.completed 示例〕 | 按事件读取最终用量。 |
 | `response.user` | 未在本节索引定位 | 示例中出现 null；约束未据此推定 〔API · SSE response.created 示例〕 | 已有字段定义：DeepSeek Responses API |
 | `response.web_search_call.completed` | 未在本节索引定位 | 事件 〔兼容指南·流式输出〕 | 已有字段定义：DeepSeek Responses API |
 | `response.web_search_call.in_progress` | 未在本节索引定位 | 事件 〔兼容指南·流式输出〕 | 已有字段定义：DeepSeek Responses API |
