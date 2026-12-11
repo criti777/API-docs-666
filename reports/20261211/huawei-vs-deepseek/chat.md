@@ -36,6 +36,8 @@
 
 每次记录用例 ID、来源批次、厂商、接口和区域、实际请求/响应模型、SDK 或原始 HTTP、思考与工具模式、时间、脱敏请求、响应或 SSE 原帧。区分拒绝、接受但效果未判定、可观察效果。关联历史记录时附原用例与原始证据位置；缺关键条件时标为待复现。
 
+离线回放 DC-USAGE：读取 H0 L499–502、H1 L502–506 和 D api:96–120 的 `data:` 负载。三例均以 `[DONE]` 结束，前一块的 `choices` 长度依次为 0、0、1，`usage.total_tokens` 依次为 23、134、18。DC-REPLAY 的在线正控应原样追加 assistant 消息，客户端工具结果写入 `role=tool` 的 `messages[].tool_call_id`，与该次 `tool_calls[].id` 配对；保留思考模式和 tools，只删除 `reasoning_content` 做负控（D thinking-mode · 工具调用，D api · 工具消息）。
+
 ## 逐字段索引
 
 同一字段在请求、同步响应、流式响应中分别列出。路径用点号连接，数组元素沿用字段名；联合类型以单元格里的 schema 名或华为原表行号定位分支。“必填”指所在对象分支。索引只列结构化定义，描述中的生效条件及文档冲突见前两节。“未在本节索引定位”需回查正文或指南。
@@ -84,7 +86,7 @@
 | `stop` | string/string[]/null · 可选 〔L266〕 | string / string[] / null · 可选 〔L268〕 | 可选 · nullable=true · 默认 null 〔create-chat-completion-request〕<br>string · nullable=true 〔create-chat-completion-request / oneOf 1〕<br>array · 最少项 1 · 最多项 16 〔create-chat-completion-request / oneOf 2〕<br>元素 · string 〔create-chat-completion-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
 | `stream` | boolean/null · 可选 〔L260〕 | boolean/null · 可选 〔L259〕 | 可选 · boolean · nullable=true · 默认 false 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `stream_options` | object/null · 可选 〔L264〕 | object/null · 可选 〔L263〕 | object · nullable=true · 默认 null 〔chat-completion-stream-options〕<br>可选 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
-| `stream_options.chunk_include_usage` | boolean · 可选 〔L287〕 | boolean · 可选 〔L289〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `stream_options.chunk_include_usage` | boolean · 默认 false，仅 GLM-5.4 支持逐块累计 〔H0 L287–290〕 | boolean · 默认 false，仅 GLM-5.4 支持逐块累计 〔H1 L289–292〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `stream_options.include_usage` | boolean · 可选 〔L265〕 | boolean · 可选 〔L264〕 | 可选 · boolean 〔chat-completion-stream-options〕 | 逐列核对类型、分支与约束 |
 | `temperature` | float/null · 可选 · [0,2] 〔L235〕 | float/null · 可选 · [0,2] 〔L233〕 | 可选 · number · ≥0 · ≤2 · 默认 1 · nullable=true 〔create-chat-completion-request〕 | 逐列核对类型、分支与约束 |
 | `thinking` | object · 可选 〔L210〕 | 未在本节索引定位 | 可选 · object · nullable=true 〔create-chat-completion-request〕 | 已有字段定义：华为 MaaS Chat V2、DeepSeek Chat |
@@ -214,14 +216,16 @@
 | `object` | string 〔L368〕 | string 〔L370〕 | 必填 · string · 枚举 ["chat.completion.chunk"] 〔create-chat-completion-stream-response〕 | 逐列核对类型、分支与约束 |
 | `service_tier` | string 〔L400〕 | string 〔L402〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `system_fingerprint` | 未在本节索引定位 | 未在本节索引定位 | 必填 · string 〔create-chat-completion-stream-response〕 | 已有字段定义：DeepSeek Chat |
-| `usage` | object 〔L392〕 | object 〔L394〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `usage.completion_tokens` | integer 〔L393〕 | integer 〔L395〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `usage` | object 〔L392〕 | object 〔L394〕 | 末块为 object；此前依 include_usage 为 null 或省略 〔D api:118、824–828〕 | 按帧阶段读取 |
+| `usage.completion_tokens` | integer 〔L393〕 | integer 〔L395〕 | integer（示例 11） 〔D api:118、824–828〕 | 按帧阶段读取 |
 | `usage.completion_tokens_details` | object 〔L396〕 | object 〔L398〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
 | `usage.completion_tokens_details.reasoning_tokens` | integer 〔L397〕 | integer 〔L399〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `usage.prompt_tokens` | integer 〔L394〕 | integer 〔L396〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `usage.prompt_tokens_details` | object 〔L398〕 | object 〔L400〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `usage.prompt_tokens_details.cached_tokens` | integer 〔L399〕 | integer 〔L401〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
-| `usage.total_tokens` | integer 〔L395〕 | integer 〔L397〕 | 未在本节索引定位 | 已有字段定义：华为 MaaS Chat V2、华为 OpenAI 兼容 Chat |
+| `usage.prompt_tokens` | integer 〔L394〕 | integer 〔L396〕 | integer（示例 7） 〔D api:118、824–828〕 | 按帧阶段读取 |
+| `usage.prompt_tokens_details` | object 〔L398〕 | object 〔L400〕 | object 〔D api:118、824–828〕 | 按帧阶段读取 |
+| `usage.prompt_tokens_details.cached_tokens` | integer 〔L399〕 | integer 〔L401〕 | integer（示例 0） 〔D api:118、824–828〕 | 按帧阶段读取 |
+| `usage.prompt_cache_hit_tokens` | 未在本节索引定位 | 未在本节索引定位 | integer（示例 0） 〔D api:118〕 | DeepSeek 官方末块示例。 |
+| `usage.prompt_cache_miss_tokens` | 未在本节索引定位 | 未在本节索引定位 | integer（示例 7） 〔D api:118〕 | DeepSeek 官方末块示例。 |
+| `usage.total_tokens` | integer 〔L395〕 | integer 〔L397〕 | integer（示例 18） 〔D api:118、824–828〕 | 按帧阶段读取 |
 
 ## 证据来源
 
