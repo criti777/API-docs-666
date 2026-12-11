@@ -7,7 +7,7 @@
 | 字段或行为 | 华为 Responses API | DeepSeek Responses API | 差异与待测点 |
 |---|---|---|---|
 | input / instructions | input 必填，instructions 可选（H144–146） | 除 model 外 input、instructions 至少传一个（D compatibility:124–126） | 仅给 instructions、给空串、完全省略分别记录，不混为同一等价类 |
-| 输入模态与角色 | 明确不支持多模态；消息列四种角色（H123–124、148–156） | input_image 可处理，放在 assistant 消息返回 400；developer 在 flash 映射为 system，在 v4-pro 映射为 user；file_id、file_url 支持性不同（D compatibility:162） | 同一小图片换角色，与纯文本基线对照；须记录模型及具体 content type |
+| 输入模态与角色 | 明确不支持多模态；消息列四种角色（H123–124、148–156） | deepseek-flash 处理 input_image；image_url 与 file_id 必须恰传一个，两者均缺或同时传按指南返回 400；assistant 图片也返回 400；developer 在 flash 映射为 system，在 v4-pro 映射为 user；file_id、file_url 支持性不同（D compatibility:104–111、162） | 同一小图片换角色，与纯文本基线对照；须记录模型及具体 content type |
 | store、previous_response_id、conversation | 明确 store 固定 false，未列 previous_response_id、conversation（H147） | 无状态；指南标注上述能力不支持；兼容层常静默忽略，响应 store:false，previous_response_id:null（D compatibility:138–154、185–188） | 在首轮引入随机标记，下一轮仅传上轮 ID，再与显式回传完整历史对照，勿以 200 判断续接生效 |
 | temperature、top_p | temperature [0,2]，top_p [0,1]，默认值依模型；华为 Flash 非思考 top_p=1（H172–181） | temperature 思考模式不生效；flash 在思考时 top_p 低于 0.95 按 0.95，非思考固定 1；v4-pro 思考时按是否启用工具固定为 0.95 或 1，非思考才使用传入值（D api:340–377；compatibility:127–128） | 不同模型 ID 分层测试；保留工具开关，读回显与分布，分别记录“可传”“回显”“行为”，不能将单次生成差异当阈值 |
 | tool_choice、工具形态 | 华为 supported model 表依模型限制 required、named；列 function、namespace（H186–215、375–389） | 指南列 none/auto/required/named；custom 限定 apply_patch、其他名为 400；web_search 只 v4-pro 可执行，flash 忽略；tool_search 只 flash 客户端执行（D compatibility:131–132、172–181） | 首选无副作用函数，检查 function_call.name、call_id 以及把 function_call_output 回传后的最终文本。模型是否调用须与接口受理分开 |
@@ -47,12 +47,12 @@
 | `input` | string/object[] · 必填 〔L145〕 | 元素 · object 〔response-input-item〕<br>可选 · nullable=true 〔create-response-request〕<br>string 〔create-response-request / oneOf 1〕<br>array 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
 | `input.arguments` | string · 必填 〔L160〕 | 可选 〔response-input-item〕<br>string 〔response-input-item / oneOf 1〕<br>object 〔response-input-item / oneOf 2〕 | 逐列核对类型、分支与约束 |
 | `input.call_id` | string · 必填 〔L158, L162〕 | 可选 · string 〔response-input-item〕 | 逐列核对类型、分支与约束 |
-| `input.content` | string/object[] · 必填 〔L154〕<br>object[] · 可选 〔L165〕 | 元素 · object 〔response-input-text-content-part, response-input-image-content-part, response-input-file-content-part, response-input-reasoning-text-content-part〕<br>可选 〔response-input-item〕<br>string 〔response-input-item / oneOf 1〕<br>array 〔response-input-item / oneOf 2〕 | 逐列核对类型、分支与约束 |
+| `input.content` | 消息项必填 string 或内容块数组；reasoning 项可省略，传入时为 reasoning_text 块数组 〔H154–156、164–167〕 | 元素 · object 〔response-input-text-content-part, response-input-image-content-part, response-input-file-content-part, response-input-reasoning-text-content-part〕<br>可选 〔response-input-item〕<br>string 〔response-input-item / oneOf 1〕<br>array 〔response-input-item / oneOf 2〕 | 逐列核对类型、分支与约束 |
 | `input.content.detail` | 未在本节索引定位 | 可选 · string · 枚举 ["low","high","original","auto"] 〔response-input-image-content-part〕 | 已有字段定义：DeepSeek Responses API |
 | `input.content.file_id` | 未在本节索引定位 | 可选 · string 〔response-input-image-content-part〕<br>必填 · string 〔response-input-file-content-part〕 | 已有字段定义：DeepSeek Responses API |
 | `input.content.image_url` | 未在本节索引定位 | 可选 · string 〔response-input-image-content-part〕 | 已有字段定义：DeepSeek Responses API |
 | `input.content.text` | string · 必填 〔L156, L167〕 | 必填 · string 〔response-input-text-content-part, response-input-reasoning-text-content-part〕 | 逐列核对类型、分支与约束 |
-| `input.content.type` | string · 必填 〔L155, L166〕 | 必填 · string · 枚举 ["input_text","output_text"] 〔response-input-text-content-part〕<br>必填 · string · 枚举 ["input_image"] 〔response-input-image-content-part〕<br>必填 · string · 枚举 ["input_file"] 〔response-input-file-content-part〕<br>必填 · string · 枚举 ["reasoning_text"] 〔response-input-reasoning-text-content-part〕 | 逐列核对类型、分支与约束 |
+| `input.content.type` | string · 消息内容块为 input_text；推理内容块为 reasoning_text 〔H155、166〕 | 必填 · string · 枚举 ["input_text","output_text"] 〔response-input-text-content-part〕<br>必填 · string · 枚举 ["input_image"] 〔response-input-image-content-part〕<br>必填 · string · 枚举 ["input_file"] 〔response-input-file-content-part〕<br>必填 · string · 枚举 ["reasoning_text"] 〔response-input-reasoning-text-content-part〕 | 逐列核对类型、分支与约束 |
 | `input.execution` | 未在本节索引定位 | 可选 · string · 枚举 ["client"] 〔response-input-item〕 | 已有字段定义：DeepSeek Responses API |
 | `input.name` | string · 必填 〔L159〕 | 可选 · string 〔response-input-item〕 | 逐列核对类型、分支与约束 |
 | `input.output` | string · 必填 〔L163〕 | 元素 · object 〔response-input-text-content-part, response-input-image-content-part, response-input-file-content-part, response-input-reasoning-text-content-part〕<br>可选 〔response-input-item〕<br>string 〔response-input-item / oneOf 1〕<br>array 〔response-input-item / oneOf 2〕 | 逐列核对类型、分支与约束 |
@@ -97,11 +97,12 @@
 | `title` | 未在本节索引定位 | 可选 · object · nullable=true 〔create-response-request〕 | 已有字段定义：DeepSeek Responses API |
 | `title.enabled` | 未在本节索引定位 | 必填 · boolean 〔create-response-request〕 | 已有字段定义：DeepSeek Responses API |
 | `tool_choice` | string/object · 可选 〔L210〕 | 可选 · nullable=true 〔create-response-request〕<br>string · 枚举 ["none","auto","required"] 〔create-response-request / oneOf 1〕<br>object 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
-| `tool_choice.name` | string · 必填 〔L217〕 | 可选 · string 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
-| `tool_choice.type` | string · 必填 〔L216〕 | 必填 · string · 枚举 ["function"] 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
+| `tool_choice.name` | string · 仅指定函数（named）时必填 〔H217〕 | 可选 · string 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
+| `tool_choice.type` | string · 仅指定函数（named）时必填 〔H216〕 | 必填 · string · 枚举 ["function"] 〔create-response-request / oneOf 2〕 | 逐列核对类型、分支与约束 |
 | `tools` | object[]/null · 可选 〔L186〕 | 元素 · object 〔response-tool〕<br>可选 · array · nullable=true 〔create-response-request〕 | 逐列核对类型、分支与约束 |
 | `tools.description` | string · 可选 〔L192〕 | 可选 · string 〔response-tool〕 | 逐列核对类型、分支与约束 |
 | `tools.execution` | 未在本节索引定位 | 可选 · string · 枚举 ["client"] 〔response-tool〕 | 已有字段定义：DeepSeek Responses API |
+| `tools.tools` | namespace 内嵌的函数工具数组 〔H186〕 | 本批未列同名命名空间路径 〔D compatibility · Tools〕 | 不可直接照搬华为工具定义。 |
 | `tools.name` | string · 必填 〔L191〕 | 可选 · string 〔response-tool〕 | 逐列核对类型、分支与约束 |
 | `tools.parameters` | object · 可选 〔L193〕 | object 〔function-parameters〕<br>可选 〔response-tool〕 | 逐列核对类型、分支与约束 |
 | `tools.type` | string · 必填 〔L187〕 | 必填 · string · 枚举 ["function","custom","web_search","tool_search","deepseek_web_search","deepseek_read_url"] 〔response-tool〕 | 逐列核对类型、分支与约束 |
@@ -138,7 +139,7 @@
 | `output.content.annotations` | array 〔L250〕 | 示例中出现 array；约束未据此推定 〔API · 200 No streaming 示例〕 | 逐列核对类型、分支与约束 |
 | `output.content.logprobs` | 未在本节索引定位 | 示例中出现 array；约束未据此推定 〔API · 200 No streaming 示例〕 | 已有字段定义：DeepSeek Responses API |
 | `output.content.text` | string 〔L249〕 | 可选 · string 〔response-output-item〕 | 逐列核对类型、分支与约束 |
-| `output.content.type` | string 〔L246〕 | 可选 · string · 枚举 ["output_text","reasoning_text"] 〔response-output-item〕 | 逐列核对类型、分支与约束 |
+| `output.content.type` | string · message 项为 output_text，reasoning 项为 reasoning_text 〔H245–249〕 | 可选 · string · 枚举 ["output_text","reasoning_text"] 〔response-output-item〕 | 逐列核对类型、分支与约束 |
 | `output.error` | 未在本节索引定位 | 可选 · object 〔response-output-item〕 | 已有字段定义：DeepSeek Responses API |
 | `output.execution` | 未在本节索引定位 | 可选 · string · 枚举 ["client"] 〔response-output-item〕 | 已有字段定义：DeepSeek Responses API |
 | `output.id` | string 〔L239〕 | 可选 · string 〔response-output-item〕 | 逐列核对类型、分支与约束 |
@@ -146,6 +147,7 @@
 | `output.name` | string 〔L252〕 | 可选 · string 〔response-output-item〕 | 逐列核对类型、分支与约束 |
 | `output.page` | 未在本节索引定位 | 可选 · object 〔response-output-item〕 | 已有字段定义：DeepSeek Responses API |
 | `output.phase` | 未在本节索引定位 | 示例中出现 string；约束未据此推定 〔API · 200 No streaming 示例〕 | 已有字段定义：DeepSeek Responses API |
+| `output.namespace` | 命名空间内的 function_call 项回显服务标识 〔H186〕 | 本批未说明该返回路径 | 按 output[] 项读取。 |
 | `output.role` | string 〔L244〕 | 可选 · string · 枚举 ["assistant"] 〔response-output-item〕 | 逐列核对类型、分支与约束 |
 | `output.signature` | 未在本节索引定位 | 可选 · string 〔response-output-item〕 | 已有字段定义：DeepSeek Responses API |
 | `output.status` | string 〔L240〕 | 可选 · string · 枚举 ["in_progress","completed","incomplete"] 〔response-output-item〕 | 逐列核对类型、分支与约束 |
