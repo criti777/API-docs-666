@@ -12,7 +12,7 @@
 | temperature、top_p | [0,2]、[0,1]；GLM-5.3 的默认值分别为 1 和 0.95；不同模型另见 H172–181 | [0,1]、[0.01,1]，均限两位小数；GLM-5.3 默认 1 和 0.95（Z create:148–159） | 在双方均可调用 GLM-5.3 的条件下，仅改一项。分别用 temperature=1.01、top_p=0 测跨范围，用 0.555 测精度；保存错误或回显值 |
 | max_output_tokens | 可传 null，GLM-5.3 属“其他模型”默认 4K，且计入思考；上限随模型（H168–171） | 1–131072，默认 65536，含回答与思考（Z create:160–165） | 省略、显式 null、输出截断分别验；根据实际 usage 区分回答与推理开销 |
 | tool_choice 与工具 | GLM-5.4 仅 auto，GLM-5.3/5.2 为 none/auto/指定函数，华为 DeepSeek-V4.1-Flash-1017 为 none/auto/required（H375–389）；支持 function、namespace（H186–215） | create:173–185 列出的工具类型包括 function、namespace、custom、web_search；tool_choice 只列 none/auto | 泛化华为的 required 或 named 到全部模型会产生错判；先用 function 的 auto 跑通，再分别传 named、required |
-| SSE 终止、用量与回显 | 表列终止 response.completed，usage 在此出现；首事件无 usage；同步与 SSE 的时间戳序列化不同；SSE tools 固定空数组、tool_choice=null、缺 store、instructions 省略请求时在 SSE 为 null（H285–304、366–374） | 指南说明 completed/failed/incomplete/error 为终点，不发 [DONE]（Z compatibility-guide:198–217） | 使用原始 SSE 保存事件名、sequence_number、usage 键是否存在、最终 payload。华为同步 status=incomplete 不能证明流式发送 response.incomplete |
+| SSE 终止、用量与回显 | 表列终止 response.completed，usage 在此出现；首事件无 usage；同步与 SSE 的时间戳序列化不同；SSE tools 固定空数组、tool_choice=null、缺 store、instructions 省略请求时在 SSE 为 null（H285–304、366–374） | 终止事件名为 response.completed、response.failed、response.incomplete 或 error，不发 [DONE]（Z compatibility-guide:198–217） | 使用原始 SSE 保存事件名、sequence_number、usage 键是否存在、最终 payload。华为同步 status=incomplete 不能证明流式发送 response.incomplete |
 | 错误 | H225–231 明确区分 max_output_tokens 与 content_filter；status 是响应内字段 | retrieve、delete、input-items 的 Error schema 列字符串 error.code（各文档末段） | 必须同时留 HTTP 状态、结构化错误码和响应内 status；输入非法和生成被截断是两种测试 |
 
 创建端点为华为 `POST https://api.modelarts-maas.com/v1/responses`（H133），智谱 `POST https://open.bigmodel.cn/api/v1/responses`（Z compatibility-guide:149）。华为说明服务端无状态，多轮需在 input 中回传历史（H128）。智谱另列 input_image 与 input_file，华为明确限制多模态输入（H124）。查询输入项时检查 has_more、first_id 和 last_id；删除只使用本轮创建的记录。
@@ -43,7 +43,9 @@
 | GET 查询响应 | 未登记查询入口 | GET /responses/{response_id}；路径 ID 必填 | 用 store=true 得到的 ID 查询，对照 store=false 再查询。 |
 | GET 分页参数 | 未登记输入项入口 | GET /responses/{response_id}/input_items；按 order、after、limit 分页 | 用 limit=1 翻页，核对顺序和唯一 ID。 |
 | GET 分页响应 | 未登记输入项入口 | object、data、first_id、last_id、has_more | 用已知输入数检查翻页重复与遗漏。 |
-| DELETE 删除 | 未登记删除入口 | DELETE /responses/{response_id}；检查 id、deleted | 记录删除及随后回读的 HTTP 状态与错误码。 |
+| DELETE 删除 | 未登记删除入口 | DELETE /responses/{response_id}；检查 id、object=response、deleted=true〔Z delete:73–91〕 | 记录删除及随后回读的 HTTP 状态与错误码。 |
+
+离线回放：H704–736 的 8 个 `response.output_text.delta` 按同一 `item_id`、`content_index` 拼接，与 `output_text.done.text`、`output_item.done.item.content[0].text` 相同。此样本只覆盖正常文本输出。智谱 create 的 `ResponseStreamEvent` 联合列出 19 种事件，`error` 的 `code` 与 `message` 在事件顶层。ZR-STATE/ZR-TOOLS：以 `store=true` 创建首轮，用该响应的 `id` 作 `previous_response_id`；工具结果放在新 `input`，其 `call_id` 必须复制首轮函数调用项的 `call_id`。状态用例在首轮放入独立随机标记，第二轮只问该标记，固定提问和模型，对照仅传续接 ID、显式历史、无历史三种输入，记录是否逐字复现。ZR-MANAGE 以同一条已保存记录核对查询、分页、删除及删除后回读，保留各步 HTTP 状态和错误体。依据为 Z compatibility-guide:219–235、288–304、356，以及 create · InputFunctionCallOutput。
 
 ## 逐字段索引
 
@@ -178,9 +180,9 @@
 | `item.action.type` | 未在本节索引定位 | string · 枚举 ["search"] 〔OutputWebSearchCall〕 | 已有字段定义：智谱 Responses API |
 | `item.arguments` | 未在本节索引定位 | string 〔OutputFunctionCall〕 | 已有字段定义：智谱 Responses API |
 | `item.call_id` | 未在本节索引定位 | string 〔OutputFunctionCall〕 | 已有字段定义：智谱 Responses API |
-| `item.content` | object/null 〔L349〕 | object 〔OutputTextPart, ReasoningTextPart〕<br>array 〔OutputMessage / 输出文本列表〕<br>元素 · object 〔OutputTextPart〕 | 逐列核对类型、分支与约束 |
-| `item.content.annotations` | object/null 〔L354〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
-| `item.content.logprobs` | string 〔L355〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
+| `item.content` | 表列 object/null；message 项的 done 示例为内容块数组 〔H349、736〕 | object 〔OutputTextPart, ReasoningTextPart〕<br>array 〔OutputMessage / 输出文本列表〕<br>元素 · object 〔OutputTextPart〕 | 逐列核对类型、分支与约束 |
+| `item.content.annotations` | 表列 object/null，正文及示例为空数组 〔H354、736〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
+| `item.content.logprobs` | 表列 string，message 项示例为数组 [] 〔H355、736〕 | 未在本节索引定位 | 已有字段定义：华为 Responses API |
 | `item.content.text` | string 〔L353〕 | string 〔OutputTextPart〕<br>string · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
 | `item.content.type` | string 〔L350〕 | string · 枚举 ["output_text"] 〔OutputTextPart〕<br>string · 枚举 ["reasoning_text"] · 必填 〔ReasoningTextPart〕 | 逐列核对类型、分支与约束 |
 | `item.id` | string 〔L338〕 | string 〔OutputMessage, OutputReasoning, OutputFunctionCall, OutputWebSearchCall〕 | 逐列核对类型、分支与约束 |
@@ -261,13 +263,13 @@
 | `response.tools.tools.type` | 未在本节索引定位 | string · 枚举 ["function"] · 必填 〔FunctionTool〕 | 已有字段定义：智谱 Responses API |
 | `response.tools.type` | 未在本节索引定位 | string · 枚举 ["function"] · 必填 〔FunctionTool〕<br>string · 枚举 ["namespace"] · 必填 〔NamespaceTool〕<br>string · 枚举 ["custom"] · 必填 〔CustomTool〕<br>string · 枚举 ["web_search"] · 必填 〔WebSearchTool〕 | 已有字段定义：智谱 Responses API |
 | `response.top_p` | float 〔L336〕 | number 〔Response〕 | 逐列核对类型、分支与约束 |
-| `response.usage` | 未在本节索引定位 | object 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.input_tokens` | 未在本节索引定位 | integer 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.input_tokens_details` | 未在本节索引定位 | object 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.input_tokens_details.cached_tokens` | 未在本节索引定位 | integer 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.output_tokens` | 未在本节索引定位 | integer 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.output_tokens_details` | 未在本节索引定位 | object 〔Usage〕 | 已有字段定义：智谱 Responses API |
-| `response.usage.output_tokens_details.reasoning_tokens` | 未在本节索引定位 | integer 〔Usage〕 | 已有字段定义：智谱 Responses API |
+| `response.usage` | object，仅 response.completed 携带；首帧省略 〔H374、739–742〕 | object 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens` | integer，见完成帧示例 〔H374、739–742〕 | integer 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens_details` | object，见完成帧示例 〔H374、739–742〕 | object 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.input_tokens_details.cached_tokens` | integer，见完成帧示例 〔H374、739–742〕 | integer 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens` | integer，见完成帧示例 〔H374、739–742〕 | integer 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens_details` | object，见完成帧示例 〔H374、739–742〕 | object 〔Usage〕 | 按事件读取最终用量。 |
+| `response.usage.output_tokens_details.reasoning_tokens` | integer，见完成帧示例 〔H374、739–742〕 | integer 〔Usage〕 | 按事件读取最终用量。 |
 | `response.web_search_call.completed` | 未在本节索引定位 | 事件 〔EventWebSearchCompleted〕 | 已有字段定义：智谱 Responses API |
 | `response.web_search_call.in_progress` | 未在本节索引定位 | 事件 〔EventWebSearchInProgress〕 | 已有字段定义：智谱 Responses API |
 | `response.web_search_call.searching` | 未在本节索引定位 | 事件 〔EventWebSearchSearching〕 | 已有字段定义：智谱 Responses API |
